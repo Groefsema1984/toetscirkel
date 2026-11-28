@@ -108,30 +108,45 @@ def _vul_codes_aan() -> dict:
 
 
 def _start_codes_met_claude(kern: dict) -> None:
-    """Op de achtergrond: Claude legt matrijzen zonder codes naast het register (via het abonnement van de
-    Toetsevaluatie; API-tegoed alleen met toestemming, anders stopt het netjes)."""
+    """Op de achtergrond, alleen 's nachts en binnen het dagbudget (kern/budget.py): Claude legt matrijzen zonder codes
+    naast het register (via het abonnement van de Toetsevaluatie; API-tegoed alleen met toestemming)."""
     import threading
+    import time
 
-    from .kern import codes
+    from .kern import budget, codes
     abonnement = sys.modules.get("abonnement")
     if abonnement is None:
         return
-    staat = kern["codes_claude"] = {"bezig": True, "nu": "", "fout": ""}
+    staat = kern["codes_claude"] = {"bezig": False, "nu": "", "fout": "", "wacht": "tot de nacht"}
 
-    def werk():
+    def ronde():
+        if not budget.is_nacht():
+            staat["wacht"] = "tot de nacht"
+            return
+        if not budget.ruimte():
+            staat["wacht"] = "budget van vandaag is op"
+            return
+        staat.update(bezig=True, wacht="", fout="")
         try:
-            uit = codes.koppel_met_claude(lambda s, i, sc, m: abonnement.vraag_json(None, s, i, sc, m),
-                                          voortgang=lambda naam: staat.update(nu=naam))
-            staat.update(uit)
+            vraag = budget.begrensd(lambda s, i, sc, m: abonnement.vraag_json(None, s, i, sc, m))
+            uit = codes.koppel_met_claude(vraag, voortgang=lambda naam: staat.update(nu=naam))
+            staat.update(uit, wacht="klaar; nieuwe matrijzen volgende nacht")
             log.info("Claude koppelde %s vragen in %s matrijzen; %s twijfelgevallen", uit["vragen"], uit["projecten"],
                      uit["twijfel"])
+        except budget.BudgetOp:
+            staat["wacht"] = "budget van vandaag is op; morgennacht verder"
         except Exception as fout:  # noqa: BLE001  (bijv. abonnement op en geen toestemming voor API-tegoed)
             staat["fout"] = str(fout)[:300]
             log.warning("Codes koppelen met Claude gestopt: %s", fout)
         finally:
             staat.update(bezig=False, nu="")
 
-    threading.Thread(target=werk, name="codes-claude", daemon=True).start()
+    def lus():
+        while True:
+            ronde()
+            time.sleep(1800)
+
+    threading.Thread(target=lus, name="codes-claude", daemon=True).start()
 
 
 def _start_scanwacht(kern: dict) -> None:

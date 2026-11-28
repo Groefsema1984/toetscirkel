@@ -58,8 +58,15 @@ def _kernblok(kern: dict) -> str:
     elif cc.get("fout"):
         regels.append(f'<div class="status fout">● Codes koppelen met Claude gestopt: {escape(cc["fout"])}</div>')
     elif cc:
-        regels.append(f'<div>Claude vulde {cc.get("vragen", 0)} leerdoelcodes in; '
-                      f'<a href="/codes">{cc.get("twijfel", 0)} twijfelgevallen</a> om zelf te kiezen.</div>')
+        regels.append(f'<div>Leerdoelcodes met Claude: {cc.get("vragen", 0)} ingevuld, '
+                      f'<a href="/codes">twijfelgevallen</a> om zelf te kiezen. Wacht: {escape(cc.get("wacht", ""))}.</div>')
+    try:
+        from .kern import budget
+        g = budget.gebruikt()
+        regels.append(f'<div>Claude op de achtergrond: vandaag {g["dag"]} van {g["max_dag"]}, deze week {g["week"]} van '
+                      f'{g["max_week"]} vragen (nakijken telt niet mee).</div>')
+    except Exception:  # noqa: BLE001
+        pass
     if kern.get("itembank_fout"):
         regels.append(f'<div class="status fout">● Itembank: {escape(kern["itembank_fout"])[:300]}</div>')
     return f'<div class="kern">{"".join(regels)}</div>' if regels else ""

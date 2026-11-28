@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<!-- Kopieer naar ~/Library/LaunchAgents/nl.toetscirkel.plist en vervang HOME door je thuismap (bijv. /Users/GRA).
+     Werkt vanaf de volgende keer inloggen. Uitzetten: het bestand weghalen. -->
+<plist version="1.0">
+<dict>
+  <key>Label</key><string>nl.toetscirkel</string>
+  <key>ProgramArguments</key>
+  <array><string>/bin/bash</string><string>HOME/Documents/ToetsCirkel/scripts/achtergrond.sh</string></array>
+  <key>RunAtLoad</key><true/>
+  <key>KeepAlive</key><dict><key>SuccessfulExit</key><false/></dict>
+  <key>ThrottleInterval</key><integer>60</integer>
+  <key>StandardOutPath</key><string>HOME/Documents/ToetsCirkel_data/logs/toetscirkel.log</string>
+  <key>StandardErrorPath</key><string>HOME/Documents/ToetsCirkel_data/logs/toetscirkel.log</string>
+</dict>
+</plist>
