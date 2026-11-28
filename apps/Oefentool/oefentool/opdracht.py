@@ -182,8 +182,15 @@ def maak(vak: str, toets_ids: list[str], doel: str, klassen: list[str], leerling
     sets = [s for s in sets if s["doelen"]]
     klas = sorted({p["klas"] for p in prof.values() if p["klas"]})
     stempel = datetime.now().strftime("%Y%m%d_%H%M%S")
-    oid = f"{stempel}_{re.sub(r'[^A-Za-z0-9]+', '', (klas[0] if len(klas) == 1 else niveau))[:8]}_{doel[:5]}"
-    (OPDRACHTEN / oid).mkdir(parents=True, exist_ok=False)
+    basis_oid = f"{stempel}_{re.sub(r'[^A-Za-z0-9]+', '', (klas[0] if len(klas) == 1 else niveau))[:8]}_{doel[:5]}"
+    oid, n = basis_oid, 1
+    while True:                  # twee opdrachten in dezelfde seconde (bijv. hertoetsen achter elkaar): nummer erbij
+        try:
+            (OPDRACHTEN / oid).mkdir(parents=True, exist_ok=False)
+            break
+        except FileExistsError:
+            n += 1
+            oid = f"{basis_oid}_{n}"
     vorige_o = lees(vorige) if vorige else None
     o = {
         "id": oid, "naam": naam.strip() or f"{DOELEN[doel].split(':')[0]} {', '.join(klas) or niveau} {datetime.now():%d-%m}",
