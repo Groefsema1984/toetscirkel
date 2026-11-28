@@ -28,7 +28,7 @@ main{max-width:980px;margin:0 auto;padding:28px 16px 48px}h1{margin:0 0 4px;font
 TABEL = """
 .filter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.filter select,.filter input,.filter button{font:inherit;padding:6px 10px;border:1px solid var(--lijn);border-radius:8px;background:var(--vlak);color:var(--inkt)}
 .schuif{overflow-x:auto;background:var(--vlak);border:1px solid var(--lijn);border-radius:12px}
-table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--lijn);vertical-align:top}th{color:var(--zacht);font-weight:600}
+table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--lijn);vertical-align:top}th{color:var(--zacht);font-weight:600}td.c{text-align:center;color:var(--goed)}
 .kern{margin:20px 0 0;padding:14px 16px;background:var(--vlak);border:1px solid var(--lijn);border-radius:12px;font-size:14px;color:var(--zacht)}.kern a{color:var(--merk)}
 """
 
@@ -111,6 +111,30 @@ def _scanblok(kern: dict) -> str:
     return f'<div class="kern">{"".join(regels)}</div>' if regels else ""
 
 
+def _tijdlijnblok(kern: dict) -> str:
+    """Per toets de stappen van de cirkel: gezet (●) of nog niet (○), met een link naar de volgende stap."""
+    wacht = kern.get("_scanwacht")
+    try:
+        rijen = wacht.tijdlijn() if wacht else []
+    except Exception:  # noqa: BLE001
+        rijen = []
+    if not rijen:
+        return ""
+    kop = "".join(f"<th>{naam}</th>" for naam, _ in rijen[0]["stappen"])
+    links = {"Nagekeken": "/evalueren/voortgang/{t}", "Definitief": "/evalueren/review?toets={t}",
+             "Oefenstof klaar": "/oefenen/opdracht/{o}", "Hertoets": "/oefenen/opdracht/{o}"}
+    body = ""
+    for r in rijen:
+        t = escape(r["toets_id"])
+        cellen = "".join(f'<td class="c">{"●" if klaar else "○"}</td>' for _, klaar in r["stappen"])
+        v = r["volgende"]
+        link = links.get(v, "").format(t=t, o=escape(r["oid"]))
+        verder = (f'<a href="{link}">{escape(v)}</a>' if link else escape(v)) if v else "rond"
+        body += f"<tr><td>{t.replace('_', ' ')}</td>{cellen}<td>{verder}</td></tr>"
+    return (f'<h2>Waar staat elke toets?</h2><div class="schuif"><table class="tijdlijn"><tr><th>Toets</th>{kop}<th>Volgende stap</th></tr>'
+            f'{body}</table></div>')
+
+
 def maak_portaal(status: dict, kern: dict | None = None) -> Flask:
     """status: voorvoegsel -> {'ok': bool, 'fout': str} per app; kern: uitkomst van database en itembank."""
     kern = kern or {}
@@ -130,9 +154,10 @@ def maak_portaal(status: dict, kern: dict | None = None) -> Flask:
         return (f'<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">'
                 f'<title>ToetsCirkel</title><style>{STIJL}{TABEL}</style></head><body>{menubalk("")}<main>'
                 f'<h1>ToetsCirkel</h1><p class="sub">Construeren, evalueren en oefenen in één app.</p>'
+                f'{_scanblok(kern)}'
                 f'<div class="tegels">{"".join(tegels)}</div>'
                 f'<p class="cirkel">De cirkel: toets maken → nakijken en analyseren → gericht oefenen → opnieuw toetsen of bijstellen.</p>'
-                f'{_scanblok(kern)}{_kernblok(kern)}'
+                f'{_tijdlijnblok(kern)}{_kernblok(kern)}'
                 f'</main></body></html>')
 
     @app.get("/api/toetscirkel")

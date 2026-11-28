@@ -301,6 +301,7 @@ KETEN = textwrap.dedent(r'''
     uit["oefen_2"] = w.oefenplannen()                              # niet nog een keer
     uit["oefen_wacht"] = [p["oid"] for p in w.oefenplannen_klaar()]
     uit["plannen"] = plannen
+    uit["tijdlijn"] = {r["toets_id"]: r["volgende"] for r in w.tijdlijn()}
     from cirkel.kern import scans
     import fitz
     t = next(x for x in scans.gebouwde_toetsen(paden.TOETSCONSTRUCTIE / "toetsen") if x.versie == "B")
@@ -358,6 +359,7 @@ class Keten(unittest.TestCase):
         self.assertEqual(uit["publiceer_2"], ["AT5.21_SE_5H_Economie_vA"])
         self.assertEqual((uit["oefen_1"], uit["oefen_2"], uit["oefen_wacht"]), (["OPD1"], [], ["OPD1"]))
         self.assertEqual(uit["plannen"], [[["AT5.21_SE_5H_Economie_vA"], "groep"]])
+        self.assertEqual(uit["tijdlijn"], {"AT5.21_SE_5H_Economie_vA": "Oefenstof klaar"})
         self.assertEqual((uit["voorblad"], uit["paginas_zonder_voorblad"]), ("gestart", 2))
         self.assertEqual((uit["voorblad_keuze"], uit["voorblad_print"]), (200, True))
         self.assertEqual([s for _, s in uit["log"]], ["gestart", "oefenplan", "definitief", "twijfel", "gestart"])

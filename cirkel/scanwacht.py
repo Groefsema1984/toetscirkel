@@ -284,6 +284,28 @@ class Scanwacht:
                 uit.append({"toets_id": kort["toets_id"], "status": s["status"], "open": tel, "fout": s.get("fout", "")})
         return uit
 
+    def tijdlijn(self, aantal: int = 8) -> list[dict]:
+        """Per recente toets: welke stap van de cirkel al gezet is. Alleen lezen; geen namen."""
+        sessie = _te()[0]
+        opdracht = sys.modules.get("oefentool.opdracht")
+        uit = []
+        for kort in sessie.alle()[:aantal]:
+            s = sessie.lees(kort["toets_id"]) or {}
+            st = kort["status"]
+            o = opdracht.lees(s["oefenplan"]) if opdracht and s.get("oefenplan") else None
+            n = opdracht.lees(o["hertoets"]) if opdracht and o and o.get("hertoets") else None
+            stappen = [("Gescand", True),
+                       ("Nagekeken", st in ("review", "gepubliceerd")),
+                       ("Definitief", st == "gepubliceerd"),
+                       ("Oefenplan", bool(o)),
+                       ("Oefenstof klaar", bool(o) and o.get("status") == "klaar"),
+                       ("Hertoets", bool(n))]
+            volgende = next((naam for naam, klaar in stappen if not klaar), "")
+            uit.append({"toets_id": kort["toets_id"], "klas": kort.get("klas", ""), "status": st,
+                        "stappen": stappen, "volgende": volgende,
+                        "oid": o["id"] if o else "", "fout": kort.get("fout", "")})
+        return uit
+
     # ---------------------------------------------------------------- de lus
     def ronde(self) -> None:
         for pad in scans.klaar_in_inbox(self.inbox):
