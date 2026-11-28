@@ -10,6 +10,9 @@ Elke halve minuut kijkt ToetsCirkel in de map 'ToetsCirkel Scans':
    verschil tussen jouw score en die van de AI), dan wordt de toets definitief gemaakt (feedback, rapportage,
    leerdoelen). Staat er wel iets open, dan wacht de keten op jou in Evalueren › Valideren; zodra jij het laatste
    punt hebt beslist, gaat hij vanzelf verder.
+5. fase 5: oefentoetsen uit de Oefentool (code OEF3A enz.) worden net zo herkend. Zijn alle oefentoetsen van een
+   oefenplan gescand en definitief, dan maakt de Oefentool een hertoets-ronde: alleen voor wie nog leerdoelen open
+   heeft, en alleen op die leerdoelen. Ook dat plan wacht op jouw akkoord.
 
 Handmatig uploaden in Evalueren blijft gewoon werken; die analyses worden niet automatisch gepubliceerd.
 Claude werkt via je abonnement; API-tegoed alleen met jouw toestemming (dat regelt de Toetsevaluatie al).
@@ -36,9 +39,14 @@ SCHEMA_KOP = {
                    "leerlingnummers": {"type": "array", "items": {"type": "string"}}}}
 SYSTEEM_KOP = ("Je ziet de eerste pagina van een stapel gescand toetswerk. Staat er een regel die begint met 'TC-VOORBLAD:', "
                "geef die hele regel dan letterlijk in 'voorblad' (anders leeg). Lees verder alleen wat gedrukt of geschreven staat "
-               "over de toets en de leerlingnummers: AT-nummer of toetsnummer (bijv. AT5.21), versie (A of B), de titel van "
+               "over de toets en de leerlingnummers: AT-nummer, toetsnummer of oefentoetscode (bijv. AT5.21 of OEF3A), versie (A of B), de titel van "
                "de toets, en de leerlingnummers (alleen cijfers) die je ziet. Geef geen namen. Laat een veld leeg als het er "
                "niet staat; verzin niets.")
+
+
+def _opdrachten_map() -> Path | None:
+    inst = sys.modules.get("oefentool.instellingen")
+    return getattr(inst, "OPDRACHTEN", None)
 
 
 def _te():
@@ -93,7 +101,7 @@ class Scanwacht:
     def verwerk(self, pad: Path) -> str:
         sessie, pipeline, _, _, kern = _te()
         scan = pad if pad.is_file() else None
-        h = scans.herken(pad, scans.gebouwde_toetsen(self.toetsen_map),
+        h = scans.herken(pad, scans.alle_toetsen(self.toetsen_map, _opdrachten_map()),
                          tekstlaag=self._tekstlaag(scan) if scan else "", lees_kop=self._lees_kop,
                          klas_van=self._klas_van(), lees_toetsmap=kern.lees_toetsmap)
         if not h.ok:
@@ -135,7 +143,8 @@ class Scanwacht:
         sessie.nieuw(toets_id, {"vak": info.vak, "klas": info.klas, "niveau": info.niveau, "tweefasen": info.tweefasen,
                                 "datum": h.datum.isoformat(), "duur": h.toets.minuten if h.toets else None,
                                 "scan_bestand": "scan.pdf", "cv_bestand": cv_naam,
-                                "automatisch": True, "bron_scan": pad.name, "project": project})
+                                "automatisch": True, "bron_scan": pad.name, "project": project,
+                                "oefen_oid": (h.toets.extra.get("oid", "") if h.toets else "")})
         pipeline.start_analyse(toets_id)
         scans.verplaats(pad, self.inbox, scans.VERWERKT)
         scans.log_scan(pad.name, "gestart", toets_id, project,
@@ -184,7 +193,7 @@ class Scanwacht:
             if kort["status"] != "gepubliceerd" or pipeline.loopt(toets_id):
                 continue
             s = sessie.lees(toets_id)
-            if not s or not s.get("automatisch") or s.get("oefenplan") or s.get("oefenplan_fout"):
+            if not s or not s.get("automatisch") or s.get("oefenplan") or s.get("oefenplan_fout") or s.get("oefen_oid"):
                 continue
             try:
                 from .kern import budget
@@ -214,7 +223,53 @@ class Scanwacht:
             o = opdracht.lees(s["oefenplan"]) if s and s.get("oefenplan") else None
             if o and o.get("status") in ("plan_klaar", "plan_fout"):
                 uit.append({"toets_id": kort["toets_id"], "oid": o["id"], "status": o["status"], "fout": o.get("fout", "")})
+        for o in opdracht.alle():                     # fase 5: hertoets-rondes die vanzelf zijn gemaakt
+            n = opdracht.lees(o["hertoets"]) if o.get("hertoets") else None
+            if n and n.get("status") in ("plan_klaar", "plan_fout"):
+                uit.append({"toets_id": f"hertoets ronde {n['leerloop']['ronde']} ({o['naam']})", "oid": n["id"],
+                            "status": n["status"], "fout": n.get("fout", "")})
         return uit
+
+    # ---------------------------------------------------------------- fase 5: hertoets
+    def hertoetsen(self) -> list[str]:
+        """Zijn alle oefentoetsen van een oefenplan gescand en definitief, dan: P en Rit terug naar de itembank, en een
+        nieuwe ronde voor wie nog leerdoelen open heeft (alleen die leerdoelen). Eén Claude-vraag, telt mee in het
+        budget. Beheerst iedereen alles, dan is de leerloop rond. Mist er een groep, dan wacht dit; je kunt de volgende
+        ronde altijd zelf starten in Oefenen › Leerloop."""
+        sessie, pipeline, _, _, _ = _te()
+        opdracht, leerloop = sys.modules.get("oefentool.opdracht"), sys.modules.get("oefentool.leerloop")
+        if opdracht is None or leerloop is None:
+            return []
+        klaar: dict[str, list[str]] = {}
+        for kort in sessie.alle():
+            if kort["status"] != "gepubliceerd" or pipeline.loopt(kort["toets_id"]):
+                continue
+            s = sessie.lees(kort["toets_id"])
+            if s and s.get("automatisch") and s.get("oefen_oid"):
+                klaar.setdefault(s["oefen_oid"], []).append(kort["toets_id"])
+        gemaakt = []
+        for oid, ids in klaar.items():
+            o = opdracht.lees(oid)
+            if not o or o.get("hertoets") or o.get("hertoets_fout"):
+                continue
+            codes = {ex["code"] for ex in (o.get("uitvoer") or {}).get("oefenexamens") or []}
+            if not codes or any(not any(t.startswith(c + "_OE_") for t in ids) for c in codes):
+                continue                                # nog niet elke groep gescand en definitief
+            try:
+                leerloop.resultaten_terug(o)
+                nieuw = leerloop.volgende_ronde(oid)
+                from .kern import budget
+                budget.tel()
+                with opdracht.bewerk(oid) as o2:
+                    o2["hertoets"] = nieuw
+                scans.log_scan(o["naam"], "hertoets", ", ".join(sorted(ids)), oid, f"nieuwe ronde {nieuw}; wacht op jouw akkoord")
+                gemaakt.append(nieuw)
+            except Exception as fout:  # noqa: BLE001  (Stop: iedereen beheerst alles)
+                rond = isinstance(fout, opdracht.Stop) and "rond" in str(fout)
+                with opdracht.bewerk(oid) as o2:
+                    o2["hertoets_fout"] = str(fout)[:300]
+                scans.log_scan(o["naam"], "leerloop rond" if rond else "geen hertoets", ", ".join(sorted(ids)), oid, str(fout)[:300])
+        return gemaakt
 
     def wacht_op_docent(self) -> list[dict]:
         """Automatisch gestarte analyses die op een beslissing van de docent wachten."""
@@ -251,6 +306,7 @@ class Scanwacht:
                 self.staat["bezig"] = ""
         self.publiceer_klaar()
         self.oefenplannen()
+        self.hertoetsen()
         self.staat["laatste"] = time.strftime("%H:%M:%S")
 
     def start(self) -> None:

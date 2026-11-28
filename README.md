@@ -18,7 +18,17 @@ Dubbelklik `scripts/Start ToetsCirkel.command`. De browser opent op http://127.0
 
 De losse startbestanden van de drie apps werken nog, maar zijn niet meer nodig.
 
-## Stand: fase 4 (gericht oefenen)
+## Stand: fase 5 (hertoets)
+
+- De oefentoetsen die de Oefentool per groep maakt (code `OEF3A`, `OEF3B` …) worden net zo herkend als gebouwde toetsen:
+  aan de code in de bestandsnaam of op de scan, of aan een scanvoorblad (`/voorblad` toont ze ook).
+- Zijn alle oefentoetsen van een oefenplan gescand en definitief, dan gaan de P- en Rit-waarden terug naar de itembank en
+  maakt de Oefentool vanzelf de volgende ronde: alleen voor wie nog leerdoelen open heeft, alleen op die leerdoelen
+  (`Scanwacht.hertoetsen`, één Claude-vraag). Op de startpagina staat dan "Wacht op jou: hertoets ronde 2". Beheerst
+  iedereen alles, dan staat in het logboek "leerloop rond". Mist er een groep, dan kun je de ronde zelf starten in
+  Oefenen › Leerloop.
+
+## Fase 4 (gericht oefenen)
 
 - Is een automatisch gestarte toets definitief, dan maakt de Oefentool vanzelf één oefenplan: per groep leerlingen met
   dezelfde zwakke leerdoelen (`Scanwacht.oefenplannen`). Dat is één Claude-vraag (telt mee in het budget).

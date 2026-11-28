@@ -161,6 +161,103 @@ class Herkennen(unittest.TestCase):
         self.assertEqual(doel.with_suffix(".txt").read_text().strip(), "zomaar")
 
 
+def maak_oefenplan(opdrachten: Path, oid: str, codes=("OEF3A", "OEF3B"), klas="5H"):
+    """Een nep-opdracht van de Oefentool met per groep een oefentoets (zoals uitvoer.oefenexamens die maakt)."""
+    d = opdrachten / oid
+    exams = []
+    for code in codes:
+        tid = f"{code}_OE_{klas}_Economie"
+        rel = f"uitvoer/oefenexamen/Groep_{code}/{tid}_correctievoorschrift.docx"
+        (d / rel).parent.mkdir(parents=True, exist_ok=True)
+        (d / rel).write_bytes(b"docx")
+        exams.append({"groep": f"Groep {code[-1]}", "code": code, "toets_id": tid, "leerlingen": ["900001"],
+                      "items": [], "punten": 6, "minuten": 20, "bestanden": [rel]})
+    d.mkdir(parents=True, exist_ok=True)
+    (d / "opdracht.json").write_text(json.dumps({"id": oid, "naam": "Gericht oefenen AT5.21", "gemaakt": "2026-11-27T10:00:00",
+                                                  "niveau": "havo", "uitvoer": {"oefenexamens": exams},
+                                                  "leerloop": {"ronde": 1}}))
+
+
+class Hertoets(unittest.TestCase):
+    """Fase 5: oefentoetsen uit de Oefentool herkennen, en daarna vanzelf een hertoets-ronde."""
+    def setUp(self):
+        self.tmp = tempfile.TemporaryDirectory()
+        self.t = Path(self.tmp.name)
+        self.opdrachten = self.t / "opdrachten"
+        maak_oefenplan(self.opdrachten, "OPD1")
+        self.inbox = self.t / "inbox"
+        self.inbox.mkdir()
+        self.alle = scans.alle_toetsen(self.t / "geen", self.opdrachten)
+
+    def tearDown(self):
+        self.tmp.cleanup()
+
+    def scan(self, naam: str) -> Path:
+        p = self.inbox / naam
+        p.write_bytes(b"%PDF-1.4")
+        return oud(p)
+
+    def test_oefentoets_herkend_aan_code_en_voorblad(self):
+        self.assertEqual([t.project for t in self.alle], ["OEF3A", "OEF3B"])
+        h = scans.herken(self.scan("oef3b scan.pdf"), self.alle)
+        self.assertTrue(h.ok, h.reden)
+        self.assertEqual((h.toets_id, h.toets.extra["oid"]), ("OEF3B_OE_5H_Economie", "OPD1"))
+        h = scans.herken(self.scan("Scan_0001.pdf"), self.alle, lees_kop=lambda pdf: {"at_code": "OEF3A"})
+        self.assertEqual(h.toets_id, "OEF3A_OE_5H_Economie")
+        code = scans.voorblad_code(self.alle[0], date(2026, 12, 1))
+        h = scans.herken(self.scan("Scan_0002.pdf"), self.alle, tekstlaag=code)
+        self.assertTrue(h.ok and h.voorblad, h.reden)
+        self.assertEqual(h.toets_id, "OEF3A_OE_5H_Economie")
+        self.assertFalse(scans.herken(self.scan("Scan_0003.pdf"), self.alle).ok)     # zonder code: niets geraden
+
+    def test_hertoets_pas_als_elke_groep_definitief_is(self):
+        import types
+        from unittest import mock
+        from cirkel import scanwacht
+        sessies = {"OEF3A_OE_5H_Economie": {"status": "gepubliceerd", "automatisch": True, "oefen_oid": "OPD1"},
+                   "OEF3B_OE_5H_Economie": {"status": "review", "automatisch": True, "oefen_oid": "OPD1"}}
+        opdrachten = {"OPD1": json.loads((self.opdrachten / "OPD1" / "opdracht.json").read_text())}
+        rondes, terug = [], []
+
+        class Stop(Exception):
+            pass
+
+        @__import__("contextlib").contextmanager
+        def bewerk(oid):
+            yield opdrachten[oid]
+        nep = {
+            "sessie": types.SimpleNamespace(alle=lambda: [{"toets_id": k, "status": v["status"]} for k, v in sessies.items()],
+                                            lees=lambda tid: sessies.get(tid)),
+            "pipeline": types.SimpleNamespace(loopt=lambda tid: False), "scores": None, "abonnement": None,
+            "config": types.SimpleNamespace(kern=None),
+            "oefentool.opdracht": types.SimpleNamespace(lees=lambda oid: opdrachten.get(oid), bewerk=bewerk, Stop=Stop,
+                                                        alle=lambda: list(opdrachten.values())),
+            "oefentool.leerloop": types.SimpleNamespace(resultaten_terug=lambda o: terug.append(o["id"]) or 2,
+                                                        volgende_ronde=lambda oid: rondes.append(oid) or "OPD2"),
+        }
+        w = scanwacht.Scanwacht(self.inbox, self.t)
+        with mock.patch.dict(sys.modules, nep), mock.patch("cirkel.kern.budget.tel") as tel, \
+                mock.patch.object(scans, "log_scan") as log:
+            self.assertEqual(w.hertoetsen(), [])                                    # groep B nog niet definitief
+            sessies["OEF3B_OE_5H_Economie"]["status"] = "gepubliceerd"
+            self.assertEqual(w.hertoetsen(), ["OPD2"])
+            self.assertEqual(w.hertoetsen(), [])                                    # maar één keer
+            self.assertEqual((terug, rondes, tel.call_count), (["OPD1"], ["OPD1"], 1))
+            self.assertEqual(opdrachten["OPD1"]["hertoets"], "OPD2")
+            self.assertEqual(log.call_args[0][1], "hertoets")
+            # iedereen beheerst alles: de leerloop is rond, geen nieuwe ronde en geen Claude-vraag
+            maak_oefenplan(self.opdrachten, "OPD9", codes=("OEF4A",))
+            opdrachten["OPD9"] = json.loads((self.opdrachten / "OPD9" / "opdracht.json").read_text())
+            sessies["OEF4A_OE_5H_Economie"] = {"status": "gepubliceerd", "automatisch": True, "oefen_oid": "OPD9"}
+
+            def rond(oid):
+                raise Stop("Iedereen beheerst alle leerdoelen van deze opdracht. De leerloop is rond.")
+            nep["oefentool.leerloop"].volgende_ronde = rond
+            self.assertEqual(w.hertoetsen(), [])
+            self.assertEqual((log.call_args[0][1], tel.call_count), ("leerloop rond", 1))
+            self.assertIn("rond", opdrachten["OPD9"]["hertoets_fout"])
+
+
 KETEN = textwrap.dedent(r'''
     import json, sys, time
     from pathlib import Path
