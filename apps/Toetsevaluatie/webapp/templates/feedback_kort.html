@@ -1,0 +1,38 @@
+{% extends "base.html" %}
+{% block titel %}Korte stroken {{ toets_id }} - Toetsevaluatie{% endblock %}
+{% block inhoud %}
+<style>
+  .kortvellen { display: grid; grid-template-columns: 1fr 1fr; gap: 0; }
+  .kortstrook { border: 1px dashed #999; padding: 10mm 8mm; min-height: 130mm; box-sizing: border-box; break-inside: avoid;
+                font-size: 11pt; line-height: 1.35; display: flex; flex-direction: column; gap: 3mm; }
+  .kortstrook h2 { font-size: 13pt; margin: 0; }
+  .kortstrook .wie { font-size: 9.5pt; color: #444; }
+  .kortstrook h3 { font-size: 10.5pt; margin: 2mm 0 0; }
+  .kortstrook ul { margin: 0; padding-left: 5mm; }
+  .kortstrook .vooraf { border: 1px solid #333; padding: 2mm 3mm; }
+  .kortstrook .lijn { border-bottom: 1px solid #999; display: inline-block; min-width: 18mm; }
+  .kortstrook .vouw { margin-top: auto; border-top: 1px dotted #666; padding-top: 2mm; font-size: 10pt; }
+  @media print { .niet-print { display: none !important; } @page { size: A4; margin: 8mm; }
+    .kortvellen { grid-template-columns: 1fr 1fr; } }
+</style>
+<div class="niet-print strookbalk">
+  <button class="knop hoofd" type="button" onclick="window.print()">Afdrukken</button>
+  <a class="knop" href="{{ url_for('feedback_alle', toets=toets_id) }}">Uitgebreide stroken</a>
+  <span class="bij">Vier per A4. Vouw onder de stippellijn om: de leerling schat eerst zelf in, en kijkt dan pas naar de uitslag.</span>
+</div>
+<div class="kortvellen">
+{% for f in stroken %}
+<div class="kortstrook">
+  <h2>{{ f.naam or f.leerling_id }}</h2>
+  <div class="wie">{{ f.klas }} · {{ f.vak }} · {{ f.titel.split(' ')[0] }} · {{ f.datum }}</div>
+  <div class="vooraf"><b>Eerst zelf:</b> hoeveel procent van de punten denk je dat je hebt? <span class="lijn"></span> %</div>
+  <h3>Dit ging goed</h3>
+  <ul>{% for g in f.goed %}<li>{{ g }}</li>{% else %}<li>Je hebt de toets gemaakt: daar bouwen we op.</li>{% endfor %}</ul>
+  <h3>Jouw volgende stap</h3>
+  <p style="margin:0"><b>{{ f.stap.stap }}</b>{% if f.stap.hoe %} {{ f.stap.hoe }}{% endif %}</p>
+  <div class="vouw">Jouw uitslag: <b>{{ f.totaal_pct }}%</b> van de punten. Verschil met je inschatting: <span class="lijn"></span> procentpunt.
+    Zat je er meer dan 10 naast? Kijk dan bij de volgende toets vaker je antwoord na.</div>
+</div>
+{% endfor %}
+</div>
+{% endblock %}

@@ -768,6 +768,8 @@ def feedback_alle():
     if not stroken:
         return render_template("leeg.html", titel="Feedbackstroken",
                                tekst="Er staan nog geen definitieve scores in de database.")
+    if request.args.get("kort"):
+        return render_template("feedback_kort.html", stroken=[rapport.kort(f) for f in stroken], toets_id=toets_id)
     return render_template("feedback.html", stroken=stroken, toets_id=toets_id, alle=True)
 
 
