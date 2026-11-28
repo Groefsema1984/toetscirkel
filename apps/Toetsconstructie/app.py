@@ -102,6 +102,41 @@ def lijst_bronnen():
                         "kb": round(p.stat().st_size / 1024), "gewijzigd": datetime.datetime.fromtimestamp(p.stat().st_mtime).strftime("%Y-%m-%d")})
     return uit
 
+def leerjaar(klas):
+    m = re.search(r"\d", str(klas or "")); return int(m.group()) if m else None
+
+def standaardpakket(vak, niveau, klas="", bronnen=None):
+    """Wat altijd meegaat bij een toets van dit vak, niveau en leerjaar (alleen uit de kennisbank):
+    00 richtlijnen (alleen de nieuwste), lay-out, sjabloon, checklist; 01 eindtermen, syllabus, examenprogramma, PTA, PTO,
+    kerndoelen en leerlijn onderbouw, kaders; 02 alleen de examenanalyses (de losse examens niet); 03 rekenregels.
+    Bestanden van een ander niveau, van vmbo basis/kader of van een ander leerjaar doen niet mee."""
+    vak, niveau = (vak or "").lower(), (niveau or "").lower()
+    jaar = leerjaar(klas); onderbouw = jaar is not None and jaar <= (2 if niveau == "mavo" else 3)
+    uit, rl = [], []
+    for b in (bronnen if bronnen is not None else lijst_bronnen()):
+        delen, n = b["pad"].split("/"), b["naam"].upper()
+        if b["map"] != "kennisbank" or len(delen) < 3 or delen[1] not in (vak, "algemeen") or not re.match(r"0[0-3]_", b["naam"]):
+            continue
+        sub = [x.lower() for x in delen[2:-1]]
+        nv = next((x for x in sub if x in ("havo", "vwo", "mavo")), "") or b["niveau"]
+        if (nv and nv != niveau) or "vmbo_bk" in sub or "VMBO_BK" in n:
+            continue
+        if n.startswith("02_") and not re.search(r"EXAMENANALYSE|KERNBEGRIPPEN", n):
+            continue
+        if "ONDERBOUW" in n and jaar is not None and not onderbouw:
+            continue
+        if "_PTA_" in n and onderbouw:
+            continue
+        pj = re.search(r"_PTO_.*LEERJAAR_(\d)", n)
+        if pj and int(pj.group(1)) != jaar:
+            continue
+        if re.search(r"toetsconstructie_richtlijnen_v[\d_]+\.txt$", b["naam"]):
+            rl.append(b["pad"]); continue
+        uit.append(b["pad"])
+    if rl:
+        uit.append(max(rl, key=lambda x: tuple(int(n) for n in re.findall(r"\d+", re.search(r"_v([\d_]+)\.txt$", x).group(1)))))
+    return sorted(uit)
+
 # ---------------------------------------------------------------- projecten
 def project_map(pid):
     if not re.fullmatch(r"[A-Za-z0-9_.-]+", pid or ""): abort(400)
@@ -257,12 +292,8 @@ def nieuwe_toets():
     pid = re.sub(r"[^A-Za-z0-9]+", "_", naam).strip("_")[:50] + "_" + uuid.uuid4().hex[:4]
     m = TOETSEN / pid; m.mkdir(parents=True)
     vak, niveau = d.get("vak", "Economie"), d.get("niveau", "Havo")
-    # standaardselectie: de kennisbank van dit vak en de bronnen van dit vak en niveau
-    sel = [b["pad"] for b in lijst_bronnen() if (b["map"] == "kennisbank" and b["vak"] in (vak.lower(), "algemeen")) or
-           (b["map"] == "bronnen" and b["vak"] == vak.lower() and b["niveau"] in (niveau.lower(), ""))]
-    rl = [b["pad"] for b in lijst_bronnen() if re.search(r"toetsconstructie_richtlijnen_v[\d_]+\.txt$", b["naam"])]
-    versie = lambda x: tuple(int(n) for n in re.findall(r"\d+", re.search(r"_v([\d_]+)\.txt$", x).group(1)))
-    if rl: nieuwste = max(rl, key=versie); sel = [x for x in sel if x not in rl] + [nieuwste]
+    # alleen het standaardpakket van dit vak, niveau en leerjaar; de lesstof kiest de docent zelf
+    sel = standaardpakket(vak, niveau, d.get("klas", ""))
     pr = {"id": pid, "naam": naam, "vak": vak, "niveau": niveau, "klas": d.get("klas", ""), "at": d.get("at", ""), "soort": d.get("soort", "schoolexamen"), "status": "intake",
           "selectie": sel, "sessie": None, "aangemaakt": nu()}
     schrijf_json(m / "project.json", pr); return jsonify(pr)
@@ -274,7 +305,8 @@ def toets(pid):
     kern, kf, kw = kern_van(d); mat = lees_json(d / "matrijs.json")
     ia = {p.stem.split("_", 1)[1]: lees_json(p) for p in sorted(d.glob("itemanalyse_*.json"))}
     ev = (d / "evaluatie.md").read_text(encoding="utf-8") if (d / "evaluatie.md").exists() else None
-    return jsonify({"project": pr, "opdracht": opdr, "opdracht_open": open_punten(opdr) if opdr else [], "kern": kern, "kern_fouten": kf, "kern_waarschuwingen": kw,
+    std = standaardpakket(pr.get("vak", ""), pr.get("niveau", ""), pr.get("klas", ""))
+    return jsonify({"project": pr, "standaard": std, "opdracht": opdr, "opdracht_open": open_punten(opdr) if opdr else [], "kern": kern, "kern_fouten": kf, "kern_waarschuwingen": kw,
                     "matrijs_afwijkingen": kwaliteit.vergelijk_matrijs(kern, mat) if kern and mat else [], "itemanalyses": ia, "evaluatie": ev, "matrijs": mat, "bestanden": bestanden_van(d), "verslagen": bouwverslagen(d), "gesprek": gesprek(d), "bezig": pid in LOPEND})
 
 @app.put("/api/toetsen/<pid>")

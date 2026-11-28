@@ -122,3 +122,4 @@ tr.signaal td { background: #fdf6e9; }
 input.zoek { width: 100%; max-width: 420px; padding: 6px 10px; border: 1px solid var(--lijn); border-radius: 6px; margin-bottom: 8px; }
 
 table.matrijs select.code{max-width:150px;font-size:12px}
+.std { background: var(--zacht, #f4f6f8); border-radius: 8px; padding: 10px 12px; margin-bottom: 10px; display: flex; gap: 10px; flex-wrap: wrap; align-items: center; }

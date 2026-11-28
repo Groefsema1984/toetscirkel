@@ -1,0 +1,260 @@
+# Examenprogramma economie vmbo — economie.pdf
+(bron: economie.pdf; tekst automatisch uitgelezen)
+
+--- pagina 1 ---
+Examenprogramma economie 
+ 
+ 
+Informatiewijzer 
+Preambule           1 
+Leeswijzer           2 
+economie           3 
+ 
+ 
+1. Preambule 
+ 
+De zes algemene onderwijsdoelen die voor alle vakken en sectoren in het vmbo gelden, zijn 
+ 
+1 Werken aan vakoverstijgende thema's 
+De leerling leert, in het kader van een brede en evenwichtige oriëntatie op mens en samenleving, enig 
+zicht te krijgen op relaties met de persoonlijke en maatschappelijke omgeving. 
+Daarbij wordt expliciet aandacht besteed aan: 
+1.1 het kennen van en omgaan met eigen en andermans normen en waarden; 
+1.2 het onderkennen van en omgaan met de verschillen tussen de seksen; 
+1.3 de relatie tussen de mens en de natuur en het concept van duurzame ontwikkeling; 
+1.4 het functioneren als democratisch burger in een multiculturele samenleving, ook in 
+internationaal verband; 
+1.5 het op een voor henzelf en anderen veilige manier functioneren in de beroepspraktijk en in 
+eigen omgeving; 
+1.6 de maatschappelijke betekenis van technologische ontwikkeling, waaronder met name 
+moderne informatie- en communicatietechnologie; 
+1.7 de maatschappelijke betekenis van betaalde en onbetaalde arbeid; 
+1.8 de verworvenheden en mogelijkheden van kunst en cultuur, waaronder ook de media. 
+ 
+2 Leren uitvoeren 
+De leerling leert in zoveel mogelijk herkenbare situaties, mede met gebruikmaking van ICT, een aantal 
+schoolse vaardigheden verder te ontwikkelen. 
+Het gaat daarbij om: 
+2.1 Nederlandse en Engelse teksten lezen en beluisteren; 
+2.2 schriftelijke en mondelinge teksten produceren in correct Nederlands; 
+2.3 informatie in verschillende gegevensbestanden opzoeken, selecteren, verzamelen en 
+ordenen; 
+2.4 de rekenvaardigheden hoofdrekenen, rekenregels gebruiken, meten en schatten toepassen; 
+2.5 voldoen aan eisen van milieu, hygiëne, gezondheid en ergonomie; 
+2.6 doelmatig en veilig omgaan met materialen, gereedschappen en apparatuur; 
+2.7 Computervaardigheden. 
+ 
+3 Leren leren 
+De leerling leert, mede met gebruikmaking van ICT, zoveel mogelijk eigen kennis en vaardigheden op 
+te bouwen. Daartoe leert hij onder andere een aantal strategieën die het leer- en werkproces kunnen 
+verbeteren. 
+Het gaat daarbij om: 
+3.1 informatie beoordelen op betrouwbaarheid, representativiteit en bruikbaarheid, informatie 
+verwerken en benutten; 
+3.2 strategieën gebruiken voor het aanleren van nieuwe kennis en vaardigheden zoals 
+memoriseren, aantekeningen maken, schematiseren, verbanden leggen met aanwezige 
+kennis; 
+3.3 strategieën gebruiken voor het begrijpen van mondelinge en schriftelijke informatie; 
+3.4 op een doordachte wijze keuzeproblemen oplossen; 
+3.5 een eenvoudig bedrijfsmatig, natuurwetenschappelijk of maatschappelijk vraagstuk planmatig 
+onderzoeken; 
+3.6 persoonlijke ervaringen en opdrachten van anderen verwerken in woord, klank, beeld en 
+beweging; 
+3.7 op basis van argumenten tot een eigen standpunt komen.
+
+--- pagina 2 ---
+4 Leren communiceren 
+De leerling leert, mede via een proces van interactief leren, een aantal sociale en communicatieve 
+vaardigheden verder te ontwikkelen. 
+Het gaat daarbij om: 
+4.1 elementaire sociale conventies in acht nemen; 
+4.2 overleggen en samenwerken in teamverband; 
+4.3 passende gesprekstechnieken hanteren; 
+4.4 verschillen in meningen en opvattingen benoemen en hanteren; 
+4.5 culturele en seksegebonden verschillen tussen mensen benoemen en hanteren; 
+4.6 omgaan met formele en informele afspraken, regels en procedures; 
+4.7 zichzelf en eigen werk presenteren. 
+5 Leren reflecteren op het leer- en werkproces 
+De leerling leert, door te reflecteren op het eigen cognitief en emotioneel functioneren, zicht te krijgen 
+op en sturing te geven aan het eigen leer- en werkproces. 
+Het gaat daarbij om: 
+5.1 een leer- en/of werkplanning maken; 
+5.2 het leer- en/of werkproces bewaken; 
+5.3 een eenvoudige product- en procesevaluatie maken en hieruit conclusies trekken. 
+6 Leren reflecteren op de toekomst 
+De leerling leert, door te reflecteren op het eigen cognitief en emotioneel functioneren, zicht te krijgen 
+op de eigen toekomstmogelijkheden en interesses. Daarbij wordt expliciet aandacht besteed aan: 
+6.1 het inventariseren van de eigen mogelijkheden en interesses; 
+6.2 het onderzoeken van de mogelijkheden voor verdere studie; 
+6.3 het zicht krijgen op beroepen, de beroepspraktijk en actuele ontwikkelingen daarbinnen; 
+6.4 de rol en het belang van op school geleerde kennis, inzicht en vaardigheden voor het 
+maatschappelijk leven, dagelijks leven, vrije tijd, vrijwilligerswerk; 
+6.5 de kenmerken van de arbeidsmarkt op dit moment en in de nabije toekomst; 
+6.6 de organisatie van branches en bedrijven; 
+6.7 het beoordelen van de eigen mogelijkheden en interesses in het licht van vervolgstudie, 
+beroepen en maatschappelijk functioneren; 
+6.8 het kunnen maken van een verantwoorde keuze voor een vervolgopleiding. 
+6.9 voor het vmbo-tl: het kunnen vastleggen van de loopbaanontwikkeling in een loopbaandossier 
+zoals bedoeld in bijlage 3 van de Regeling examenprogramma’s voortgezet onderwijs.
+
+--- pagina 3 ---
+2. Leeswijzer 
+ 
+Hieronder worden de examenprogramma's per vak gedefinieerd in exameneenheden met de 
+bijbehorende code. Elke exameneenheid bestaat uit één of meer eindtermen. In de kolommen achter 
+de exameneenheden staat aangegeven door middel van een X voor welke leerweg de 
+exameneenheid deel uitmaakt van het examenprogramma. 
+Het centraal examen voor een vak of programma per leerweg heeft betrekking op die 
+exameneenheden die aangeduid  zijn met CE. 
+Het schoolexamen voor een bepaalde leerweg heeft  voor de algemeen vormende vakken in ieder 
+geval betrekking op exameneenheid K3 (Leervaardigheden) en voor de beroepsgerichte vakken op 
+exameneenheid K2 (Professionele vaardigheden). 
+Daarnaast heeft het schoolexamen betrekking op: 
+ - ten minste die exameneenheden die deel uitmaken van het examenprogramma van deze 
+leerweg voor zover zij niet deel uitmaken van het centraal examen voor die leerweg; 
+ - indien het bevoegd gezag daarvoor kiest een of meer  exameneenheden waarop het centraal 
+examen betrekking heeft; 
+ - indien het bevoegd gezag daarvoor kiest: andere vakonderdelen die relevant zijn voor het 
+betreffende vak of examenprogramma, die per kandidaat kunnen verschillen. 
+ 
+Voor bepaalde groepen van verwante beroepsgerichte programma’s in de GL is er een 
+gemeenschappelijk CE. De exameneenheden die horen bij deze gemeenschappelijke centrale 
+examens in de GL hebben een nieuwe vakcode gekregen gevolgd door een nummering in Romeinse 
+cijfers. Dit betreft de volgende groepen van beroepsgerichte programma’s GL: 
+ - Metaaltechniek, elektrotechniek, installatietechniek, instalektro, metalektro (met als codering 
+voor het gezamenlijke CE: MEI) 
+ - Uiterlijke verzorging, verzorging, zorg-en-welzijn-breed (met als codering voor het 
+gezamenlijke CE: ZWG) 
+ - Consumptief-breed, consumptief-horeca, consumptief-bakken (met als codering voor het 
+gezamenlijke CE: COG) 
+ - Administratie,  handel en administratie, handel en verkoop, mode en commercie (met als 
+codering voor het gezamenlijke CE: HAV).
+
+--- pagina 4 ---
+3. economie 
+ 
+  BB KB GL/TL 
+EC/K/1 Oriëntatie op leren en werken 
+ 
+   
+1. De kandidaat kan zich oriënteren op de eigen loopbaan en 
+het belang van economie in de maatschappij. 
+ 
+X X X 
+EC/K/2 Basisvaardigheden 
+ 
+   
+2. De kandidaat kan basisvaardigheden toepassen die 
+betrekking hebben op communiceren, samenwerken en 
+informatie verwerven en verwerken. 
+ 
+X X X 
+EC/K/3 Leervaardigheden in het vak economie 
+ 
+CE CE CE 
+3. De kandidaat kan strategische vaardigheden toepassen die 
+bijdragen tot de ontwikkeling van het eigen leervermogen en 
+het vermogen met economische vaktaal te communiceren 
+en onderzoek te doen. 
+ 
+X X X 
+EC/K/4A Consumptie 
+ 
+CE CE CE 
+4. De kandidaat heeft inzicht in aspecten van het 
+consumentengedrag, zoals keuzes, behoeften, inkomen en 
+in de functies van het geld, lenen en sparen en kan dit 
+inzicht toepassen in een gegeven casus.  
+ 
+X X X 
+EC/K/4B Consumptie en consumentenorganisaties 
+ 
+   
+5. De kandidaat heeft inzicht in het bankwezen, zoals 
+verkrijgen van vreemd geld, spaarvormen en leningsvormen, 
+en in motieven en kenmerken van verzekeringen en kan 
+hierbij informatie van consumentenorganisaties gebruiken. 
+ 
+X X X 
+EC/K/5A Arbeid en productie 
+ 
+CE CE CE 
+6. De kandidaat heeft inzicht in aspecten van het 
+producentengedrag zoals kosten, opbrengsten, winst, 
+toegevoegde waarde, arbeid, arbeidsverdeling, 
+arbeidsproductiviteit, werkgelegenheid, werkloosheid en kan 
+dit inzicht toepassen in een gegeven casus.  
+ 
+X X X 
+EC/K/5B Arbeid en bedrijfsleven 
+ 
+   
+7. De kandidaat heeft inzicht in de productie van goederen en 
+diensten en in de fasen die een product doorloopt vanaf de 
+producent van grondstoffen tot en met de detaillist/ 
+winkelier, en kan voorbeelden geven van beroepen/ 
+werkzaamheden die typerend zijn voor verschillende 
+economische sectoren. 
+ 
+X X X
+
+--- pagina 5 ---
+BB KB GL/TL 
+EC/K/6 Overheid en bestuur 
+ 
+  CE 
+8. De kandidaat heeft inzicht in de sociale, economische en 
+financiële functies van de overheid en kan dit inzicht 
+toepassen in een gegeven casus. 
+ 
+X X X 
+EC/K/7 Internationale ontwikkelingen 
+ 
+CE CE CE 
+9. De kandidaat heeft inzicht in internationale economische 
+betrekkingen zoals Nederland als open economie, de 
+Europese Unie, ontwikkelingsproblematiek en kan dit inzicht 
+toepassen in een gegeven casus.  
+ 
+X X X 
+EC/K/8 Natuur en milieu 
+ 
+   
+10. De kandidaat heeft inzicht in de samenhang tussen 
+consumptie, productie en het milieu, en kan aan de hand 
+van voorbeelden op het gebied van milieuschade de rol van 
+overheid, maatschappelijke organisaties en individuele 
+personen beschrijven. 
+ 
+X X X 
+EC/V/1 Verrijkingsstof 
+ 
+  CE 
+11. De kandidaat heeft inzicht in de achtergronden van de 
+problematiek betreffende: 
+− de ontwikkeling van het begrotingstekort en de 
+staatsschuld 
+− de systematiek en uitgangspunten van loon- en 
+inkomstenbelasting 
+− de oorzaken en gevolgen van de waardeverandering 
+van geld 
+− de prijscompensatie als middel om koopkrachtverlies 
+tegen te gaan 
+en kan dit inzicht toepassen in een gegeven casus. 
+ 
+  X 
+EC/V/2 Verwerven, verwerken en verstrekken van informatie 
+ 
+   
+12. De kandidaat kan zelfstandig informatie verwerven, 
+verwerken en verstrekken in het kader van het 
+sectorwerkstuk. 
+ 
+  X 
+EC/V/3 Vaardigheden in samenhang 
+ 
+  CE 
+13. De kandidaat kan de vaardigheden uit het kerndeel in 
+samenhang toepassen. 
+ 
+  X

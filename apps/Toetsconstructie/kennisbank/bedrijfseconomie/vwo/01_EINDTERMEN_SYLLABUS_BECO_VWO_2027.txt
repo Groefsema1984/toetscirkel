@@ -1,0 +1,2017 @@
+# Syllabus bedrijfseconomie vwo 2027 — syllabus-bedrijfseconomie-vwo-2027-versie-2.pdf
+(bron: syllabus-bedrijfseconomie-vwo-2027-versie-2.pdf; tekst automatisch uitgelezen)
+
+--- pagina 1 ---
+BEDRIJFSECONOMIE 
+VWO 
+SYLLABUS CENTRAAL EXAMEN 2027 
+      
+Versie 2 – juli 2024
+
+--- pagina 2 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 2 van 42 
+INHOUD 
+VOORWOORD 4 
+1 INLEIDING 5 
+2 EXAMENSTOF VAN CENTRAAL EXAMEN EN SCHOOLEXAMEN VWO 7 
+3 SPECIFICATIE VAN DE EINDTERMEN VOOR HET CE 9 
+3.1 DOMEIN A: VAARDIGHEDEN 9 
+3.2 DOMEIN B: VAN PERSOON NAAR RECHTSPERSOON 12 
+3.3 DOMEIN C: INTERNE ORGANISATIE EN PERSONEELSBELEID 19 
+3.4 DOMEIN D: INVESTEREN EN FINANCIEREN 21 
+3.5 DOMEIN E: MARKETING 24 
+3.6 DOMEIN F: FINANCIEEL BELEID 26 
+3.7 DOMEIN G: VERSLAGGEVING 31 
+4 HET CENTRAAL EXAMEN 33 
+BIJLAGE 1 EXAMENPROGRAMMA BEDRIJFSECONOMIE, ONDERNEMERSCHAP EN  
+FINANCIËLE ZELFREDZAAMHEID VWO 34 
+BIJLAGE 2 SCHEMA UIT HET RAPPORT VAN DE COMMISSIE BOOT 37 
+BIJLAGE 3 UITLEG BIJ DE HANDELINGSWERKWOORDEN 38 
+BIJLAGE 4 STANDAARDFORMULES IN HET CENTRAAL EXAMEN  
+BEDRIJFSECONOMIE HAVO/VWO 39
+
+--- pagina 3 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 3 van 42 
+Toelichting bij de titel van de deze syllabus 
+ 
+Deze syllabus vwo kent diverse wijzigingen ten opzichte van de syllabus. De wijzigingen zijn in 2023 
+gedaan door een syllabuscommissie, nadat een conceptversie via een digitale veldraadpleging werd 
+beoordeeld door docenten bedrijfseconomie. 
+ 
+Daar waar de tekst inhoudelijk is gewijzigd is nieuwe tekst geel gearceerd en tekst die wegvalt 
+doorgestreept. 
+ 
+Bedrijfseconomie is de vakbenaming voor het examenprogramma Bedrijfseconomie, ondernemerschap en 
+financiële zelfredzaamheid. Het advies voor dit vak is in oktober 2014 verschenen onder de titel: ‘Van 
+M&O naar Bedrijfseconomie, ondernemerschap en financiële zelfredzaamheid’. Zie hiervoor de toelichting 
+bij de regeling. 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+ 
+© 2024 College voor Toetsen en Examens, Utrecht. 
+ 
+Alle rechten voorbehouden. Alles uit deze uitgave mag worden verveelvoudigd, opgeslagen in een 
+geautomatiseerd gegevensbestand, of openbaar gemaakt, in enige vorm of op enige wijze, hetzij 
+elektronisch, mechanisch, door fotokopieën, opnamen, of enige andere manier zonder voorafgaande 
+toestemming van de uitgever.
+
+--- pagina 4 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 4 van 42 
+VOORWOORD 
+ 
+De minister heeft de examenprogramma's op hoofdlijnen vastgesteld. In het examenprogramma zijn de 
+exameneenheden aangewezen waarover het centraal examen (CE) zich uitstrekt: het CE-deel van het 
+examenprogramma.  
+ 
+Het College voor Toetsen en Examens (CvTE) geeft in een syllabus, die jaarlijks verschijnt, een 
+toelichting op het CE-deel van het examenprogramma. Behalve een beschrijving van de exameneisen 
+voor een centraal examen kan een syllabus verdere informatie over het centraal examen bevatten. 
+Bijvoorbeeld over een of meer van de volgende onderwerpen: specificaties van examenstof, 
+begrippenlijsten, bekend veronderstelde onderdelen van domeinen of exameneenheden die verplicht zijn 
+op het schoolexamen, bekend veronderstelde voorkennis uit de onderbouw, bijzondere vormen van 
+examinering (zoals computerexamens), voorbeeldopgaven, toelichting op de vraagstelling, toegestane 
+hulpmiddelen. 
+ 
+De functie van een syllabus is een leraar in staat te stellen zich een goed beeld te vormen van wat in het 
+centraal examen wel en niet gevraagd kan worden. Naar zijn aard is een syllabus dus niet een volledig 
+gesloten en afgebakende beschrijving van alles wat op een examen zou kunnen voorkomen. Het is 
+mogelijk, al zal dat maar in beperkte mate voorkomen, dat op een CE ook iets aan de orde komt dat niet 
+met zo veel woorden in deze syllabus staat, maar dat naar het algemeen gevoelen in het verlengde 
+daarvan ligt. 
+ 
+Een syllabus is ook een hulpmiddel voor degenen die zichzelf op een centraal examen voorbereiden. Een 
+syllabus kan ook behulpzaam zijn voor de producenten van leermiddelen en voor nascholingsinstanties. 
+De syllabus is niet van belang voor het schoolexamen. Daarvoor zijn door de SLO handreikingen 
+geproduceerd die niet in deze uitgave zijn opgenomen. 
+ 
+Deze syllabus geldt voor het examenjaar 2027. Syllabi van eerdere jaren zijn niet meer geldig en kunnen 
+van deze versie afwijken. Voor het examenjaar 2028 wordt een nieuwe syllabus vastgesteld. 
+Het CvTE publiceert uitsluitend digitale versies van de syllabi. Dit gebeurt via Examenblad.nl 
+(www.examenblad.nl), de officiële website voor de examens in het voortgezet onderwijs. 
+In de syllabi 2027 zijn de wijzigingen ten opzichte van de vorige syllabus voor het examenjaar 2026 
+duidelijk zichtbaar. De veranderingen zijn geel gemarkeerd. 
+ 
+Een syllabus kan ook tussentijds worden aangepast, bijvoorbeeld als een in de syllabus beschreven 
+situatie feitelijk veranderd is. De aan een centraal examen voorafgaande Septembermededeling is dan 
+het moment waarop dergelijke veranderingen bekendgemaakt worden. Kijkt u voor alle zekerheid 
+jaarlijks in september op Examenblad.nl. 
+ 
+Het CvTE stelt het aantal en de tijdsduur van de toetsen van het centraal examen vast en de wijze 
+waarop het centraal examen wordt afgenomen. Deze vaststelling wordt gepubliceerd in het rooster voor 
+de centrale examens en in de Septembermededeling. 
+ 
+Voor opmerkingen over syllabi houdt het CvTE zich steeds aanbevolen. U kunt die zenden aan 
+info@cvte.nl of aan CvTE, Postbus 315, 3500 AH Utrecht. 
+ 
+De voorzitter van het College voor Toetsen en Examens, 
+Drs. J.H (John) van der Vegt MPM
+
+--- pagina 5 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 5 van 42 
+1 INLEIDING 
+Het vak bedrijfseconomie, ondernemerschap en financiële zelfredzaamheid (in het kort: 
+bedrijfseconomie) is een algemeen vormend keuzevak, dat in verschillende profielen kan worden 
+opgenomen. Voor vwo zijn er 440 studielasturen aan toegekend, voor havo 320 studielasturen. 
+VAN M&O NAAR BEDRIJFSECONOMIE 
+De vernieuwingscommissie Boot heeft in het advies dat in 2014 verscheen (www.slo.nl) al behoorlijk veel 
+duidelijkheid gegeven over de specificaties van het examenprogramma. Het nieuwe vak bedrijfseconomie 
+nadrukkelijk een algemeen vormend vak, waarbij het perspectief van de leerling voorop staat: als 
+toekomstige werknemer of ZZP’er, maar ook als aspirant-ondernemer of als privépersoon die staat voor 
+belangrijke financiële beslissingen in zijn of haar verdere loopbaan. Ten opzichte van het vak M&O heeft 
+er een herijking plaatsgevonden. Het overkoepelende domein B (van persoon naar rechtspersoon) legt 
+via een viertal subdomeinen de verbinding tussen de persoonlijke en de organisatorische invalshoeken 
+van het vak bedrijfseconomie. Domein A geeft aan welke algemene en vakspecifieke vaardigheden de 
+leerling moet beheersen. Zo ontstaan er vakinhoudelijke kruisverbanden waar de leerling mee aan de 
+slag kan. In de bijlage vindt u een schematisch overzicht van de samenhang in het programma (zie 
+bijlage 2). 
+HANDELINGSWERKWOORDEN 
+Er is in deze syllabus gekozen voor een vaste set van handelingswerkwoorden gebaseerd op de 
+taxonomie van Bloom. In elke eindterm en specificatie van een eindterm verwijzen de 
+handelingswerkwoorden naar één van de beheersingsniveaus van Bloom (zie bijlage 3). 
+ 
+Indien bij een eindterm of specificatie van een eindterm een bepaald beheersingsniveau staat, wordt 
+verwacht dat een kandidaat ook de voorafgaande, minder complexe, eenvoudiger beheersingsniveaus 
+beheerst. Bijvoorbeeld als in een specificatie van een eindterm bij een bepaald begrip ‘berekenen’ staat, 
+dan wordt verwacht dat de kandidaat dit begrip ook kan ‘noemen’ en ‘uitleggen’. 
+ 
+Toegepast op bijvoorbeeld de eindterm 11.4: de kandidaat kan de financiële en wettelijke consequenties 
+van samenwonen, trouwen, scheiden, schenken en erven berekenen, zijn de volgende vragen mogelijk: 
+ 
+1 Wat kan het voordeel zijn van trouwen in beperkte gemeenschap van goederen vergeleken met het 
+trouwen op huwelijkse voorwaarden, voor elk van de partners? 
+– is een ‘noem’ vraag. 
+ 
+2 Wat kan het voordeel van trouwen in beperkte gemeenschap van goederen vergeleken met het 
+trouwen op huwelijkse voorwaarden zijn, voor elk van de partners? Motiveer het antwoord. 
+– is een ‘uitleg’ vraag, omdat er ook om een motivatie wordt gevraagd. 
+ 
+3 Bereken aan de hand van de informatiebronnen welk bedrag bij scheiding aan de partners toevalt als 
+zij getrouwd waren op huwelijkse voorwaarden. 
+– is een ‘bereken’ vraag. 
+ 
+In elke eindterm is steeds het handelingswerkwoord gebruikt van het de hoogste niveau dat in de 
+onderstaande gespecificeerde eindtermen wordt gebruikt. Bijvoorbeeld: bij de eindterm 11.2: financiële 
+keuzes met betrekking tot verzekeren, lenen, sparen en beleggen berekenen zijn in de veertien 
+onderliggende gespecificeerde eindtermen (11.2.1 t/m 11.2.14) noemen zesmaal, uitleggen viermaal en 
+berekenen driemaal gebruikt. De vragen in het centraal examen sluiten aan bij het handelingswerkwoord 
+dat is gebruikt in de specificaties van de eindterm. Zo wordt bijvoorbeeld duidelijk bij welke eindterm 
+specificaties berekeningen kunnen worden gevraagd en bij welke niet. 
+Bij enkele gespecificeerde eindtermen onder eindterm 11 (domein van persoon tot rechtspersoon) is 
+naast ‘noemen’ en ‘uitleggen’ apart ‘berekenen’ vermeld. Over deze gespecificeerde eindtermen kan – 
+behalve een ‘noem-vraag’ of een ‘uitleg-vraag’ ook een berekening worden gevraagd. 
+ 
+Het merendeel van de gespecificeerde eindtermen verwijst naar de eerste vier beheersingsniveaus van 
+Bloom. In het eindexamen kan de kandidaat gevraagd worden om op basis van zijn eerder in de opgave 
+gedane berekeningen of analyses een ‘advies’ te formuleren. ‘Adviseren’ is in bijlage 3 een 
+handelingswerkwoord op het hoogste niveau. Hoewel zo’n ‘adviesvraag’ dus in het examen voor kan 
+komen, is omwille van de leesbaarheid en bruikbaarheid van de syllabus dit beheersingsniveau niet
+
+--- pagina 6 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 6 van 42 
+gebruikt in de eindtermen of de specificaties van eindtermen. Indien een kandidaat wordt gevraagd een 
+‘advies’ te geven, zal dit in de regel vergezeld gaan van een handelingswerkwoord van een ander 
+beheersingsniveau.  
+Handelingswerkwoord ‘berekenen’ 
+In domein A 5.3 zijn de rekenkundige en grafische vaardigheden genoemd die de kandidaat bij het 
+handelingswerkwoord ‘berekenen’ moet beheersen. In de eindtermen en specificaties van eindtermen 
+wordt aangegeven welke berekeningen in welke bedrijfseconomische context dit betreft. 
+Handelingswerkwoorden en wetskennis 
+In relatie tot wetskennis worden de handelingswerkwoorden in het centraal examen als volgt gebruikt. 
+Zie bijvoorbeeld 11.4: de kandidaat kan de financiële en wettelijke consequenties van samenwonen, 
+trouwen, scheiden, schenken en erven respectievelijk berekenen en uitleggen. 
+In lijn met de vernieuwingscommissie Boot is het de visie van de syllabuscommissie dat de kandidaat 
+geen wetteksten hoeft te reproduceren kennen. De relevante wetteksten zullen bij de examens in 
+informatiebronnen worden gegeven. De kandidaat moet wetten kunnen toepassen bij bepaalde 
+onderdelen zoals B3 en C2 wetskennis actief beheersen in lijn met de specificatie van de eindtermen. 
+Indien in de eindtermen het handelingswerkwoord ‘noemen’ is gebruikt, moet de leerling kunnen 
+definiëren. Indien het werkwoord ‘uitleggen’ wordt gebruikt dan moet de leerling het begrip/de begrippen 
+kunnen uitleggen, veelal in een relatie tot een in een in het examen gegeven context. 
+ 
+Toegepast op eindterm 11.4 betekent dit dat de kandidaat de financiële consequenties van ‘samenwonen, 
+trouwen, scheiden, schenken en erven, moet kunnen ‘berekenen’ en wettelijke consequenties kunnen 
+‘noemen’ en ‘uitleggen’. In het examen zal aan kandidaten echter niet worden gevraagd waarom 
+bepaalde wetten veranderen of hoe ze zijn veranderd. 
+VERSCHIL HAVO EN VWO 
+In het examenprogramma is er een bepaalde mate van overeenkomst tussen eindtermen voor havo en 
+voor vwo. In de havo-syllabus is gekozen voor de pragmatische insteek van de startende ondernemer. 
+De benadering in de vwo-syllabus is wetenschappelijker, met meer aandacht voor theorievorming en 
+conceptvorming. T.a.v. het domein F2 (financieel beleid: kosten- en winstvraagstukken) komt in de havo-
+syllabus een aantal technieken om kosten en winst te berekenen niet voor. In het subdomein F2 van de 
+vwo syllabus wordt van de kandidaten meer rekenwerk gevraagd, waarbij zij ook een verklaring of 
+toelichting moeten geven.  Bij de andere domeinen is het verschil tussen havo en vwo op tweeërlei 
+gebied: 
+– dezelfde onderwerpen, maar voor vwo meer handelingswerkwoorden op het gebied van analyseren 
+dan van toepassen van hogere denkvaardigheden; 
+– dezelfde onderwerpen, maar vaak met verdieping een grotere complexiteit in de gekozen concepten of 
+contexten dan bij havo.
+
+--- pagina 7 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 7 van 42 
+2 EXAMENSTOF VAN CENTRAAL EXAMEN EN SCHOOLEXAMEN VWO 
+Het examenprogramma bestaat uit de volgende domeinen: 
+Domein A Vaardigheden 
+Domein B Van persoon naar rechtspersoon 
+Domein C Interne organisatie en personeelsbeleid 
+Domein D Investeren en financieren 
+Domein E Marketing 
+Domein F Financieel beleid 
+Domein G Verslaggeving 
+Domein H Keuze-onderwerpen 
+ 
+Het centraal examen 
+Het centraal examen heeft betrekking op de (sub)domeinen A, B, C2, D2, E2, F en G 
+zoals hieronder nader uitgewerkt. 
+ 
+Tabel: 
+Toedeling van de examenstof bedrijfseconomie voor havo en vwo aan centraal examen en schoolexamen.  
+  
+Domein Subdomein in CE moet in 
+SE 
+A Vaardigheden   x x 
+B Van persoon naar rechtspersoon B1 Persoonlijke financiële 
+zelfredzaamheid 
+x x 
+ B2 De oprichting van een eenmanszaak x x 
+ B3 Van eenmanszaak naar rechtspersoon x x 
+ B4 Perspectief op de organisatie x x 
+C Interne organisatie en 
+personeelsbeleid 
+C1 Interne organisatie  x 
+ C2 Personeelsbeleid x  
+D Investeren en financieren D1 Investeren  x 
+ D2 Financieren x  
+E Marketing E1 Doel en organisatie van 
+marketingactiviteiten 
+ x 
+ E2 Marketingbeleid x  
+ E3 Marketing vanuit het perspectief van 
+de consument en de samenleving 
+ x 
+F Financieel beheer F1 Vastleggen van financiële en niet-
+financiële informatie 
+x  
+ F2 Kosten- en winstvraagstukken x  
+G Verslaggeving   x  
+H Keuzeonderwerpen    x 
+ 
+Het schoolexamen heeft betrekking op: 
+– de domeinen en subdomeinen waarop het centraal examen geen betrekking heeft; 
+– indien het bevoegd gezag daarvoor kiest: een of meer domeinen of subdomeinen waarop het centraal 
+examen betrekking heeft;
+
+--- pagina 8 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 8 van 42 
+– indien het bevoegd gezag daarvoor kiest: andere vakonderdelen, die per kandidaat kunnen 
+verschillen. 
+ 
+De SLO ontwikkelde een handreiking voor het schoolexamen. Deze is te vinden op www.slo.nl.
+
+--- pagina 9 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 9 van 42 
+3 SPECIFICATIE VAN DE EINDTERMEN VOOR HET CE 
+3.1 DOMEIN A: VAARDIGHEDEN 
+ 
+Domein A wordt in combinatie met domein B, C2, D2, E2, F en G in het CE getoetst.  
+Subdomein A1: Informatievaardigheden gebruiken 
+1. De kandidaat kan doelgericht informatie zoeken, interpreteren, selecteren en verwerken. 
+ 
+Voor het centraal examen betekent dit dat de kandidaat in gegeven (bedrijfseconomische) contexten relevante 
+informatie moet kunnen analyseren en beoordelen. 
+ 
+In dat verband kan de kandidaat 
+1.1 in relatie tot een gegeven (onderzoeks)vraag informatie beoordelen en daarbij:  
+(a) de informatiebehoefte noemen 
+(b) beschikbare en relevante informatiebronnen analyseren 
+1.2 verworven en/of gegeven informatie vanuit een gegeven (onderzoeks)vraag 
+analyseren en daarbij: 
+(a) informatie beoordelen op bruikbaarheid, betrouwbaarheid en representativiteit 
+(b) informatie analyseren (eventueel rekenkundig), mede met behulp van ICT. 
+Subdomein A5: Onderzoeken 
+5. De kandidaat kan in gespecificeerde contexten onderzoek op basis van vraagstellingen uitvoeren en 
+conclusies trekken uit de onderzoeksresultaten. De kandidaat maakt daarbij gebruik van consistente 
+redeneringen en relevante rekenkundige en wiskundige vaardigheden. 
+ 
+Voor het centraal examen gaat het daarbij om het analyseren en adviseren op basis van de resultaten 
+van een voorgestructureerd bedrijfseconomisch onderzoek. 
+ 
+In dat verband kan de kandidaat 
+5.1 verschillende typen (onderzoeks)vragen noemen en zelfstandig (onderzoeks)vragen 
+opstellen en daarbij onderscheid maken tussen: 
+– beschrijvende/beeldvormende (onderzoeks)vragen 
+– analytisch/verklarende (onderzoeks)vragen 
+– (onderzoeks)vragen met het oog op waardering/standpuntbepaling; 
+5.2 op basis van consistente redeneringen: 
+(a) conclusies opstellen ten aanzien van een (onderzoeks)vraag en deze uitleggen. 
+(b) een advies uitbrengen en dit uitleggen en daarbij: 
+– onderscheid maken tussen 
+a - gegevens (data) en informatie 
+b - feiten en meningen 
+c - oorzaak en gevolg 
+d - probleem en oplossing 
+– in het geding zijnde waarden noemen 
+– eigen opvattingen analyseren 
+– mogelijke consequenties van een standpunt beoordelen 
+– een beargumenteerd standpunt opstellen 
+5.3 berekeningen maken met behulp van relevante rekenkundige en grafische 
+vaardigheden, rekening houdend met:
+
+--- pagina 10 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 10 van 42 
+(a) verbale, grafische tabellarische en wiskundige/rekenkundige gegevens 
+analyseren, mede met gebruikmaking van ICT. 
+(b) de gegevens rekenkundig en/of grafisch uitleggen: 
+– basisrekenvaardigheden in bedrijfseconomische vraagstukken zoals : 
+1. rekenregels optellen, aftrekken, vermenigvuldigen, delen 
+2. positieve en negatieve getallen/breuken/decimalen 
+3. procenten, promillen en percentages 
+4. onderscheid procentuele verandering en procentpunt verandering 
+– vergelijkingen, beschrijvende statistiek en grafieken in bedrijfseconomische 
+vraagstukken zoals: 
+1. werken met eerstegraadsvergelijkingen 
+2. werken met assenstelsels (X en Y) 
+3. waarden bepalen en grafieken tekenen en/of bewerken 
+4. berekeningen maken op basis van grafieken 
+5. indexcijfers  
+6. diagrammen 
+7. tabellen: rijen/kolommen 
+8. machten 
+9. gemiddelden: gewogen en ongewogen. 
+Subdomein A6: Benaderingswijzen 
+6. De kandidaat kan relevante bedrijfseconomische en organisatorische aspecten van een probleem 
+herkennen, zowel binnen een organisatie als in het persoonlijk leven. 
+ 
+Voor het centraal examen betekent dit het noemen van bedrijfseconomische en organisatorische 
+aspecten van een probleem, zowel binnen een organisatie als in het persoonlijk leven. 
+ 
+7. De kandidaat kan bij de oplossing van een bedrijfseconomisch of organisatorisch probleem een 
+bedrijfseconomische denkwijze gebruiken.  
+ 
+Voor het centraal examen betekent dit het opstellen van een bedrijfseconomische denkwijze bij de 
+oplossing van een bedrijfseconomisch of organisatorisch probleem. 
+ 
+8. De kandidaat kan bij veel voorkomende vraagstukken binnen een organisatie op het gebied van: 
+– de interne organisatie en personeelsbeleid 
+– de investeringen en financiering 
+– het marketingbeleid 
+– het financieel beleid 
+– de verslaggeving 
+de bedrijfseconomische en organisatorische dimensie vanuit het perspectief van het management 
+toepassen en analyseren.  
+ 
+Voor het centraal examen betekent dit het analyseren en beoordelen van de bedrijfseconomische en 
+organisatorische dimensie van deze vraagstukken. 
+ 
+9. De kandidaat kan bedrijfseconomische en organisatorische perspectieven en daaruit voortvloeiende 
+belangen onderkennen van de diverse betrokkenen bij de organisatie. 
+ 
+Voor het centraal examen betekent dit dat de kandidaat deze perspectieven en belangen kan noemen.
+
+--- pagina 11 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 11 van 42 
+In dat verband kan de kandidaat 
+9.1 bedrijfseconomische perspectieven noemen die de diverse betrokkenen bij de 
+organisatie kunnen hebben; 
+9.2 bedrijfseconomische belangen noemen die uit de verschillende perspectieven kunnen 
+voortvloeien. 
+ 
+10. De kandidaat kan: 
+– bedrijfseconomische werkwijzen toepassen; 
+– bedrijfseconomische begrippen gebruiken; 
+– bedrijfseconomische grootheden gebruiken; 
+– bedrijfseconomische relaties analyseren. 
+ 
+Voor het centraal examen gaat het daarbij om het toepassen opstellen van bedrijfseconomische 
+werkwijzen, het gebruiken uitleggen van bedrijfseconomische begrippen en grootheden en het analyseren 
+van bedrijfseconomische relaties.
+
+--- pagina 12 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 12 van 42 
+3.2 DOMEIN B: VAN PERSOON NAAR RECHTSPERSOON 
+ 
+De kandidaat kan (maatschappelijke) vraagstukken met persoonlijke financiële consequenties herkennen 
+en financieel onderbouwde keuzes maken. Hij kan kenmerken van verschillende rechtsvormen 
+beschrijven en, in het bijzonder, het proces voor en rond de oprichting van een eenmanszaak 
+beschrijven en de rol van de ondernemer beoordelen. 
+Subdomein B1: Persoonlijke financiële zelfredzaamheid 
+ 
+11. De kandidaat kan vraagstukken met persoonlijke financiële consequenties herkennen en analyseren 
+en (financieel) onderbouwde keuzes maken. 
+ 
+Voor het centraal examen betekent dit dat de kandidaat de financiële consequenties van keuzes bij 
+persoonlijke vraagstukken kan onderbouwen uitleggen en berekenen (korte en lange termijn) en hierover 
+een advies kan uitbrengen. 
+ 
+In dat verband kan de kandidaat 
+11.1 bij de keuze voor een opleiding (niet-)financiële overwegingen als  
+− een opleiding is een investeringsvraagstuk;  
+− het belang van een opleiding voor het individu en voor de samenleving 
+uitleggen. 
+11.2 Adviseren over Analyseren van financiële keuzes met betrekking tot verzekeren, 
+lenen, sparen en beleggen. 
+ 11.2.1 de voor- en nadelen van zich wel of niet verzekeren uitleggen. 
+ 11.2.2 het onderscheid de verschillen tussen een levensverzekering en een 
+schadeverzekering noemen. 
+ 11.2.3 de verschillen tussen consumptief krediet en hypothecair krediet noemen. 
+ 11.2.4 de financiële gevolgen van krediet voor de kredietnemer, noemen. 
+ 11.2.5 de periodieke interestbedragen, de periodieke aflossingsbedragen en de 
+schuldrest bij de vormen van consumptief krediet en hypothecair krediet berekenen. 
+ 11.2.6 het verschil tussen enkelvoudige en samengestelde interest uitleggen. 
+ 11.2.7 de interest op basis van enkelvoudige interest berekenen. 
+ 11.2.8 de contante waarde en de eindwaarde van een kapitaal berekenen op basis 
+van samengestelde interest.  
+ 11.2.9 de contante waarde en de eindwaarde van een reeks gelijke bedragen 
+berekenen op basis van samengestelde interest.  
+ 11.2.10 de voor- en nadelen van vrijwillig sparen en verplicht sparen uitleggen. 
+ 11.2.11 de verplichte spaarvorm van het bedrijfspensioen noemen. 
+ 11.2.10 de voor- en nadelen van vrij opneembare en niet-vrij opneembare 
+spaarvormen uitleggen. 
+ 11.2.11 de vermogenstitels waarin belegd kan worden noemen. 
+ 11.2.12 de verschillen in risico en rendement tussen aandelen, obligaties en 
+beleggingsfondsen de vermogenstitels analyseren uitleggen. 
+  • verzekeren • levensverzekering • schadeverzekeringen
+
+--- pagina 13 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 13 van 42 
+• lenen • consumptief krediet 
+- persoonlijke lening 
+- koop op afbetaling 
+- huurkoop 
+- private lease 
+- credit card 
+• hypothecaire krediet lening 
+• interest- en aflossingsverplichtingen 
+• financiële gevolgen 
+• Bureau Krediet Registratie (BKR) 
+• sparen • enkelvoudige en samengestelde interest 
+• contante waarde 
+• eindwaarde 
+• direct opneembare en niet-direct 
+opneembare spaartegoeden 
+• bedrijfspensioen als een vorm van 
+verplicht sparen 
+• beleggen / vermogenstitels 
+ 
+ 
+• vermogenstitels 
+• aandelen 
+• obligaties 
+• beleggingsfondsen 
+• effectenbeurs 
+• call-opties en put-opties  
+11.3 De financiële gevolgen van de keuze voor het huren of kopen van een woonhuis 
+financieel analyseren. 
+ 11.3.1 de verplichtingen van de huurder noemen en de financiële gevolgen ervan 
+voor de huurder uitleggen. 
+ 11.3.2 de functie van de verschillende partijen op de hypotheekmarkt noemen. 
+ 11.3.3 de vormen van hypothecaire lening krediet: lineaire lening hypotheek en 
+annuïteiten lening hypotheek noemenuitleggen. 
+ 11.3.4 de voor- en nadelen met betrekking tot de interest- en aflossingsverplichting 
+van de genoemde hypotheekvormen voor de hypotheekgever noemen en berekenen. 
+ 11.3.5 de voordelen en nadelen financiële gevolgen, inclusief de fiscale, van de 
+genoemde hypotheekvormen voor de hypotheekgever analyseren. 
+Belangrijkste 
+begrippen 
+• huren 
+• kopen 
+ 
+• partijen op hypotheekmarkt • bank hypotheeknemer 
+• hypotheekgever 
+• hypotheekadviseur 
+• makelaar 
+• notaris 
+• taxateur 
+• hypothecaire lening krediet • lineaire lening hypotheek 
+• annuïteiten lening hypotheek 
+• recht van hypotheek 
+• interest 
+• aflossingsbedrag 
+11.4 de financiële en wettelijke consequenties van samenwonen, trouwen, scheiden, 
+schenken en erven noemen uitleggen en berekenen. 
+ 11.4.1 de verschillende registratievormen voor samenwonen noemen. 
+ 11.4.2 de verschillen tussen “huwelijkse voorwaarden” / “partnerschapsvoorwaarden” 
+en “in beperkte gemeenschap van goederen” noemen.
+
+--- pagina 14 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 14 van 42 
+ 11.4.3 de financiële consequenties van scheiden op het gebied van 
+scheidingsprocedure, partnerpensioenrechten kinderalimentatie en partneralimentatie 
+noemen en berekenen, gegeven de inhoud van de wet. 
+ 11.4.4 de wettelijke en fiscale consequenties inzake schenking als gevolg van de 
+schenkovereenkomst noemen, uitleggen en berekenen. 
+ 11.4.5 de wettelijke en fiscale consequenties van erven noemen uitleggen en 
+berekenen. 
+Belangrijkste 
+begrippen 
+• samenwonen zonder 
+samenlevingscontract 
+• samenwonen met 
+samenlevingscontract 
+ 
+• trouwen 
+• geregistreerd partnerschap 
+ 
+• in beperkte gemeenschap van 
+goederen 
+• op huwelijkse voorwaarden/ 
+partnerschapsvoorwaarden 
+• scheiden • partnerpensioenrechten 
+• alimentatie 
+• schenken • overeenkomst om niet 
+• schenkbelasting 
+• belastingvrijstelling 
+• vrijstellingen bij schenkingen aan 
+ANBI 
+• erven • testament 
+• erfgenamen 
+• onterven 
+• legitieme portie 
+• verwerpen 
+• aanvaarding onder voorrecht van 
+boedelbeschrijving / beneficiair 
+aanvaarden 
+• zuiver aanvaarden 
+• erfbelastingen en vrijstellingen
+
+--- pagina 15 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 15 van 42 
+Subdomein B2: De oprichting van een eenmanszaak 
+12. De kandidaat kan het proces voor en rond de oprichting van een eenmanszaak beschrijven, in de rol 
+van ondernemer toepassen en analyseren. 
+ 
+Voor het centraal examen betekent dit dat de kandidaat het proces voor en rond de oprichting van een 
+eenmanszaak kan uitleggen en in de rol (en de keuzes) van de ondernemer hierin kan beoordelen. 
+ 
+In dat verband kan de kandidaat 
+12.1 de voor- en nadelen van een arbeidsrelatie versus zelfstandig ondernemerschap 
+beoordelen. 
+12.2 in de rol van ondernemer het (creatieve) proces voor de oprichting van een 
+eenmanszaak beoordelen. 
+ 12.2.1 de benaderingswijzen van ondernemerschap volgens essenties van causation 
+en effectuation noemen. 
+ 12.2.2 de verschillende fasen noemen bij het proces van causation: marktdefinitie, 
+segmentatie/richten en positioneren. 
+ 12.2.3 de verschillende fasen noemen bij het proces van effectuation: nieuwe 
+markten, strategische partners toevoegen en stakeholders betrekken. 
+ 12.2.4 beoordelen in hoeverre de uitvoering van causation en effectuation bijdragen aan 
+de realisatie van de ondernemersdoelstelling. 
+Belangrijkste 
+begrippen 
+• causation • marktdefinitie, 
+• segmentatie/ richten 
+• positioneren 
+• effectuation • nieuwe markten en uitgaan van 
+beschikbare middelen 
+• strategische partners 
+• stakeholders 
+12.2 in de rol van ondernemer de verschillende onderdelen van een ondernemingsplan 
+opstellen. 
+ 12.2.1 een persoonlijk plan opstellen 
+ 12. 2.2 een marketingplan opstellen 
+ 12. 2.3 een financieel plan opstellen 
+Belangrijkste 
+begrippen 
+• persoonlijk plan • persoonlijke gegevens 
+• persoonlijke motieven 
+• persoonlijke kwaliteiten 
+• marketingplan • marketingmix 
+• marketingdoelstellingen 
+• doelgroepen 
+• concurrentie 
+• het idee 
+• trends en ontwikkelingen 
+• SWOT analyse 
+• product 
+• prijs 
+• promotie 
+• plaats/distributie 
+• doelstellingen 
+• financieel plan • investeringsbegroting 
+• financieringsbegroting 
+• exploitatiebegroting  
+• liquiditeitsbegroting
+
+--- pagina 16 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 16 van 42 
+12.3 de verschillende verplichtingen met betrekking tot de oprichting van een eenmanszaak 
+door een ondernemer noemen. uitleggen. 
+Belangrijkste 
+begrippen 
+• oprichtingsverplichtingen • inschrijving bij Kamer van 
+Koophandel 
+• registratie bij de Belastingdienst 
+• vergunningen
+
+--- pagina 17 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 17 van 42 
+Subdomein B3: Van eenmanszaak naar rechtspersoon 
+13. De kandidaat kan de belangrijkste kenmerken van verschillende rechtsvormen beschrijven. 
+ 
+Voor het centraal examen betekent dit dat de kandidaat de verschillende rechtsvormen kan uitleggen. 
+Aan de hand van de kenmerken kan de kandidaat bepalen welke rechtsvorm voor een organisatie 
+geschikt is en wat de consequenties van deze keuze zijn voor de organisatie. 
+In dat verband kan de kandidaat 
+13.1 in de rol van ondernemer en/of de bestuurder bij de bepaling van de geschikte 
+rechtsvorm voor de eigen organisatie uitleggen. 
+ 13.1.1 het begrip rechtsvorm noemen. 
+ 13.1.1 het verschil tussen natuurlijk persoon en rechtspersoon uitleggen. 
+ 13.1.2 de kenmerken van de rechtsvormen eenmanszaak, vennootschap onder firma 
+(openbare vennootschap), besloten vennootschap, naamloze vennootschap, stichting 
+en vereniging noemen met betrekking tot: 
+- continuïteit  
+- financiering  
+- juridische aansprakelijkheid 
+- belastingen 
+- leiding, besluitvorming en zeggenschap. 
+ 13.1.3 de keuze voor een bepaalde rechtsvorm uitleggen. 
+ 13.1.4 de belangrijkste bevoegdheden rol van de organen binnen een organisatie 
+noemen uitleggen.  
+ 13.1.5 de redenen tot het beëindigen van een organisatie uitleggen. 
+ 13.1.7 de begrippen surseance van betaling en faillissement uitleggen. 
+ 13.1.8 de gevolgen van een surseance van betaling voor de stakeholders uitleggen. 
+ 13.1.6 de gevolgen van een faillissement voor de stakeholders uitleggen. 
+Belangrijkste 
+begrippen 
+• rechtsvorm • natuurlijk persoon 
+• rechtspersoon 
+• eenmanszaak 
+• vennootschap onder firma (openbare 
+vennootschap) 
+• besloten vennootschap 
+• naamloze vennootschap 
+• stichting 
+• vereniging 
+• organen binnen organisatie • bestuur 
+• raad van bestuur 
+• raad van commissarissen 
+• raad van toezicht 
+• ondernemingsraad 
+• medezeggenschapsraad 
+• algemene ledenvergadering 
+• algemene vergadering van 
+aandeelhouders 
+• beëindigen organisatie • surseance van betaling 
+• faillissement 
+• zonder bedrijfsopvolging/verkoop 
+• stakeholders
+
+--- pagina 18 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 18 van 42 
+ 
+Subdomein B4: Perspectief op de organisatie 
+14. De kandidaat kan de rol en plaats van de organisatie in de maatschappij beschrijven. 
+ 
+Voor het centraal examen betekent dit dat de kandidaat de rol en de plaats van de organisatie in de 
+maatschappij kan uitleggen. 
+ 
+In dat verband kan de kandidaat 
+14.1 de verschillende indelingscriteria voor een organisatie uitleggen. 
+ 14.1.1 de absolute omvang en de relatieve omvang van een organisatie uitleggen en 
+berekenen. 
+ 14.1.2 het onderscheid uitleggen tussen een organisatie met een commerciële 
+doelstelling en een organisatie met een niet-commerciële doelstelling. 
+14.2 het bestaansrecht van een organisatie uitleggen. 
+ 14.2.1 uitleggen in welke maatschappelijke behoeften de organisatie voorziet. 
+ 14.2.2 uitleggen welke kansen en bedreigingen vanuit de maatschappij op een 
+organisatie afkomen. 
+de betekenis van maatschappelijk verantwoord ondernemen (MVO) op een organisatie 
+uitleggen.  
+ 14.2.3 de betekenis van de controleverklaring en de rol van de externe accountant in 
+het maatschappelijk verkeer uitleggen. 
+14.3 het concept true pricing uitleggen. 
+Belangrijkste 
+begrippen 
+• absolute omvang 
+• relatieve omvang 
+• marktaandeel (afzet en omzet) 
+ 
+• doelstelling • commercieel 
+• niet-commercieel 
+• maatschappelijke behoeften • product of dienst 
+• werkgelegenheid 
+• innovatie en/of verbetering 
+• belastingopbrengsten 
+• inkomen 
+• circulariteit 
+• maatschappelijk verantwoord 
+ondernemen (MVO) 
+• duurzaamheid 
+• sociale vraagstukken 
+• people, planet, profit 
+• true pricing/true cost 
+accounting 
+• winkelprijs/marktprijs 
+• externe kosten 
+• maatschappelijke kosten en opbrengsten 
+• controleverklaring • verslaggeving
+
+--- pagina 19 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 19 van 42 
+3.3 DOMEIN C: INTERNE ORGANISATIE EN PERSONEELSBELEID 
+  
+De kandidaat kan de interne organisatie van een organisatie beschrijven en deze relateren aan de 
+doelstelling en aard van de organisatie. Hij kan personeelsbeleid beschrijven en daarbij de relatie 
+leggen met de doelstelling en de aard van de organisatie. 
+3.3.1 Subdomein C2: Personeelsbeleid 
+17. De kandidaat kan personeelsbeleid/HRM beschrijven en daarbij de relatie leggen met de doelstelling 
+en de aard van de organisatie.  
+ 
+Voor het centraal examen betekent dit dat de kandidaat het personeelsbeleid van een organisatie kan 
+uitleggen evenals de relatie van dat personeelsbeleid met de doelstelling en de aard van de organisatie, 
+inclusief de relevante wet- en regelgeving. Daarbij kan de leerling keuzes maken in belangrijke aspecten 
+van personeelsbeleid, uitgaande van een bepaalde gegeven personeelsbehoefte, het werven, selecteren 
+en aannemen van personeel en het behouden, motiveren, (bij-) scholen of eventueel afscheid nemen van 
+personeel. 
+ 
+ 
+ 
+In dat verband kan de kandidaat 
+17.1 uitleggen in hoeverre het personeelsbeleid/HRM bijdraagt aan kernwaarden, de 
+bedrijfsdoelen en concurrentiepositie van de organisatie. 
+17.2 de onderdelen met betrekking tot instroomfase, doorstroomfase en 
+uitstroomfase uitleggen. 
+17.3 de verschillende vormen van een arbeidsrelatie voor een organisatie noemen 
+uitleggen. 
+17.2 uitleggen dat het personeel tot het human capital van de organisatie hoort. 
+17.3 de wettelijke eisen noemen  opdat wanneer er sprake is van een individuele 
+arbeidsovereenkomst. 
+17.4 de verschillen tussen de overeenkomst van opdracht voor een ZZP’er en een 
+individuele arbeidsovereenkomst uitleggen. 
+17.5 de belangrijkste vormen van en voorwaarden aan een individuele 
+arbeidsovereenkomst noemen uitleggen.  
+17.6 de verschillen tussen een cao en individuele arbeidsovereenkomst noemen. 
+17.7 de gevolgen van wetgeving met betrekking tot ontslagrecht en Arbo voor de 
+organisatie uitleggen 
+17.8 de bevoegdheden van de ondernemingsraad en van de vakbond noemen en de 
+gevolgen ervan voor de organisatie uitleggen. 
+17.7 de verschillende beloningsvormen noemen en gevolgen voor de organisatie 
+noemen uitleggen. 
+17.10 de onderdelen van het personeelsbeleid uitleggen. 
+17.8 de ontwikkeling van de loonkosten per eenheid product van de organisatie 
+uitleggen en berekenen met betrekking tot de concurrentie of een interne 
+doelstelling. 
+17.12 de ontwikkeling van de kwaliteit, omvang en samenstelling van het 
+personeelsbestand van de organisatie uitleggen met betrekking tot de 
+concurrentie of een interne bedrijfsdoelstelling.  
+17.13 uitleggen in hoeverre de kernwaarden van de organisatie tot uiting komen in het 
+personeelsbeleid en wordt gedragen en/of uitgedragen door het personeel. 
+17.9 de bevoegdheden van de ondernemingsraad/medezeggenschapsraad en van de 
+vakbond noemen en de gevolgen ervan voor de organisatie uitleggen. 
+17.10 de gevolgen van wetgeving met betrekking tot ontslagrecht en Arborecht voor 
+de organisatie uitleggen en berekenen. 
+Belangrijkste 
+begrippen 
+• instroomfase • werving 
+• selectie 
+• vacature 
+• recruiter 
+• aanstelling
+
+--- pagina 20 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 20 van 42 
+• proeftijd 
+• primaire arbeidsvoorwaarden  
+• secundaire arbeidsvoorwaarden 
+• cao 
+• arbeidsrelatie • individuele arbeidsovereenkomst 
+• zzp / freelance / overeenkomst van 
+opdracht  
+• voorwaarden individuele 
+arbeidsovereenkomst 
+• gezagsverhouding 
+• arbeidsverplichting 
+• loon 
+• vormen individuele 
+arbeidsovereenkomst 
+• voor onbepaalde tijd 
+• voor bepaalde tijd 
+• oproepcontract  (nul-uren, minmax 
+, voorovereenkomst) 
+• wetgeving • ontslagrecht 
+• redenen voor ontslag op staande 
+voet via kantonrechter 
+• redenen voor ontslag via UWV 
+(bedrijfseconomisch ontslag en 
+langdurige arbeidsongeschiktheid) 
+• ontslag met wederzijds goedkeuren 
+• arbowetgeving 
+• personeelsvertegenwoordi
+ging ondernemingsraad / 
+medezeggenschapsraad 
+• ondernemingsraad 
+• instemmingsrecht 
+• adviesrecht 
+• initiatiefrecht 
+• informatierecht 
+• vakbond 
+• beloningsvormen • in geld 
+• in aandelen 
+• carrièreperspectief 
+• mogelijkheid tot professionele 
+ontwikkeling 
+  • doorstroomfase  • functieprofielen 
+• functiewaardering 
+• personeelsplanning 
+• werving en selectie 
+• opstellen arbeidscontracten 
+• functioneringsgesprek 
+• beoordelingsgesprek 
+• promotie 
+• demotie 
+• taakroulatie 
+• training en opleiding 
+• functioneren en beoordelen 
+ •  uitstroomfase  • outplacement 
+• ontslag 
+• transitievergoeding 
+• pensioen  
+• exitgesprekken 
+  • kernwaarden en 
+personeelsbeleid 
+• individuele beloningen 
+• ontslagzaken 
+• werkvergunningen 
+• Arbo 
+• Onderzoek personeelstevredenheid
+
+--- pagina 21 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 21 van 42 
+ 
+3.4 DOMEIN D: INVESTEREN EN FINANCIEREN  
+De kandidaat kan bij een investeringsvraagstuk noemen welke gegevens relevant zijn, uitleggen of een 
+investering economisch zinvol is en hierbij verschillende investeringsselectiemethoden analyseren en 
+beoordelen. Hij kan vanuit het perspectief van een organisatie de werking van de vermogensmarkt 
+uitleggen. De kandidaat kan in de context van een financieringsvraagstuk de redenen voor het 
+aantrekken van verschillende types vermogen noemen en uitleggen welke risico’s financiering met 
+vreemd vermogen met zich meebrengen.  
+Subdomein D2: Financieren 
+20. De kandidaat kan vanuit het perspectief van een organisatie de werking van de vermogensmarkt 
+beschrijven. 
+ 
+Voor het centraal examen betekent dit:  
+20-1. dat de kandidaat de verschillende financieringsmogelijkheden voor een startende eenmanszaak 
+/vof kan analyseren uitleggen. 
+ 
+In dat verband kan de kandidaat 
+20.1.1 verschillende financieringswijzen mogelijkheden noemen uitleggen. 
+20.1.2 de voorwaarden die de financiers stellen, analyseren. 
+Belangrijkste 
+begrippen 
+• financieringswijzen 
+mogelijkheden 
+• eigen inbreng middelen 
+• lening via banken 
+• crowdfunding 
+• onderhandse lening 
+• lening overige vermogensverschaffers, 
+inclusief leasemaatschappijen 
+ 
+20-2.  dat de kandidaat de verschillende financieringsmogelijkheden voor een bv en nv kan begrijpen. 
+vanuit het perspectief van een organisatie de werking van de vermogensmarkt kan analyseren. 
+ 
+In dat verband kan de kandidaat 
+20.2.1 verschillende financieringsmogelijkheden in geval van bv en nv uitleggen. 
+20.2.2 het belang van de vermogensmarkt voor een onderneming uitleggen. 
+20.2.2 de verschillen tussen de vermogenstitels noemen. 
+20.2.3 de belangrijkste toezichthouders op de vermogensmarkt noemen en hun rol in de 
+financiële sector uitleggen. 
+20.2.4 het koersverloop en de koersbepalende factoren van obligaties en aandelen uitleggen. 
+in relatie tot veranderingen in de marktrente analyseren. 
+20.2.5 het begrip marktefficiëntie uitleggen ten aanzien van de beurskoersen en de wijze 
+waarop informatie in de koersen wordt verwerkt uitleggen. 
+20.2.6 de invloed van de netto contante waarde van nieuwe projecten op de marktwaarde 
+van de organisatie analyseren. 
+Belangrijkste 
+begrippen 
+• financieringsmogelijkheden • eigen middelen 
+• aandelenkapitaal 
+• lening via banken 
+• crowdfunding 
+• onderhandse lening 
+• obligatielening 
+• converteerbare obligaties 
+• vermogensmarkt • openbaar en onderhands vermogen 
+• marktefficiëntie
+
+--- pagina 22 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 22 van 42 
+• effectenbeurs koersverloop • aandelen  
+• obligaties  
+• beleggingsfondsen 
+• koersverloop en volatiliteit 
+• toezichthouders • Autoriteit Financiële Markten (AFM)  
+• De Nederlandse Bank (DNB)  
+• Autoriteit Consument en Markt (ACM) 
+ • koersbepalende factoren • actualiteit • bedrijfsnieuws (financieel en niet-
+financieel) 
+• beursklimaat 
+• marktrente  
+• marktsentiment 
+• netto contante waarde 
+ 
+21. De kandidaat kan in de context van een financieringsvraagstuk de redenen voor het aantrekken van 
+verschillende types vermogen onderscheiden. 
+ 
+Voor het centraal examen betekent dit dat de kandidaat vanuit het perspectief van een organisatie (een 
+onderneming met aandeelhouders, al dan niet beursgenoteerd) de keuze redenen voor  een 
+financieringsmogelijkheid het aantrekken van verschillende types vermogen kan uitleggen en analyseren. 
+ 
+In dat verband kan de kandidaat 
+21.1 het verschil tussen het maatschappelijk aandelenkapitaal en het geplaatst 
+aandelenkapitaal berekenen. 
+21.2 het onderscheidde verschillen tussen de nominale waarde, beurskoers, emissiekoers 
+en intrinsieke waarde van een aandeel uitleggen en berekenen. 
+21.3 de invloed van het beursklimaat, de beurskoers en de toekomstverwachting op de 
+emissiekoers uitleggen. 
+21.4 het agio op aandelen uitleggen en berekenen. 
+21.5 de verschillen tussen de vormen van lang vreemd vermogen, i.c.m. hypothecaire 
+lening, gewone obligatielening, converteerbare obligatielening en onderhandse lening 
+noemen. 
+21.6 de voor- en nadelen van een converteerbare obligatielening vergelijken met die van 
+een gewone obligatielening. 
+21.7 de voor- en nadelen van de verschillende financieringsmogelijkheden voor de 
+organisatie die vermogen willen aantrekken uitleggen.  
+21.8 het onderscheid de verschillen tussen de  nominale waarde, beurskoers, emissiekoers 
+van een obligatie uitleggen en berekenen. 
+21.9 het agio en disagio op obligaties uitleggen en berekenen. 
+21.10 de verschillen tussen vormen van kort vreemd vermogen, i.c.m. rekening-courant 
+krediet, ontvangen leverancierskrediet en ontvangen afnemerskrediet noemen. 
+21.10 risico’s noemen van de financieringskeuze. 
+21.11 de betekenis van off-balance-sheet risico’s / off-balance-financiering uitleggen en aan 
+de hand van een voorbeeld de aard en impact is van dit soort risico’s analyseren. 
+21.12 uitleggen dat door middel van opties en/of termijncontracten  risico-hedging (risico 
+afdekking) plaats vindt. 
+21.13 de risico’s van opties en termijncontracten analyseren in relatie tot short posities en 
+long posities.
+
+--- pagina 23 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 23 van 42 
+Belangrijkste 
+begrippen 
+• aandelenkapitaal • maatschappelijk aandelenkapitaal 
+• geplaatst aandelenkapitaal 
+• aandeel • nominale waarde  
+• intrinsieke waarde  
+• emissiekoers  
+• agio op aandelen 
+• beurskoers  
+• obligatie • nominale waarde 
+• emissiekoers 
+• agio op obligaties 
+• disagio op obligaties 
+• beurskoers 
+• interbancaire interest 
+• lang vreemd vermogen • hypothecaire lening 
+• onderhandse lening 
+• gewone obligatielening 
+• converteerbare obligatielening 
+• langlopende leaseverplichtingen  
+• kort vreemd vermogen • bankkrediet (rekening-courantkrediet) 
+• ontvangen leverancierskrediet  
+• ontvangen afnemerskrediet 
+ 
+ • risico’s  
+ 
+ 
+• off-balance-sheet/off-balance-financiering 
+• hedgen/afdekken risico 
+• opties (call en put) 
+ • winstverdeling • resultaat voor winstbelasting • vennootschapsbelasting 
+• dividend (stock, cash, gewoon en 
+preferent) in euro’s 
+• dividendbelasting 
+• reservering 
+ 
+22. De kandidaat kan aangeven welke invloed de wijze van financieren heeft op het risico en geëist 
+rendement van het eigen en vreemd vermogen. 
+ 
+Voor het centraal examen betekent dit dat de kandidaat kan analyseren welke invloed de wijze van 
+financieren heeft op het risico en geëist rendement van het eigen en vreemd vermogen. 
+ 
+In dat verband kan de kandidaat 
+ 
+22.1 de gevolgen van de verhouding tussen eigen vermogen/vreemd vermogen voor het 
+interestpercentage op vreemd vermogen en het faillissementsrisico analyseren. 
+22.2 de voorwaarden die vermogensverschaffers stellen uitleggen. 
+ • de verhouding eigen vermogen/vreemd vermogen; 
+ 
+• verhouding tussen vreemd vermogen  en  
+eigen vermogen (risicodragend vermogen) 
+/ vermogensstructuur  
+• faillissementsrisico  
+• hefboomwerking/hefboomformule 
+• geëist rendement / vermogenskostenvoet 
+Belangrijkste 
+begrippen 
+• voorwaarden  
+vermogensverschaffers 
+• onderpand 
+• duurzaamheid 
+• rendementseis 
+• solvabiliteitseis 
+• liquiditeitseis
+
+--- pagina 24 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 24 van 42 
+3.5 DOMEIN E: MARKETING  
+De kandidaat kan uitleggen wat marketing inhoudt, kan marketingdoelstellingen opstellen en kan uitleggen 
+op welke wijze deze doelen gerealiseerd kunnen worden en op welke wijze marketing uitwerkt op de 
+consument en de maatschappij.  
+Subdomein E2: Marketingbeleid 
+25. De kandidaat kan het marketingbeleid van een organisatie beschrijven, analyseren en alternatieven 
+op hoofdpunten afwegen. 
+ 
+Voor het centraal examen betekent dit dat de kandidaat de marketingbesluiten van een bedrijf kan 
+beoordelen in relatie tot de realisatie van de beoogde marketingdoelstellingen met als vertrekpunt de 
+specifieke oplossing die een product biedt voor de klanten. het marketingbeleid kan beoordelen in relatie 
+tot het begrip klantwaardepropositie. 
+ 
+In dat verband kan de kandidaat 
+25.1 de marketingdoelstellingen in relatie tot de ondernemingsdoelstellingen uitleggen.  
+25.2 concrete keuzes uit het marketingbeleid vanuit het 4C en/of 4P model evalueren. 
+25.3 de vier onderdelen instrumenten van de 4P aanbodgerichte marketingmix noemen 
+uitleggen. 
+25.4 de vier onderdelen van de vraaggerichte 4C marketingmix uitleggen. 
+25.5 de verschillen tussen vraaggerichte marketingmix en aanbodgerichte marketingmix 
+uitleggen en analyseren.  
+25.6 op basis van de samenhang tussen de marketinginstrumenten in relatie tot de 
+beoogde marketingdoelstelling,  het marketingbeleid uitleggen. beoordelen 
+25.3  de voor- en nadelen van sponsoring door een organisatie analyseren. 
+25.4  het marketingbeleid op basis van de keuze tussen push- en pull-strategie beoordelen. 
+25.5 de verschillen tussen B2C-, B2B-, C2B- en C2C- marketing noemen en uitleggen. 
+Belangrijkste 
+begrippen 
+• marketingdoelstellingen • marktpositie 
+• markt creëren 
+• marktaandeel 
+• klantbehoud 
+• marktomvang • absoluut 
+• relatief 
+• marktaandeel 
+• marketingmix 4 P’s • productbeleid (merk, garantie, service, 
+kwaliteit) 
+• prijsbeleid (psychologische prijs, 
+afroomprijspolitiek, prijspenetratiepolitiek) 
+• plaatsbeleid (push- en pullstrategie, 
+distributiekanaal) 
+• promotiebeleid (sponsoring, reclame) 
+• productbeleid • soort en type product (materieel / 
+immaterieel) 
+• kwaliteit van de producten 
+• assortimentsgrootte (breed, diep) 
+• merken 
+• verpakking 
+• service en garantie 
+• prijsbeleid • afroompolitiek 
+• penetratiepolitiek 
+• psychologische prijzen 
+• plaatsbeleid • fysieke winkels en/of online 
+• promotiebeleid • reclame
+
+--- pagina 25 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 25 van 42 
+• rol van social media 
+• marketingstrategie • push-strategie 
+• pull-strategie 
+• affiliatie 
+• waardestrategie, klantwaarde  
+• vijfkrachtenmodel van Porter 
+• marketing • B2C (Business to Consumer) 
+• B2B (Business to Business) 
+• C2B (Consumer to Business) 
+• C2C (Consumer to Consumer) 
+• e-marketing en social media 
+ • marketingmix 4 C’s • customer solution • customer cost to satisfy 
+• customer convenience to buy 
+• communication 
+ • customer solution  • behoeften en wensen voor de klant • oplossing voor de klant 
+ • customer cost to satisfy  
+ 
+• prijs-kwaliteitverhouding 
+• transactiekosten 
+• aankoopkosten 
+• waarde 
+ • customer convenience to buy  • gemak, plezier en moeite in gebruikservaring 
+• bruikbaarheid 
+• locatie 
+• tijdsbesparing 
+• personalisering 
+• planning 
+• levering 
+ • communication • wederzijdse communicatie tussen organisatie en klant
+
+--- pagina 26 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 26 van 42 
+3.6 DOMEIN F: FINANCIEEL BELEID  
+De kandidaat kan financiële feiten inventariseren en financiële overzichten opstellen. Hij kan financiële en 
+niet-financiële informatie analyseren en het belang van beide uitleggen voor het besturen van de 
+organisatie. Hij kan voor een handelsonderneming of dienstenonderneming de verschillende 
+kostensoorten noemen, de winst berekenen en de verschillen analyseren.  
+Subdomein F1: Vastleggen van financiële en niet-financiële informatie 
+28. De kandidaat kan financiële feiten inventariseren en verwerken tot financiële overzichten. 
+ 
+Voor het centraal examen betekent dit dat de kandidaat financiële overzichten kan opstellen en 
+analyseren. 
+ 
+In dat verband kan de kandidaat 
+28.1 de gevolgen van financiële feiten, in de context van een eenmanszaak, voor de balans 
+en winst- en verliesresultatenrekening analyseren.  
+NB de kandidaat hoeft geen journaalposten op te stellen.  
+28.2 de kosten op basis van gegeven uitgaven en de opbrengsten op basis van gegeven 
+ontvangsten en vice versa, berekenen ten dienste van de resultaatberekening 
+(periodetoerekeningstelsel).  
+28.3 de samenhang uitleggen tussen een beginbalans, een liquiditeitsbegrotingoverzicht, 
+een exploitatiebegroting en een geprognosticeerde eindbalans opstellen en de 
+verbanden tussen deze overzichten analyseren ten dienste van de interne 
+verslaggeving opstellen. 
+28.4 de samenhang uitleggen tussen een exploitatiebegroting, een geprognosticeerde 
+eindbalans en een liquiditeitsbegroting gegeven de beginbalans. 
+28.4 het onderscheid tussen het periodetoerekeningstelsel en het kasstelsel uitleggen. 
+Belangrijkste 
+begrippen 
+• financiële feiten • inkoop en gelijktijdige ontvangst van 
+goederen en diensten (contant en op 
+rekening)  
+• verkoop en gelijktijdige aflevering van   
+goederen en diensten (contant en op   
+rekening) 
+• aflossen van schulden 
+• interest op schulden 
+• afschrijving (op basis van 
+aanschafwaarde) 
+• btw aangifte verrekening 
+• privéontvangsten en –uitgaven 
+• overige ontvangsten per kas en bank 
+• overige uitgaven per kas en bank 
+• balansmutaties 
+• resultatenrekeningmutaties 
+• financiële overzichten • beginbalans 
+• eindbalans 
+• liquiditeitsbegroting 
+• explotatiebegroting 
+• geprognosticeerde eindbalans 
+• winst- en verliesresultatenrekening 
+• liquiditeitsoverzicht 
+• afzet 
+• verkoopprijs 
+• omzet 
+• kosten 
+• bedrijfsresultaat 
+• financieringsresultaat 
+• incidentele resultaat 
+• resultaat voor winstbelasting
+
+--- pagina 27 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 27 van 42 
+• vennootschapsbelasting 
+• inkomstenbelasting 
+• resultaat na winstbelasting 
+• eigen vermogen 
+• verandering liquide middelen 
+• liquide middelen 
+• gerealiseerde balans 
+• voorraadgrootheden 
+• stroomgrootheden 
+ • overlopende posten • nog te betalen bedragen • nog te ontvangen bedragen 
+• vooruit betaalde bedragen 
+• vooruit ontvangen bedragen 
+ • periodetoerekeningstelsel • kasstelsel • ontvangsten • opbrengsten  
+• uitgaven  
+• kosten 
+ 
+ 
+29. De kandidaat kan financiële en niet-financiële informatie onderscheiden en het belang van beide 
+uitleggen voor het besturen van de organisatie. 
+ 
+Voor het centraal examen betekent dit dat de kandidaat kan aangeven welke financiële en niet-financiële 
+informatiebehoefte voor het management van belang is om het functioneren van een organisatie 
+uitleggen. het noemen van financiële en niet-financiële informatie en het belang ervan uitleggen voor het 
+besturen van een organisatie.  
+ 
+In dat verband kan de kandidaat 
+29.1 het onderscheid de verschillen tussen financiële informatie en niet-financiële informatie 
+uitleggen. 
+29.2 uitleggen welke niet-financiële informatie als managementinformatie relevant is op het 
+terrein van marktontwikkelingen, innovatie, klanten, efficiency en de kwaliteit van 
+processen. het belang van niet-financiële informatie voor het management uitleggen. 
+29.3 kritische succesfactoren noemen aan de hand van prestatie-indicatoren. 
+Belangrijkste 
+begrippen 
+• niet-financiële informatie • personeelsverloop 
+• ziekteverzuim 
+• imago 
+• leveringsbetrouwbaarheid 
+• dataveiligheid 
+• werkgelegenheid 
+• diversiteit en inclusie 
+• innovatiekracht 
+• klanttevredenheid 
+• leveringstermijn 
+• kritische succesfactoren / 
+prestatie-indicator 
+• assortiment 
+• innovatiekracht 
+• leveringstermijn 
+• efficiency  
+• kwaliteit processen / trainingsdagen 
+• klanttevredenheid / klachten 
+• communicatie / frequentie interne 
+communicatie
+
+--- pagina 28 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 28 van 42 
+Subdomein F2: Kosten- en winstvraagstukken 
+30. De kandidaat kan met behulp van diverse methoden de kostprijs berekenen en de verkoopprijs 
+vaststellen. 
+ 
+Achterliggende opvattingen bij domein F2: kosten- en winstvraagstukken. 
+ 
+In dit domein beogen we te laten zien hoe het management van een organisatie inzicht krijgt in de 
+samenhang tussen opbrengsten, kosten en resultaten. Het doel moet zijn dat de organisatie goed inzicht 
+krijgt in de opbrengsten en kosten die aan een periode toegerekend worden en in de kosten die 
+toegerekend kunnen worden aan de geleverde diensten.  
+Ook dient de kandidaat inzicht te hebben in het onderscheid tussen constante en variabele kosten. 
+ 
+In de vorige syllabus lag het accent vooral op de industriële onderneming. De meeste bedrijven in 
+Nederland vindt men in de dienstverlenende sector. Het accent zou daar moeten liggen omdat het 
+tegenwoordig steeds meer gaat om bedrijven die ‘uren’ verkopen. Dat kunnen ZZP-ers zijn, maar ook 
+dienstverlenende organisaties.  
+In dat geval wil men: 
+– Weten wat de vaste en variabele kosten zijn; 
+– Weten welke kosten men kan toerekenen aan een ‘uur’ en welke niet. 
+– Kunnen narekenen of een tarief volledig kostendekkend is. 
+ 
+Per gedeclareerd uur kunnen nagaan hoeveel het heeft bijgedragen aan het dekken van de constante 
+kosten. 
+ 
+Men wil ook inzicht krijgen in het verloop van de financiële stromen. Wat de kandidaat duidelijk moet 
+worden, is dat we het hier hebben over een methodiek om kosten en opbrengsten in de tijd en op basis 
+van verdeelsleutels te alloceren. Het moet duidelijk worden dat uiteindelijk de kasstroom niet wordt 
+beïnvloed door de wijze van boekhouden en dat het resultaat mee afhankelijk is van de 
+waarderingsgrondslagen van de activa. 
+ 
+ 
+In dat verband kan de kandidaat 
+30.1 in de context van een kostenvraagstuk de verschillende kostensoorten uitleggen.  
+ 30.1.1 de verschillende categoriale kostensoorten kunnen noemen. 
+ 30.1.2 uitleggen wat het de verschillen zijn is tussen constante en (proportioneel) 
+variabele kosten. 
+ 30.1.3 uitleggen wat het verschil is tussen de toegerekende kosten van een dienst  en 
+periodekosten. 
+30.2 in de context van een kostenvraagstuk volgens de variabele kosten calculatie en de 
+integrale kostprijs diverse methoden de kosten per geleverde dienst berekenen. 
+ 30.2.1 het tarief/de tarieven berekenen van een dienstverlenende organisatie waarbij 
+alleen de variabele kosten verbijzonderd worden en de constante kosten via een opslag 
+per activiteit worden doorberekend. 
+ 30.2.2 het resultaat van een dienstverlenende onderneming over een periode berekenen 
+waarbij de variabele kosten worden toegerekend aan de in die periode verleende 
+diensten en de constante kosten direct ten laste van de winst- en 
+verliesresultatenrekening worden gebracht (de variabele kostencalculatiemethode). 
+ 30.2.3 de verschillen tussen de integrale kostprijs en de variabele kostprijs uitleggen en 
+berekenen.  
+30.3 De kandidaat kan de verkoopprijs berekenen:
+
+--- pagina 29 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 29 van 42 
+ 30.3.1 de grootte van de verkoopprijs inclusief btw als de verkoopprijs exclusief btw 
+bekend is (en vice versa). 
+ 30.3.2 op basis van de kostprijs via een winstopslag de verkoopprijs berekenen. 
+ 30.3.3 uitleggen wat transfer pricing is en uitleggen hoe dit binnen een bedrijf gebruikt 
+kan worden om door middel van kostenallocatie de winst te beïnvloeden. 
+30.4 een break-even analyse opstellen. 
+ 30.4.1 de break-even afzet en break-even omzet berekenen op basis van de 
+dekkingsbijdrage in euro’s per uur, en in procenten van de omzet. 
+ 30.4.2 de totale opbrengsten, de totale kosten en het totale resultaat grafisch kunnen 
+opstellen. 
+ 30.4.3 een grafische weergave van een break-even analyse kunnen uitleggen. 
+de break-even afzet en de break-even omzet berekenen en grafisch kunnen toepassen 
+en uitleggen. 
+30.5 de resultaatverdeling/winstverdeling1 opstellen 
+30.6  30.6.1 de  kandidaat kan het verschil tussen winst en cashflow uitleggen. (31.1.4 oude 
+versie) 
+ 30.6.2 de kandidaat kan uitleggen dat het resultaat/winst wordt beïnvloed door het 
+gekozen afschrijvingsperiodesysteem en de gekozen waarderingsgrondslag van de 
+activa. (31.1.5 oude versie) 
+Belangrijke 
+begrippen 
+• kostprijsmethode • integrale kostprijs 
+• variabele kostencalculatie 
+ • resultaat • financieringsresultaat • incidenteel resultaat 
+• resultaat voor winstbelasting 
+• vennootschapsbelasting 
+• inkomstenbelasting 
+ • resultaatverdeling • resultaat voor winstbelasting • vennootschapsbelasting 
+• dividend (stock, cash, gewone en 
+preferente aandelen) in euro’s 
+• dividendbelasting 
+• reservering van het resultaat 
+ • break even afzet/omzet • afzet • verkoopprijs 
+• dekkingsbijdrage 
+ 
+ 
+  
+ 
+1 In de syllabus worden ‘winst’ en ‘resultaat’ als synoniemen gezien. In de centrale examens wordt ‘resultaat’ gebruikt.
+
+--- pagina 30 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 30 van 42 
+31. De kandidaat kan voor niet-industriële organisatie de voorcalculatorische en de nacalculatorische 
+resultatenrekening opstellen, verschillen verklaren en passende beheermaatregelen afleiden.  
+In dat verband kan de kandidaat 
+31.1 de voorcalculatorische- en nacalculatorische winst- en verliesresultatenrekening 
+opstellen en de verschillen uitleggen. 
+ 31.1 1. het verschil tussen voorcalculatorische (toegestane) grootheden en 
+nacalculatorische (gerealiseerde) grootheden uitleggen. 
+ 31.1.1 het verschil tussen het voorcalculatorische en het gerealiseerde resultaat  
+berekenen en uitleggen door middel van een verschillenanalyse. 
+ 31.1.2 de verschillenanalyse opstellen op basis van verkoopresultaat en budgetresultaat 
+(prijsresultaat, efficiencyresultaat en bezettingsresultaat). 
+ 31.1.4 De  kandidaat kan het verschil tussen winst en cashflow uitleggen.(verplaatst naar 
+30.6.1) 
+ 31.1.5 De kandidaat kan uitleggen dat de winst wordt beïnvloed door het gekozen 
+afschrijvingssysteem en de gekozen waarderingsgrondslag van de activa. .(verplaatst 
+naar 30.6.2) 
+31.2 de voorraadwaardering kunnen analyseren 
+31.2 uitleggen welke beleidsbeslissingen het management kan koppelen aan de behaalde 
+resultaten per financiële en niet-financiële informatiecategorie. 
+ 31.3.1 uitleggen wat bedoeld wordt met niet-financiële informatie en het belang van 
+social accounting verklaren 
+ 31.2.1 uitleggen dat niet-financiële informatie een belangrijk onderdeel is van 
+risicomanagement en dat het de ondernemingsresultaten kan beïnvloeden. 
+ 31.3.3 uitleggen dat niet-financiële informatie gebruikt kan worden om de waarde van 
+immateriële activa duidelijk te maken voor stakeholders.  
+Belangrijke 
+begrippen 
+• opbrengsten 
+• constante/variabele Kosten 
+• toegerekende kosten en periode 
+kosten 
+• omzet 
+• proportionele variabele kosten  
+ 
+ • btw • te vorderen btw • te betalen btw 
+• af te dragen btw 
+ • kosten per geleverde dienst 
+ 
+• variabele kostencalculatiemethode 
+• winstopslag 
+• winstmarge 
+• transfer pricing 
+ • resultaat / winst • cashflow  
+ • verschillenanalyse • verkoopresultaat • budgetresultaat 
+• prijsresultaat 
+• efficiencyresultaat 
+• bezettingsresultaat 
+ • afschrijvingssystemen vaste activa • vast percentage aanschafwaarde 
+ • waarderingsgrondslag activa • historische uitgaafprijs • actuele waarde 
+• herwaardering zonder 
+inhaalafschrijving 
+• liquiditatiewaarde 
+ • voorraad goederen waardering • vaste verrekenprijs • prijsverschil bij inkoop
+
+--- pagina 31 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 31 van 42 
+3.7 DOMEIN G: VERSLAGGEVING 
+De kandidaat kan een eenvoudige jaarrekening van een organisatie analyseren. 
+ 
+32. De kandidaat kan de jaarrekening van een organisatie (zoals een MKB-bedrijf) analyseren en 
+evalueren. 
+ 
+Voor het CE betekent dit dat de kandidaat op basis van de analyse van een eenvoudige  
+jaarrekening van een organisatie zoals van een MKB-bedrijf kan analyseren en beoordelen tot 
+besluitvorming kan komen vanuit het perspectief van derden, bijvoorbeeld beleggers, banken en 
+investeerders. 
+In dat verband kan de kandidaat 
+32.1 uitleggen wat de verschillende posten op de balans en winst- en verlies 
+resultatenrekening van de jaarrekening inhouden. 
+32.2 uitleggen wat de relevantie is van “niet uit de balans blijkende verplichtingen en 
+risico’s”. 
+32.2 financiële kengetallen ter beoordeling van de onderneming door de stakeholder 
+berekenen: 
+- liquiditeitsratio’s: current ratio, quick ratio 
+- solvabiliteitsratio’s: elk verhoudingsgetal EV/VV/TV  
+- rentabiliteitsratio’s: resultaat per aandeel, REV, RTV, IVV, cash flow per aandeel 
+32.3 uitleggen welke voor- en nadelen zijn verbonden aan het hanteren van kengetallen. 
+32.4 aan de hand van (kengetallen van) twee opeenvolgende balansen en/of winst- en 
+verliesresultatenrekeningen de ontwikkeling analyseren van de organisatie op het 
+terrein van de financiële structuur, liquiditeit, solvabiliteit, rentabiliteit en cashflow. 
+32.6 het DuPont schema kunnen analyseren. 
+32.7 de invloed van verschillende wet- en regelgevingen op de jaarrekening noemen. 
+32.85 de relatie tussen financiële en niet-financiële verslaggeving uitleggen. 
+Belangrijkste 
+begrippen 
+• jaarverslag • bestuurverslag 
+• jaarrekening 
+• accountantsverklaring 
+• sociaal jaarverslag  
+• duurzaamheid jaarverslag 
+• MVO jaarverslag 
+• social accounting 
+ 
+ 
+• verduurzaming 
+• circulariteit 
+• diversiteit en inclusie 
+• jaarrekening 
+ 
+• balans 
+• winst- en verliesresultatenrekening 
+• vaste activa • immateriële vaste activa: 
+o kosten van onderzoek en ontwikkeling 
+o vergunningen/concessies 
+o octrooien/patenten 
+o goodwill 
+• materiële vaste activa 
+• financiële vaste activa: 
+o deelnemingen 
+o lang lopende leningen 
+• vlottende activa 
+ 
+• voorraad 
+• debiteuren 
+• effecten 
+• overlopende posten 
+• liquide middelen 
+o te vorderen btw
+
+--- pagina 32 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 32 van 42 
+eigen vermogen • eigen vermogen (bij eenmanszaak) 
+• vermogen firmant (bij vof) 
+• aandelenkapitaal, reserves en resultaat 
+lopende boekjaar(bij bv en nv) 
+• algemene reserve 
+• herwaarderingsreserve  
+• agioreserve 
+• schulden op lange termijn  
+lang vreemd vermogen 
+ 
+• hypothecaire lening 
+• onderhandse lening 
+• obligatielening 
+• converteerbare obligaties 
+• verplichtingen op korte termijn 
+kort vreemd vermogen 
+• crediteuren 
+• rekening-courantkrediet 
+• overlopende posten/transitorische posten 
+•  te betalen btw 
+• voorzieningen • onderhoudsvoorziening 
+• garantievoorziening 
+• pensioenvoorziening 
+niet uit de balans blijkende 
+verplichtingen en risico’s 
+•  
+ • winst- en verliesresultatenrekening   • omzet • kosten 
+• resultaat 
+EBIT(DA), resultaat voor interest, 
+belastingen (afschrijving en amortisatie) 
+• waardering en afschrijving • actuele waarde 
+• herwaardering en afwaardering 
+• financiële kengetallen  • liquiditeitsratio 
+o current ratio 
+o quick ratio 
+• solvabiliteitsratio’s 
+o EV 
+o VV 
+o TV 
+• rentabiliteitsratio 
+o resultaat per aandeel 
+o cash flow per aandeel 
+o REV 
+o RTV 
+o IVV 
+o dividendrendement 
+o beleggersrendement 
+• hefboomwerking en interestmarge  
+• DuPont schema • Omloopsnelheid 
+• resultaatmarge 
+• controleverklaring van de 
+accountant 
+• wet- en regelgeving 
+ • stakeholders • belanghebbenden
+
+--- pagina 33 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 33 van 42 
+4 HET CENTRAAL EXAMEN 
+4.1 ZITTINGEN 
+Raadpleeg hiervoor Het Examenblad, www.examenblad.nl 
+4.2 VAKSPECIFIEKE REGELS CORRECTIEVOORSCHRIFT 
+Voor dit examen is de volgende vakspecifieke regel vastgesteld: voor rekenfouten worden geen punten 
+afgetrokken. Wanneer echter de kandidaat bij een berekening kennelijk verzuimd heeft door schatting 
+controle op het antwoord uit te oefenen, wordt voor deze fouten 1 punt afgetrokken tot een maximum 
+van 2 punten per opgave.  
+4.3 HULPMIDDELEN 
+Raadpleeg hiervoor Het Examenblad, www.examenblad.nl
+
+--- pagina 34 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 34 van 42 
+BIJLAGE 1 EXAMENPROGRAMMA BEDRIJFSECONOMIE, ONDERNEMERSCHAP 
+EN FINANCIËLE ZELFREDZAAMHEID VWO 
+ 
+Het eindexamen 
+Het eindexamen bestaat uit het centraal examen en het schoolexamen. 
+Het examenprogramma bestaat uit de volgende domeinen: 
+Domein A Vaardigheden 
+Domein B Van persoon naar rechtspersoon 
+Domein C Interne organisatie en personeelsbeleid 
+Domein D Investeren en financieren 
+Domein E Marketing 
+Domein F Financieel beleid 
+Domein G Verslaggeving 
+Domein H Keuze-onderwerpen 
+ 
+Het centraal examen 
+Het centraal examen heeft betrekking op de (sub)domeinen A, B, C2, D2, E2, F en G zoals hieronder 
+nader uitgewerkt. 
+CvTE stelt het aantal en de tijdsduur van de zittingen van het centraal examen vast. 
+CvTE maakt indien nodig een specificatie bekend van de examenstof van het centraal examen. 
+ 
+Het schoolexamen 
+Het schoolexamen heeft betrekking op domeinen A, B en: 
+– de domeinen en subdomeinen waarop het centraal examen geen betrekking heeft; 
+– indien het bevoegd gezag daarvoor kiest: een of meer domeinen of 
+– subdomeinen waarop het centraal examen betrekking heeft; 
+– indien het bevoegd gezag daarvoor kiest: andere vakonderdelen, die per kandidaat kunnen 
+verschillen. 
+ 
+De examenstof 
+Domein A: Vaardigheden 
+Algemene vaardigheden 
+Subdomein A1: Informatie-vaardigheden gebruiken 
+1 De kandidaat kan doelgericht informatie zoeken, interpreteren, selecteren en verwerken. 
+ 
+Subdomein A2: Communiceren 
+2 De kandidaat kan adequaat schriftelijk, mondeling en digitaal in het publieke domein communiceren 
+over onderwerpen uit het desbetreffende vakgebied. 
+ 
+Subdomein A3: Reflecteren op leren 
+3 De kandidaat kan bij het verwerven van vakkennis en vakvaardigheden reflecteren op eigen 
+belangstelling, motivatie en leerproces. 
+ 
+Subdomein A4: Studie en beroep 
+4 De kandidaat kan aangeven op welke wijze bedrijfseconomische en organisatorische kennis in studie 
+en beroep wordt gebruikt en kan mede op basis daarvan zijn belangstelling voor studies en beroepen 
+onder woorden brengen. 
+ 
+Subdomein A5: Onderzoeken 
+5 De kandidaat kan in gespecificeerde contexten onderzoek op basis van vraagstellingen uitvoeren en 
+conclusies trekken uit de onderzoeksresultaten. 
+De kandidaat maakt daarbij gebruik van consistente redeneringen en relevante rekenkundige en 
+wiskundige vaardigheden. 
+ 
+Vakspecifieke vaardigheden 
+Subdomein A6: Benaderingswijzen  
+6 De kandidaat kan relevante bedrijfseconomische en organisatorische aspecten van een probleem 
+herkennen, zowel binnen een organisatie als in het persoonlijk leven.
+
+--- pagina 35 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 35 van 42 
+7 De kandidaat kan bij de oplossing van een bedrijfseconomisch of organisatorisch probleem een 
+bedrijfseconomische denkwijze gebruiken. 
+ 
+8 De kandidaat kan bij veel voorkomende vraagstukken binnen een organisatie op het gebied van: 
+– de interne organisatie en personeelsbeleid 
+– de investeringen en financiering 
+– het marketingbeleid 
+– het financieel beheer 
+– de verslaggeving 
+de bedrijfseconomische en organisatorische dimensie vanuit het perspectief van het management 
+toepassen en analyseren. 
+ 
+9 De kandidaat kan bedrijfseconomische en organisatorische perspectieven en daaruit voortvloeiende 
+belangen onderkennen van de diverse betrokkenen bij de organisatie. 
+ 
+10 De kandidaat kan: 
+– bedrijfseconomische werkwijzen toepassen; 
+– bedrijfseconomische begrippen gebruiken; 
+– bedrijfseconomische grootheden gebruiken; 
+– bedrijfseconomische relaties analyseren. 
+ 
+Domein B: Van persoon naar rechtspersoon 
+Subdomein B1: Persoonlijke financiële zelfredzaamheid 
+11 De kandidaat kan vraagstukken met persoonlijke financiële consequenties herkennen en analyseren 
+en (financieel) onderbouwde keuzes maken. 
+ 
+Subdomein B2: De oprichting van een eenmanszaak 
+12 De kandidaat kan het proces voor en rond de oprichting van een eenmanszaak beschrijven, in de rol 
+van ondernemer toepassen en analyseren. 
+ 
+Subdomein B3: Van eenmanszaak naar rechtspersoon 
+13 De kandidaat kan de belangrijkste kenmerken van verschillende rechtsvormen beschrijven. 
+ 
+Subdomein B4: Perspectief op de organisatie 
+14 De kandidaat kan de rol en plaats van de organisatie in de maatschappij beschrijven. 
+  
+Domein C: Interne organisatie en personeelsbeleid 
+Subdomein C1: Interne organisatie 
+15 De kandidaat kan de interne organisatie (inclusief de taken van het management en de stijlen van 
+leiderschap) van een organisatie beschrijven en deze relateren aan de doelstelling en aard van de 
+organisatie. 
+ 
+16 De kandidaat kan de interne organisatie beschrijven en verklaren aan de hand van de belangrijkste 
+historische en hedendaagse organisatietheorieën. 
+ 
+Subdomein C2: Personeelsbeleid 
+17 De kandidaat kan personeelsbeleid/HRM beschrijven en daarbij de relatie leggen met de doelstelling 
+en de aard van de organisatie. 
+ 
+Domein D: Investeren en financieren 
+Subdomein D1: Investeren 
+18 De kandidaat kan bij een investeringsvraagstuk beschrijven welke gegevens relevant zijn, vaststellen 
+of een investering economisch zinvol is en hierbij verschillende investeringsselectiemethoden 
+toepassen en analyseren. 
+ 
+19 De kandidaat kan bij een investeringsvraagstuk de relatie leggen tussen risico en geëist rendement.
+
+--- pagina 36 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 36 van 42 
+Subdomein D2: Financieren 
+20 De kandidaat kan vanuit het perspectief van een organisatie de werking van de vermogensmarkt 
+beschrijven. 
+ 
+21 De kandidaat kan in de context van een financieringsvraagstuk de redenen voor het aantrekken van 
+verschillende types vermogen onderscheiden. 
+ 
+22 De kandidaat kan aangeven welke invloed de wijze van financieren heeft op het risico en geëist 
+rendement van het eigen en vreemd vermogen. 
+ 
+Domein E: Marketing 
+Subdomein E1: Doel en organisatie van marketingactiviteiten 
+23 De kandidaat kan de relatie tussen marketing en de klantwaardepropositie van de organisatie 
+beschrijven en analyseren. 
+ 
+24 De kandidaat kan marketing beschrijven en analyseren met het oog op de te onderscheiden 
+doelgroepen. 
+ 
+Subdomein E2: Marketingbeleid 
+25 De kandidaat kan het marketingbeleid van een organisatie beschrijven, analyseren en alternatieven op 
+hoofdpunten afwegen. 
+ 
+Subdomein E3: Marketing vanuit het perspectief van de consument en de samenleving 
+26 De kandidaat kan marketing en marketinguitingen vanuit het perspectief van de consument 
+herkennen, beschrijven en analyseren op psychologische effecten.  
+Hij kan deze effecten op ethische aspecten evalueren. 
+ 
+27 De kandidaat kan herkennen, beschrijven en analyseren welke rol marketing speelt in de 
+samenleving. 
+ 
+Domein F: Financieel beleid 
+Subdomein F1: Vastleggen van financiële en niet-financiële informatie 
+28 De kandidaat kan financiële feiten inventariseren en verwerken tot financiële overzichten. 
+ 
+29 De kandidaat kan financiële en niet-financiële informatie onderscheiden en het belang van beide 
+uitleggen voor het besturen van de organisatie. 
+ 
+Subdomein F2: Kosten- en winstvraagstukken en beheermaatregelen 
+30 De kandidaat kan met behulp van diverse methoden de kostprijs berekenen en de verkoopprijs 
+vaststellen. 
+ 
+31 De kandidaat kan voor een niet-industriële organisatie de voorcalculatorische en de nacalculatorische 
+resultatenrekening opstellen, verschillen verklaren en passende beheermaatregelen afleiden.  
+ 
+Domein G: Verslaggeving 
+32 De kandidaat kan de jaarrekening van een organisatie (zoals een MKB-bedrijf) analyseren en 
+evalueren. 
+ 
+Domein H: Keuze-onderwerpen
+
+--- pagina 37 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 37 van 42 
+BIJLAGE 2 SCHEMA UIT HET RAPPORT VAN DE COMMISSIE BOOT
+
+--- pagina 38 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 38 van 42 
+BIJLAGE 3 UITLEG BIJ DE HANDELINGSWERKWOORDEN 
+ 
+Beheersings-
+niveau Bloom 
+omschrijving Samenvattend/ 
+overkoepelend 
+handelingswerk- 
+woord in 
+gespecificeerde 
+eindterm 
+staat voor de 
+handelingswerkwoorden 
+Memoriseren Ophalen van relevante 
+kennis uit het geheugen en 
+zowel mondeling, 
+geschreven als grafische 
+kunnen laten zien. 
+Noemen noemen, herkennen, aanwijzen, 
+definiëren, vinden, kiezen, 
+onderstrepen, invullen, citeren, 
+arceren 
+ 
+Begrijpen De betekenis achterhalen 
+van informatie, zowel 
+mondeling, geschreven als 
+grafische informatie. De 
+betekenis kunnen verbinden 
+met andere kennis, 
+voorbeelden geven etc. 
+Uitleggen verklaren, verhelderen, beschrijven, 
+voorbeelden geven, toelichten, 
+uitleggen, onderbouwen, aantonen 
+Toepassen Elementen uit ‘memoriseren’ 
+en ‘begrijpen’ hanteren in 
+nieuwe situaties; 
+kiezen van de juiste  regels, 
+schema’s, begrippen enz. 
+Berekenen 
+Opstellen 
+hanteren,  een overzicht geven, 
+schatten, voorspellen, vormgeven 
+vragen formuleren 
+Analyseren Materiaal/bronnen in stukjes 
+verdelen en ontdekken hoe 
+de stukjes gerelateerd zijn 
+tot elkaar en tot en overall 
+structuur 
+Analyseren vergelijken, selecteren, indelen, 
+kenmerken bepalen, determineren, 
+structureren, ontleden 
+Evalueren Tot en afgewogen 
+eindoordeel komen, hier een 
+uitspraak over doen, een 
+besluit nemen 
+Beoordelen bekritiseren, testen, beoordelen, 
+doorlichten, afwegen 
+Creëren  Elementen samenvoegen tot 
+een coherent geheel of een 
+origineel product 
+Adviseren rapporteren, hypothese opstellen, 
+adviseren, ontwerpen, construeren, 
+maken
+
+--- pagina 39 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 39 van 42 
+BIJLAGE 4 STANDAARDFORMULES IN HET CENTRAAL EXAMEN 
+BEDRIJFSECONOMIE HAVO/VWO 
+ 
+Onderstaande tabel bevat de standaardformules voor bedrijfseconomie havo/vwo die een leerling moet 
+kunnen gebruiken in het centraal examen. Deze formules worden niet gegeven in de examenopgaven. 
+ 
+Formules die een leerling logischerwijs zelfstandig kan beredeneren zijn niet opgenomen in de lijst. 
+ 
+Indien voor een examenopgave een andere formule dan een standaardformule nodig is, wordt deze 
+formule gegeven in de opgave. 
+ 
+Vwo-kandidaten dienen ook de somformule van een meetkundige reeks te kunnen gebruiken. Deze 
+formule wordt wel gegeven in examenopgaven. 
+ 
+Standaardformules Havo vwo 
+Liquiditeitsratio’s   
+quick ratio = 
+vlottende activa exclusief voorraden
+kort vreemd vermogen  x x 
+current ratio = 
+vlottende activa
+kort vreemd vermogen x x 
+Solvabiliteitsratio’s   
+solvabiliteit = 
+eigen vermogen
+vreemd vermogen x 100% of 
+vreemd vermogen
+totale vermogen  x 100% x  
+solvabiliteit:  elk verhoudingsgetal tussen EV/VV/TV  x 
+Rentabiliteitsratio’s   
+rentabiliteit van het totale vermogen = 
+ 
+resultaat + interestkosten
+het gemiddelde totale vermogen x 100% 
+ 
+x x 
+%       rentabiliteit van het eigen vermogen = 
+resultaat
+het gemiddelde eigen vermogenx 100% 
+ 
+x x 
+interestkosten van het vreemd vermogen = 
+interestkosten
+gemiddeld vreemd vermogenx 100% 
+ 
+x x 
+cashflow = resultaat + afschrijvingen 
+ 
+x x 
+dividendrendement = 
+dividend per aandeel
+gemiddelde beurskoers x 100%   
+ 
+ x 
+beleggersrendement = 
+ 
+opbrengst en koersresultaat van de belegging in een jaar
+gemiddeld belegd vermogen in dat jaar x 100% 
+ 
+ 
+ x
+
+--- pagina 40 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 40 van 42 
+Hefboomformule   
+REV voor belasting = RTV + (RTV - IVV) x 
+vreemd vermogen
+eigen vermogen   x 
+Break-even analyse   
+breakeven-omzet = 
+totale constante kosten
+dekkingsbijdrage in perunage van de omzet x x 
+perunage = 
+percentage
+100  x x 
+breakeven-afzet = 
+totale constante kosten
+dekkingsbijdrage per product 
+ 
+x x 
+Resultaat   
+Verkoopresultaat = afzet x (verkoopprijs – kostprijs)  x 
+Budgetresultaat = gerealiseerde afzet x kostprijs – werkelijke kosten  x 
+Verschillenanalyse   
+ efficiencyresultaat = (sh – wh) x sp 
+prijsresultaat = (sp – wp) x wh 
+ 
+sh = standaardhoeveelheid  
+wh = werkelijke hoeveelheid  
+sp = standaardprijs  
+wp = werkelijke prijs 
+ x 
+gerealiseerd bezettingsresultaat =  (W - N) x C/N 
+ 
+W = werkelijke bezetting 
+N = normale bezetting 
+C = totale constante kosten 
+ x 
+begroot bezettingsresultaat = (B - N) x C/N 
+B = begrote bezetting 
+N = normale bezetting 
+C = totale constante kosten 
+ x 
+prijsresultaat constante kosten = Cb – Cw 
+Cb = begrote constante kosten 
+Cw = werkelijke constante kosten 
+ x
+
+--- pagina 41 ---
+BEDRIJFSECONOMIE VWO | SYLLABUS CENTRAAL EXAMEN 2027       
+Versie 2 
+Pagina 41 van 42 
+BIJLAGE 5 TOELICHTING BIJ DE AANPASSINGEN IN DE SYLLABUS VWO 2027 
+ 
+Inleiding 
+Het huidige examenprogramma bedrijfseconomie2 havo en vwo wordt vanaf september 2018 gedoceerd. 
+De eerste centrale examinering voor vwo vond plaats in mei 2021. Examenprogramma en syllabi houden 
+een grote verandering in, in verhouding tot het ‘oude vak’ management en organisatie. Deze verandering 
+is doorgevoerd zonder dat een pilot is gedaan. Monitoringonderzoek van SLO (Den Elzen 2020, 2021) laat 
+zien dat de implementatie en invoering overwegend succesvol is verlopen. Ook de ontwikkeling en 
+afname van de eerste centrale examens verliep positief. Niettemin werden ook knelpunten 
+geconstateerd, met name voor havo. In het najaar van 2021 stelde het CvTE, na overleg met de Vecon, 
+SLO, Cito en OCW, een syllabuscommissie3 in om een oplossing te formuleren voor die knelpunten. 
+De syllabuscommissie richtte zich eerst op de syllabus havo, waarvan de leerstof voor het centraal 
+examen als overladen en te weinig samenhangend werd ervaren. Vanaf oktober 2022 tot mei 2023 
+werkte de commissie aan de syllabus vwo. 
+Werkwijze 
+De syllabuscommissie heeft eerst in enkele sessies wijzigingsvoorstellen besproken. Zoals gezegd 
+ondervonden docenten minder knelpunten bij vwo dan bij havo. Dat betekent bijvoorbeeld dat bij vwo de 
+onderwerpen schenken en erven (domein B1) zijn gehandhaafd, terwijl die voor havo vanaf 2024 zijn 
+geschrapt. Nieuwe onderwerpen voor vwo zijn bijvoorbeeld de 4 C’s (domein E2) en true pricing (B4). 
+Geschrapt zijn onder meer de onderwerpen opties (domein D2) en het DuPontschema (domein G). 
+Daarnaast zijn de aanpassingen van formuleringen en begrippen uit de syllabus havo 2025 ook 
+overgenomen in de syllabus vwo. 
+In maart/april 2023 konden docenten bedrijfseconomie reageren op de conceptsyllabus. 149 docenten 
+reageerden op de tekst. Vrijwel alle voorgestelde wijzigingen werden positief tot zeer positief beoordeeld. 
+Een enkel voorstel, zoals het schrappen van de SWOT, kreeg beperkt bijval. De commissie heeft de 
+resultaten uit de veldraadpleging besproken en de syllabus nog op enkele plaatsen aangepast. Zo werd 
+besloten om de SWOT te handhaven. 
+In mei 2023 is de veldraadpleging en de laatste wijziging in de conceptsyllabus besproken met het BE-
+sectiebestuur van de Vecon. Het sectiebestuur sprak zich positief uit over het gevolgde proces, de 
+uitkomsten van de veldraadpleging en de manier waarop de syllabuscommissie daarmee was omgegaan. 
+Ook het gewenste invoeringsjaar werd besproken. Docenten waren tamelijk gelijk verdeeld hierover: de 
+helft koos voor 2026, de andere helft voor 2027 en 2028. Na nog een gesprek met uitgevers is gekozen 
+voor 2027 als invoeringsjaar van deze herziene syllabus 2027. Hiermee sluiten we aan bij de wens van 
+een groot deel van de docenten, is er tijd om de wijzigingen te verwerken in het PTA en kunnen uitgevers 
+onderwijsmaterialen aanpassen. 
+Tot slot 
+Een syllabuscommissie moet keuzes maken in de inhoud van het centraal examen. Die keuzes kunnen 
+nooit elke docent tevreden stellen. De veldraadpleging borgt dat dit voor een grote groep docenten wél 
+het geval zal zijn. Daarbij is het belangrijk te beklemtonen dat het niet opnemen of schrappen van 
+begrippen in de syllabus niet betekent dat deze niet in het onderwijs mogen voorkomen. Het staat een 
+docent vrij om inhoudelijke keuzes te maken in het gegeven onderwijs en – eventueel – het 
+schoolexamen. In het centraal examen echter wordt alleen de syllabus getoetst. 
+ 
+2 Het schoolvak bedrijfseconomie heet voluit bedrijfseconomie, ondernemerschap en financiële zelfredzaamheid. In deze toelichting wordt de 
+benaming bedrijfseconomie gebruikt. 
+3 De syllabuscommissie bestond in 2022-2023 uit drie docenten bedrijfseconomie te weten: Anneloes Brentjes, Peter van den Berg (beiden vanuit 
+de Vecon) en Minouche Boode. Voorzitter was dr. Quincy Elvira, vakdidacticus economie en bedrijfseconomie aan de Universiteit van Amsterdam. 
+De commissie werd geadviseerd door Jan Stevens en Dominique Vos (Cito) en Michiel Bart (SLO). De laatste was ook secretaris van de commissie.
+
+--- pagina 42 ---
