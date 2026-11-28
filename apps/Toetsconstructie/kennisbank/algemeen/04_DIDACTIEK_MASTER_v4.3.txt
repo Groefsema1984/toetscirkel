@@ -1,0 +1,1378 @@
+TITEL: 04_DIDACTIEK - MASTER BLAUWDRUK (ECONOMIE & BEDRIJFSECONOMIE)
+DOELGROEP: MAVO (LEERJAAR 3/4) & HAVO/VWO (LEERJAAR 4/5/6)
+STATUS: DEFINITIEF GEÏNTEGREERD PEDAGOGISCH-DIDACTISCH REFERENTIEKADER
+VERSIE: 4.3 (versie 4.2, getoetst aan Toetsrevolutie: formatief handelen in de praktijk, Kneyber en Devid (red.), 2026, en aangevuld met de spiegelvraag, Drie antwoorden, zeker of gok, de focusvraag als exit ticket, de mini-DiRK in de lesverdeling en een landingsplek voor feedback; eerder: versie 4.2: versie 4.1, aangevuld met een deel voor BEDRIJFSECONOMIE in de examenklas: de oefenladder, de examenbundel en het proefexamen in examenvorm; eerder: versie 4.0, aangevuld met de gemengde klas havo/vwo, vaste stappenplannen en het tijdsbudget voor experimenten; eerder: versie 3.0, uitgebreid met de werkvormenbibliotheek: faded examples, pre-test, wachttijd, peer instruction, concept mapping en toetsnabespreking)
+
+----------------------------------------------------------------------
+CHANGELOG
+----------------------------------------------------------------------
+6 oktober 2026 - versie 4.3 (na toetsing van het kader aan Toetsrevolutie: formatief handelen in de praktijk, Kneyber en Devid (red.), Telos 2026)
+* Aanleiding: het kader haalde bij alle leerlingen informatie op en had beslisregels, maar controleerde niet of een herinstructie had geholpen, liet leerlingen nooit antwoorden van verschillende kwaliteit vergelijken, en gaf feedback zonder plek waar de leerling er iets mee deed. De docent heeft de zeven aanpassingen hieronder op 6 oktober 2026 goedgekeurd.
+* NIEUW: AANVULLINGEN VERSIE 4.3 onderaan: A de spiegelvraag, B Drie antwoorden, C de kijkwijzer, D zeker of gok, E het leseinde en de focusvraag, F de mini-DiRK in de lesverdeling, G na de toets en thuis, H wat niet is veranderd, I de bronnen.
+* DEEL 13: twee werkvormen erbij (18 De spiegelvraag, 19 Drie antwoorden). De bibliotheek telt nu negentien werkvormen.
+* GEWIJZIGDE ZINNEN in oudere tekst (elke wijziging draagt het label "versie 4.3"; de oude tekst staat hier, zodat niets ongemerkt verdwijnt):
+ - DEEL 8, eerste alinea. Oud: "Er is geen ruimte voor discussie." Nieuw: een leerling mag zijn antwoord verdedigen met de kijkwijzer in de hand; de docent beslist.
+ - DEEL 7, onderdeel D. Oud: "Half antwoord = 0 punten." Nieuw: elke goede schakel is een punt; alleen een los begrip of een vaag antwoord is 0 punten. (De oude zin botste met kijkwijzer 8C, die 1 punt geeft voor alleen de tussenstap.)
+ - DEEL 4, DEEL 9 (regel B1), DEEL 12 A en DEEL 13 nr. 12, de plaats van De Saboteur. Oud: "na het exit ticket en vlak voor de leerdoelencheck". Nieuw: vóór het exit ticket, gevolgd door één minuut eigen werk nalezen.
+ - DEEL 4, vaste volgorde aan het einde van de les. Oud: "opdrachten en uitwerkingen -> exit ticket -> De Saboteur -> leerdoelencheck met stoplicht en bewijsvraag -> terug naar de lesvraag." Nieuw: zie DEEL 4.
+ - DEEL 11, onderdeel C, punt 2. Oud: per leerdoel een bewijsvraag op het bord. Nieuw: het exit ticket is de bewijsvraag van het hoofddoel; de bewijsvragen per leerdoel staan alleen op het werkblad.
+ - DEEL 1, intake-vraag 1: uitgebreid met de focusvraag en het focusantwoord.
+* NIET GEWIJZIGD, wel gemeld: een ontbrekend euroteken kost nog steeds 1 punt (DEEL 8, onderdeel A), terwijl het centraal examen milder is (versie 4.2, bij DEEL 8). De docent beslist hier later over.
+* NOG NIET IN EEN KLAS GETEST: alle onderdelen van versie 4.3. De AI vraagt ernaar in de eerstvolgende evaluatie.
+
+6 oktober 2026 - versie 4.2 (na de lessenreeks havo 5 bedrijfseconomie, De naamloze vennootschap)
+* NIEUW DEEL 15: BEDRIJFSECONOMIE IN DE EXAMENKLAS. Onderdelen: A het uitgangspunt (aan de hand meenemen), B de oefenladder in vier treden, C het vaste bedrijf en de jaarrekening die meegroeit, D formules uit het hoofd, E vaste staffels en stappenplannen, F momenten op de balans, G leertarieven en echte tarieven, H de examenbundel, I het proefexamen in examenvorm, J de maatstaven voor examenniveau, K geen verwijzing naar de methode, L wat bij deze reeks misging.
+* DEEL 1: intake-vraag 24 (de echte examens als bestand), 25 (mag er naar de methode verwezen worden?) en 26 (welke eerdere thema's zijn behandeld?). Zie AANVULLINGEN VERSIE 4.2.
+* DEEL 8 en versie 4.0, onderdeel A: het tempo en de opbouw van het examen zijn voor bedrijfseconomie havo nagemeten op zes examens (zie DEEL 15, onderdeel J). De regel "één bron: examenanalyses" in versie 4.1, onderdeel G, is daarmee voor bedrijfseconomie havo vervallen.
+* DEEL 14, onderdeel E (BEDRIJFSECONOMIE): de balans als T met posten die per klik veranderen, en de staffel, zijn gebouwd; zie 00_CONSTRUCTIE_EISEN_HTML, dertiende update.
+
+5 oktober 2026 - versie 4.1 (na de lessenreeks havo 4 en vwo 4, H3 Producentengedrag)
+* CORRECTIE: H1 Hoe welvarend ben jij? en H2 Geld genoeg zijn gebouwd voor MAVO 3. Waar versie 4.0 "mavo 4, H1" zegt, lees: mavo 3. De regels van versie 4.0 blijven gelden; zie AANVULLINGEN VERSIE 4.1, onderdeel G.
+* DEEL 1: intake-vraag 22 (leerjaar, niveau en gemengde klas) en intake-vraag 23 (het kader als tekst).
+* NIEUW: AANVULLINGEN VERSIE 4.1 onderaan: A de gemengde klas, B vaste stappenplannen, C het tijdsbudget voor een experiment, D het kader vóór de lesverdeling, E afwijken van de syllabus, F een voorbeeld dat het begrip laat zien, G klas 3 en de examenvorm.
+
+5 oktober 2026 - versie 4.0 (na de lessenreeks mavo 4, H1 Hoe welvarend ben jij?)
+* DEEL 14, onderdeel C3: f (een bestand gaat voor een link) en g (niet gezien, niet beschrijven) toegevoegd.
+* DEEL 14, onderdeel G: punt 2 heeft een extra kolom "bestand of link"; punt 4 aangescherpt (hoogstens één beeld per les, de docent mag afwijken); nieuw punt 10 (de tekst wacht op het beeld) en punt 11 (zelf getekend beeld).
+* DEEL 14, onderdeel G2: de regel over video herschreven (videospeler; YouTube speelt niet overal).
+* NIEUW: AANVULLINGEN VERSIE 4.0 onderaan: oefentoets in examenvorm met het tempo van het examen, standaardsommen op het thuisblad bij een eerste hoofdstuk, één vaste persoon als rode draad, een beeld dat meegroeit, en het maximum aan nieuwe begrippen per les.
+
+5 oktober 2026 - versie 3.9 (op verzoek van de docent: beeld, beweging, video en geluid als ALGEMENE regel)
+* NIEUW DEEL 14: BEELD, BEWEGING, VIDEO EN GELUID. Geldt voor mavo, havo en vwo, voor economie en bedrijfseconomie, en voor elk lesontwerp (HTML-les, PowerPoint, werkblad).
+* Het bewijs is op 5 oktober 2026 bij de bron opgehaald; de effectgroottes staan in DEEL 14, onderdeel B.
+* Het korte stuk "BEELD EN BEWEGING" uit versie 3.8 is vervangen door DEEL 14.
+* DEEL 1: intake-vraag 21 uitgebreid (beeld en video).
+* DEEL 14, onderdeel G: de BEELDLIJST. De AI vraagt na de lesverdeling zelf om de foto's en video's die het leren helpen.
+
+5 oktober 2026 - versie 3.8 (na de lessenreeks vwo 6, H15 Goede tijden, slechte tijden)
+* DEEL 3 B: de vwo-variant uitgewerkt (zinsgrens, examentaal, Lauren met examenzin).
+* DEEL 2: het principe Dual Coding aangevuld met regels voor BEELD en BEWEGING (wanneer het leren helpt en wanneer niet).
+* DEEL 5: een vast verzonnen land voor een modelhoofdstuk; volgorde boven schuif.
+* DEEL 8: het correctievoorschrift van het centraal examen als kijkwijzer in de les.
+* DEEL 11 en 13: de werkvormen voor een klas van twee tot tien leerlingen.
+* DEEL 1: de toets telt mee in de lesverdeling; intake-vraag 21 (beeldmateriaal).
+Nieuwe tekst van deze versie staat onderaan in het blok "AANVULLINGEN VERSIE 3.8".
+
+4 oktober 2026 - versie 3.7, bijgewerkt: H5 tot en met H8 zijn nagelopen op ontbrekende begrippen; H5 heeft thuisbladen (zie AANVULLINGEN VERSIE 3.7, punt 4 en 5).
+
+4 oktober 2026 - versie 3.7 (na de ombouw van mavo 4, H4 van vijf naar zeven lessen)
+* DEEL 1: NIEUWE REGEL "terugwerkende kracht": een nieuwe regel geldt ook voor hoofdstukken die al af zijn.
+* DEEL 1: de splitsregel aangescherpt (een optelling of aftrekking telt niet als nieuwe rekenregel; hoogstens drie uitlegschermen).
+* DEEL 1: intake-vraag 20 (wanneer wordt dit hoofdstuk getoetst, en samen met welk hoofdstuk?).
+* DEEL 5: het vaste voorbeeld mag ook begrippen dragen die niet in het nieuws zijn.
+Nieuwe tekst van deze versie staat onderaan in het blok "AANVULLINGEN VERSIE 3.7".
+
+3 oktober 2026 - versie 3.6 (de afwisseling is gebouwd en toegepast op mavo 4, H4 tot en met H8)
+* DEEL 13: het keuzemenu van versie 3.5 is teruggebracht tot een EERSTE SET van drie vormen per lesstap, met een vaste beurtregel.
+* DEEL 13: andere lessoorten (casusles, carrousel, toernooi) zijn GEPARKEERD: de docent geeft die als losse les. De AI stelt ze niet meer voor binnen een lessenreeks.
+* DEEL 13: "elke les een werkvorm die eruit springt" is geen eis meer; het blijft een kans waar de stof erom vraagt.
+* DEEL 4: de opfris-variant heeft nu een woordkaartenscherm dat weg kan als de diagnose goed ging.
+Nieuwe tekst van deze versie staat onderaan in het blok "AANVULLINGEN VERSIE 3.6". Waar dit blok botst met versie 3.5, geldt dit blok.
+
+3 oktober 2026 - versie 3.5 (na de lessenreeks mavo 4, H8 Ontwikkelingslanden, en op verzoek van de docent)
+* DEEL 13: NIEUW HOOFDPRINCIPE "de functie blijft vast, de vorm wisselt". Lauren en De Saboteur zijn niet langer in ELKE les verplicht; hun FUNCTIE wel. Een keuzemenu per lesstap is toegevoegd.
+* DEEL 13: NIEUWE REGEL: de AI mag zelf bewezen werkvormen voor formatief handelen voorstellen, onder vaste voorwaarden.
+* DEEL 1: intake-vraag 19 (hoe hard mag het materiaal zijn?) en de regel dat de AI een botsing tussen een wens van de docent en een eigen regel voorlegt.
+* DEEL 4: de opfris-variant concreet gemaakt (drie woordkaarten, twee uitlegschermen).
+* DEEL 5: echte landen en echte cijfers, verzonnen personen.
+Nieuwe tekst van deze versie staat onderaan in het blok "AANVULLINGEN VERSIE 3.5". Waar dit blok botst met oudere tekst (bijvoorbeeld "VAST IN ELKE LES" bij werkvorm 12 en 13, of intake-vraag 9), geldt dit blok.
+
+3 oktober 2026 - versie 3.4 (na de lessenreeks mavo 4, H7 Nederland en het buitenland)
+* DEEL 1: intake-vraag 18 (nieuwe stof of opfrisser?) en de regel dat de lesverdeling als tabel wordt bevestigd voor de bouw.
+* DEEL 4: de OPFRIS-VARIANT van het lesmodel.
+* DEEL 5: vuistregels testen op alle gevallen; ankerbedrijf uit de eigen omgeving.
+* DEEL 11: protocol voor een klassenexperiment in twee rondes.
+* DEEL 12: bronnen: een feit met maar een bron wordt als zodanig gemeld.
+Nieuwe tekst van deze versie staat onderaan in het blok "AANVULLINGEN VERSIE 3.4".
+
+3 oktober 2026 - versie 3.3 (na de lessenreeks mavo 4, H6 Iedereen betaalt belasting)
+* DEEL 1: intake-vraag 16 (overlap met eerdere hoofdstukken) en 17 (rekent het examen hiermee?).
+* DEEL 5: leertarieven, ankerpersonen en het vaste rekenschema.
+* DEEL 11: het thuisblad met gemixte slotsommen; vastleggen van exit tickets.
+* DEEL 12: format voor een losse les financiële educatie, met privacyregels.
+Nieuwe tekst van deze versie staat onderaan in het blok "AANVULLINGEN VERSIE 3.3".
+
+3 oktober 2026 - versie 3.2 (na de lessenreeks mavo 4, H5 Hoe werkt de overheid?)
+* DEEL 1: intake-vraag 15 (kader naast syllabus leggen) en de SPLITSREGEL: liever een extra les dan stof schrappen.
+* DEEL 4: regel tegen te lange instructie (na twee deelschermen een doe-moment).
+* DEEL 11 onderdeel A: drie vaste beweegmomenten per les met vaste houdingen; iedereen staat.
+* DEEL 12: elk actueel cijfer twee keer controleren; cijfers uit verschillende definities niet door leerlingen laten narekenen.
+Nieuwe tekst van deze versie is gemarkeerd met (versie 3.2).
+
+3 oktober 2026 - versie 3.1 (na de lessenreeks mavo 4, H4 Werk aan de winkel, als HTML-module)
+* DEEL 1: vijf intake-vragen erbij (10 t/m 14: lesduur, bediening en klas, huisstijl, oplevering, voorkennis) en de harde regel dat actualiteit op de bouwdag wordt gecontroleerd.
+* DEEL 1 en DEEL 13: de vaste 9-dia-structuur uit 00_CONSTRUCTIE_EISEN_HTML is een vastgelegde uitzondering op de regel van vier.
+* DEEL 4: tijdlagen van de Grid Quiz in een examenjaar met afgesloten schoolexamens.
+* DEEL 5 onderdeel D: vervagende voorbeelden gelden ook voor redeneerketens.
+* DEEL 6 onderdeel C: concept mapping mag instructie zijn; dan is hij niet overslaanbaar.
+* DEEL 11 onderdeel C: stoplicht met vorm en tekstlabel in plaats van rood en groen.
+* DEEL 12: feitenblok, twee opleverbestanden, afdrukken, korte doelzin, testprotocol.
+* DEEL 13 nr. 16: de cliffhanger is in de HTML-lessenreeks een vast scherm na de leerdoelencheck.
+Er is niets geschrapt; alle tekst van versie 3.0 staat er nog. Nieuwe tekst is gemarkeerd met (versie 3.1).
+
+INSTRUCTIE VOOR HET AI-MODEL:
+Gebruik onderstaande pedagogische principes, lesfaseringen, formatieve evaluatietechnieken, scaffolding-leerlijnen, wiskundige stappenplannen, actualiteitskoppelingen en toetsnormen als strikte norm. Elk lesontwerp, PowerPoint-format, opgavenblad of toetsitem moet exact aan deze gecombineerde didactische standaarden voldoen. Niets uit dit document mag worden weggelaten of versimpeld[cite: 2].
+
+----------------------------------------------------------------------
+VERSIEBEHEER (wat is er nieuw per versie?)
+----------------------------------------------------------------------
+NIEUW IN VERSIE 3.1 tot en met 4.3: zie de changelog bovenaan dit document.
+
+Versie 1.0 bevatte DEEL 1 tot en met DEEL 8. Die tekst is in alle latere versies ongewijzigd overgenomen; er is niets geschrapt of versimpeld.
+
+NIEUW IN VERSIE 3.0 (werkvormen met een wetenschappelijke basis, na praktijkonderzoek door de docent):
+* DEEL 1: een negende intake-vraag over de werkvormkeuze, met de harde regel van maximaal vier werkvormen per les.
+* DEEL 2: vijf principes erbij: pre-test effect, cognitive load en vervagende voorbeelden, generatief leren, denktijd en metacognitie. Het principe interleaving is aangescherpt.
+* DEEL 4: per fase verankerd: de vierde tijdlaag in de Do Now, de kapstok (advance organizer), vervagende voorbeelden met self-explanation, de beslisregel van Peer Instruction, wachttijd I en II, gemixt oefenen en het muddiest point.
+* DEEL 5: onderdeel D, de leerlijn van vervagende voorbeelden (faded examples), gekoppeld aan het 3-stappenplan.
+* DEEL 6: onderdeel C, concept mapping als oefenvorm voor de causale redeneerketen.
+* DEEL 8: onderdeel E, de toetsnabespreking met fouttypering.
+* DEEL 13: WERKVORMENBIBLIOTHEEK met zeventien werkvormen, hun wetenschappelijke basis, de lesfase waarin ze horen en de randvoorwaarden.
+
+Toegevoegd in versie 2.0, op basis van wat in de praktijk werkte in de lessenreeksen H2 tot en met H6 (economie, domein Markt) en De besloten vennootschap (bedrijfseconomie):
+* DEEL 1: twee verplichte intake-vragen erbij (nu 8 in plaats van 6).
+* DEEL 2: twee pedagogische principes erbij: Foutmanagement en het Protégé-effect.
+* DEEL 4: beide werkvormen zijn verankerd in het 60-minuten lesmodel (Lauren in fase 3, de Saboteur in fase 4).
+* DEEL 7 en DEEL 8: een verplichte Saboteur-vraag in elke toets, met een eigen kijkwijzer.
+* DEEL 9: DE SABOTEUR (foutmanagement) - volledige uitwerking.
+* DEEL 10: HET PROTÉGÉ-EFFECT 'LEG HET UIT AAN LAUREN' - volledige uitwerking.
+* DEEL 11: VASTE WERKVORMEN EN DE LEERDOELENCHECK (beweeg-peiling, wisbordjes, experimenten met eigen klasdata, stoplicht).
+* DEEL 12: FORMAT DIGITALE LESMODULE (het allesomvattende HTML-bestand per hoofdstuk).
+
+Nieuw toegevoegde tekst draagt bewust GEEN [cite]-markering; die markeringen horen bij de bronbestanden van versie 1.0.
+
+VOORBEHOUD BIJ DE ONDERBOUWING (lees dit voordat je het kader extern gebruikt):
+De namen van de effecten en de onderzoekers in DEEL 9, 10 en 13 zijn opgenomen zoals ze in de vakliteratuur en in lerarenopleidingen circuleren. Er zijn in dit document GEEN jaartallen, vindplaatsen of meta-analyses opgenomen en de sterktebeoordeling per werkvorm is een inschatting, geen literatuuronderzoek. Wil je het kader verantwoorden richting sectie, schoolleiding of inspectie, zoek de primaire bronnen er dan eerst bij.
+
+======================================================================
+ð DEEL 1: HARD SYSTEM COMMAND & DE 8 INTAKE-VRAGEN
+======================================================================
+INSTRUCTIE VOOR DE AI: STOP! Zodra de docent vraagt om een les, PowerPoint of opdracht te ontwerpen, mag je NOOIT direct beginnen met genereren. Je moet ALTIJD eerst de volgende 8 vragen aan de docent stellen en wachten op antwoord:
+1. Kader & Doel (01): Welke specifieke eindtermen of leerdoelen staan centraal in deze les? 
+(versie 4.3) DE FOCUSVRAAG: welke ene vraag moet IEDERE leerling aan het einde van de les minimaal kunnen beantwoorden, en welk antwoord is goed genoeg (het focusantwoord)? Die vraag is het exit ticket van de les. Bij een lessenreeks stelt de AI per les een focusvraag met focusantwoord voor in de tabel van de lesverdeling; de docent verbetert. Zie AANVULLINGEN VERSIE 4.3, onderdeel E en F.
+2. Bronbestanden (02 t/m 07): Welke specifieke bestanden uit onze mappenstructuur ga je nu uploaden zodat ik ze als bronmateriaal kan gebruiken?
+3. Actualiteit (Hook): Welke actuele praktijkcasus of betrouwbare nieuwsbron (bijv. FD, CBS, NOS) gebruiken we als rode draad?
+4. Formatief & Creativiteit: Welke interactieve werkvorm voor formatief handelen zetten we in tijdens Fase 3? Wil je dat ik een nieuwe, evidence-based methode voorstel?
+5. Differentiatie (Fase 4): Richten we de verdiepingsroute voor de snelle leerlingen op complexe theorie-analyse of op een examenberekening zonder tussenstappen?
+6. Contextuele Verrijking: Welk element van Beroepsbeeld (LOB) of financieel-maatschappelijke actualiteit verweven we in deze theorie?
+7. Foutmanagement (De Saboteur): Welke klassieke misconceptie of rekenfout bij dit onderwerp verstoppen we in de gesaboteerde uitwerking? Mag de fout ook in een grafiek zitten, en ontwerpen de leerlingen in de examenles zelf een sabotage?
+8. Protégé-effect (Leg het uit aan Lauren): Welk kernbegrip moet de leerling in een minuut, zonder vakjargon, aan een achtjarige kunnen uitleggen? Welke vakwoorden verbieden we expliciet?
+
+9. Werkvormkeuze (DEEL 13): naast de twee vaste werkvormen (De Saboteur en Leg het uit aan Lauren) kiezen we maximaal TWEE wisselende werkvormen uit de werkvormenbibliotheek. Welke twee passen bij dit leerdoel, en in welke fase zetten we ze in?
+
+AANVULLENDE INTAKE-VRAGEN (versie 3.1) - stel ze ALTIJD, ze bleken in de praktijk pas na oplevering boven te komen:
+10. Lesduur en verwerking: hoe lang duurt het lesuur echt, en wordt er in de les op papier geoefend of thuis? De AI maakt een tijdsbegroting per dia die binnen die lesduur past.
+11. Bediening en klas: wordt het bord bediend met touch, met een klikker of met de laptop? Hoeveel leerlingen telt de klas? Zijn er wisbordjes en ABCD-kaarten?
+12. Huisstijl: in welke huisstijl moet het materiaal? Vraag om het LOGO ALS BESTAND; de AI haalt de kleur uit het logo. Reken er niet op dat een schoolwebsite automatisch uit te lezen is.
+13. Oplevering: een bestand per hoofdstuk met een menu (standaard, zie DEEL 12) of losse lessen? Moeten werkbladen, docentuitwerkingen en een oefentoets worden meegeleverd?
+14. Voorkennis: welke hoofdstukken zijn al afgesloten (schoolexamen) en uit welk hoofdstuk moet de Grid Quiz herhalen? Ontbreekt het kader van dat hoofdstuk, dan meldt de AI dat de ophaalvragen op de syllabus zijn gebaseerd.
+
+15. (versie 3.2) Kader naast syllabus: de AI legt het kader van de methode naast de syllabus en meldt in de intake (a) welke examenstof NIET in het kader staat en (b) welke stof uit het kader geen examenstof is. De docent beslist wat erbij komt.
+
+DE SPLITSREGEL (versie 3.2) - LIEVER EEN EXTRA LES DAN STOF SCHRAPPEN:
+Alle stof van het hoofdstuk wordt behandeld. Past een paragraaf niet in een les (meer dan zes nieuwe begrippen, meer dan één nieuwe rekenregel, of minder dan tien minuten oefentijd), dan SPLITST de AI de paragraaf in deellessen (bijvoorbeeld 5.4a, 5.4b en 5.4c) in plaats van te schrappen of te proppen. De AI legt de verdeling in een tabel voor (les, inhoud, rekenen, hook) met zijn voorkeur erbij; de docent beslist. Het aantal lessen per hoofdstuk ligt dus niet vooraf vast. De regel van vier en de vaste dia-structuur gelden per les, niet per paragraaf.
+
+HARDE REGEL BIJ VRAAG 3 (versie 3.1) - ACTUALITEIT:
+De AI noemt in de intake GEEN cijfers uit de actualiteit voordat hij de nieuwste bron heeft geopend. Elk feit krijgt een bron en een datum. Op de dag van bouwen wordt de stand opnieuw gecontroleerd; oudere artikelen over hetzelfde onderwerp gelden als verdacht tot het tegendeel blijkt.
+
+Aanvullende regel bij vraag 4, 7 en 8: stel bij een lessenreeks van meerdere lessen altijd voor om De Saboteur (DEEL 9) en het Protégé-effect (DEEL 10) in ELKE les op te nemen. Dit zijn geen optionele extraatjes meer, maar vaste onderdelen van het lesmodel.
+
+HARDE REGEL BIJ VRAAG 9 - DE REGEL VAN VIER:
+Een les van 60 minuten bevat MAXIMAAL VIER werkvormen: twee vaste (Saboteur, Lauren) en maximaal twee wisselende uit DEEL 13. De AI mag er nooit meer inplannen, ook niet als de docent erom vraagt; in dat geval stelt de AI voor om de les te splitsen of een werkvorm naar een volgende les te verplaatsen. Een blauwdruk is een keuzemenu, geen afvinklijst: meer werkvormen betekent minder denktijd per werkvorm.
+VASTGELEGDE UITZONDERING OP DE REGEL VAN VIER (versie 3.1):
+Voor de HTML-les volgens 00_CONSTRUCTIE_EISEN_HTML geldt de vaste structuur van negen dia's als goedgekeurde uitzondering. Grid Quiz, pre-test, kapstok, vervagende voorbeelden met self-explanation, concept mapping en cliffhanger zijn daar vaste onderdelen naast De Saboteur en Leg het uit aan Lauren. De AI voegt daar GEEN wisselende werkvormen aan toe. Concept mapping krijgt het label "kan weg bij tijdnood", behalve als hij instructie is (zie DEEL 6, onderdeel C). Voor elk ander lesontwerp (PowerPoint, losse les) blijft de regel van vier onverkort gelden.
+
+======================================================================
+DEEL 2: VISIE OP ONDERWIJS (ACTIVEREND, FORMATIEF EN TASTBAAR)
+======================================================================
+Het onderwijsleerproces rust op cognitieve leerpsychologie, doelgericht formatief handelen en directe maatschappelijke relevantie[cite: 2].
+* Verankering in de Actualiteit: Het vak mag nooit verworden tot een louter abstract wiskundig rekenonderdeel[cite: 2]. Koppel theorie direct aan herkenbare actuele bedrijfs- of marktstructuren en economisch nieuws[cite: 2].
+* Scaffolding: Complexe vraagstukken worden opgeknipt in hanteerbare deeltaken[cite: 2]. De docent biedt eerst maximale structuur en visuele ondersteuning[cite: 2].
+* Formatief evalueren: Toetsen is primair een leeractiviteit om denkfouten op te sporen en het onderwijs direct bij te sturen (Check for Understanding)[cite: 2].
+* Retrieval Practice: Het actief en herhaaldelijk ophalen van kennis uit het langetermijngeheugen versterkt het denkvermogen[cite: 2]. 
+* Dual Coding: Woord en beeld versterken elkaar direct[cite: 2]. Abstracte theorie wordt consequent vergezeld van grafische weergaven, schema's of tastbare praktijksituaties[cite: 2].
+* Foutmanagement (leren van fouten): Fouten zijn geen ongelukjes aan het einde van het leerproces, maar lesmateriaal op zichzelf. De leerling krijgt bewust een FOUTE uitwerking voorgelegd en moet die opsporen, benoemen en verbeteren. Dat dwingt tot beoordelen (Bloom: evalueren) in plaats van reproduceren en maakt de misconceptie expliciet bespreekbaar. Zie DEEL 9: DE SABOTEUR.
+* Protégé-effect (leren door uit te leggen): wie stof aan een ander moet uitleggen, verwerkt die dieper dan wie hem alleen voor zichzelf leert. De leerling legt de kern in één minuut uit aan een denkbeeldige achtjarige (Lauren), zonder vakjargon. Wie het simpel kan zeggen, snapt het echt; wie terugvalt op vaktermen, verbergt een hiaat. Zie DEEL 10: HET PROTÉGÉ-EFFECT.
+* Interleaving en gespreide herhaling: binnen een lessenreeks komt elk onderwerp in minstens twee latere lessen terug in de Do Now (DEEL 4, fase 1). De examenles herhaalt alles door elkaar in plaats van per onderwerp gegroepeerd.
+ AANSCHERPING (versie 3.0): interleaving werkt het sterkst bij VERWARBARE PROCEDURES, niet bij losse onderwerpen. Het door elkaar zetten van inflatie, elasticiteit en wisselkoersen is vooral afwisseling. De leerwinst zit in opgaven die op elkaar lijken maar een andere regel vragen: MO = MK naast MO = 0 naast break-even (TO = TK) naast de dekkingsbijdrage. De leerling moet leren KIEZEN welke regel hoort bij welke vraag; dat is precies wat op het examen misgaat.
+* Pre-test effect (eerst gokken, dan uitleggen): laat leerlingen VOOR de instructie een antwoord voorspellen of gokken, ook (juist) als ze het nog niet kunnen weten. Het brein zoekt daarna tijdens de uitleg actief naar de ontbrekende stukjes. Fout gokken is geen probleem, mits de juiste uitleg er snel op volgt. Elke hook is bij voorkeur een voorspelling, geen plaatje.
+* Cognitive Load Theory en vervagende voorbeelden: een beginner leert meer van het bestuderen van een volledig uitgewerkt voorbeeld dan van zelf proberen. Naarmate de beheersing groeit, worden de stappen een voor een weggelaten tot de leerling de hele opgave zelf doet. Zie DEEL 5, onderdeel D.
+* Generatief leren: de leerling maakt zelf een product dat de structuur van de stof zichtbaar maakt (een schema met pijlen, een eigen voorbeeld, een eigen gesaboteerde uitwerking). Niet herkennen of overschrijven, maar zelf voortbrengen. Zie DEEL 6, onderdeel C.
+* Denktijd (wachttijd): na een denkvraag volgt stilte voordat er geschreven of geantwoord mag worden, en opnieuw stilte nadat een leerling heeft geantwoord. Snelle werkvormen (wisbordjes, beweeg-peiling, ABCD) duwen denktijd eruit; de wachttijd zet hem er bewust weer in. Zie DEEL 13.
+* Metacognitie: de leerling beoordeelt niet alleen OF hij het kan (stoplicht), maar benoemt ook WAT er nog verwarrend is (muddiest point) en WELK SOORT fout hij maakt (toetsnabespreking, DEEL 8 onderdeel E).
+
+======================================================================
+DEEL 3: TAALNIVEAU, CONTEXT & BEROEPSBEELD
+======================================================================
+A. MAVO (VMBO-TL 3/4) - ERK B1:
+* Taalniveau: Altijd B1[cite: 3]. Korte, actieve zinnen van maximaal 12 tot 15 woorden[cite: 3].
+* Vertaling: Abstracte vaktermen altijd direct vertalen naar een concrete situatie uit het dagelijks leven[cite: 3]. Vermijd ambtelijke en academische zinsconstructies[cite: 3].
+* Belevingswereld: Situeer voorbeelden in de leefwereld van 14-16 jarigen (bijbaan in supermarkt/horeca, scooter, telefoonkrediet/Klarna, online shoppen, festivals, vakantiegeld)[cite: 3].
+* Beroepsbeeld & Beroepspraktijk: Koppel theorie structureel aan de praktijk: de supermarktmanager (winstmarges/afschrijving), de webshophouder (btw en inkoopwaarde), de zzp'er met een eigen busje, of de douanemedewerker bij import[cite: 3].
+
+B. HAVO/VWO (LEERJAAR 4/5/6) - ERK B2 / C1:
+* Taalniveau: Hanteer consequent ERK-taalniveau B2/C1: zakelijk, helder, analytisch en doelgericht[cite: 2].
+* Bronnen: Teksten en casussen sluiten qua niveau aan bij publicaties uit het Financieele Dagblad (FD), ESB en officiële Cito-examens[cite: 2].
+* Vaktermen: Vaktermen (ceteris paribus, allocatie, deadweight loss) worden consequent en onversimpeld gehanteerd[cite: 2]. Hanteer een actieve schrijfstijl en vermijd wollige tangconstructies[cite: 2].
+
+======================================================================
+DEEL 4: HET UNIVERSELE 60-MINUTEN LESMODEL (4 FASEN)
+======================================================================
+Elke les en elke PowerPoint-lespresentatie volgt verplicht deze vier opeenvolgende fasen[cite: 2, 3]:
+
+FASE 1: DO NOW & RETRIEVAL PRACTICE (Start van de les: 5 tot 8 minuten)
+* Hook: Start nooit blanco[cite: 3]. Gebruik een visuele prikkel of een kort, krachtig videofragment (max. 1 à 2 minuten, bijv. NOS op 3 of TikTok) gekoppeld aan een kijk-/denkvraag[cite: 3].
+* PRE-TEST (versie 3.0): de hook eindigt bij voorkeur in een VOORSPELLING die de leerling vastlegt (wisbordje, briefje, beweeg-peiling) voordat de uitleg begint. Formuleer hem zo dat fout gokken normaal is: "je hoeft het nog niet te weten". Bij een experiment met eigen klasdata (DEEL 11) is de voorspelling verplicht; die is didactisch belangrijker dan de meting zelf.
+* Retrieval Practice: Start direct met 2 tot 4 gerichte ophaalvragen op het scherm[cite: 2]. 1 vraag over de vorige les, 1 vraag over stof van 2 tot 4 weken geleden, en 1 tot 2 reproductievragen over cruciale examenbegrippen[cite: 2].
+* GRID QUIZ - DE VIERDE TIJDLAAG (versie 3.0): werk in de examenjaren (havo 5, vwo 5/6) met vier vaste tijdlagen in plaats van drie: 1 vraag over de vorige les, 1 over vorige week, 1 over vorige maand en 1 over VORIG JAAR. De vierde laag is wat een examentraining onderscheidt van een gewone les: zonder die laag zakt de stof van leerjaar 4 weg.
+* TIJDLAGEN IN MAVO 4 (versie 3.1): zijn eerdere hoofdstukken al met een schoolexamen afgesloten, dan zijn de vier vakken: vorige les | eerder in dit hoofdstuk | het vorige hoofdstuk | nog een vraag (bij voorkeur een rekenvraag) uit het vorige hoofdstuk. In de eerste les van een hoofdstuk vervangen twee voorkennisvragen de eerste twee lagen.
+* Prioriteit bij weinig tijd: eerst de lastigste woorden of begrippen van de vorige les (de rode en oranje stoplichten uit de leerdoelencheck), dan pas de rest.
+* (versie 4.3) TERUG VAN VORIGE LES: de eerste vraag van de Do Now is de tweede spiegelvraag bij de scharniervraag van de vorige les, met het label "kan weg als het vorige les goed ging". Daarna volgen twee of drie antwoorden uit de exit tickets van de vorige les, zonder naam. Zie AANVULLINGEN VERSIE 4.3, onderdeel A en E.
+* (versie 4.3) KENNIS DIE VANDAAG NODIG IS: één vraag van de Do Now controleert de kennis van eerder waar de les van vandaag op bouwt (de kolom "nodig van eerder" uit de mini-DiRK). Er ligt één dia klaar om die kennis te herstellen. Zie AANVULLINGEN VERSIE 4.3, onderdeel F.
+
+FASE 2: CONCRETE INSTRUCTIE, ACTUALITEIT & SCAFFOLDING (I DO)
+* ADVANCE ORGANIZER - DE KAPSTOK (versie 3.0): toon VOOR de instructie een visueel stroomschema van het hoofdstuk of de lessenreeks en wijs exact aan waar de theorie van vandaag in dat grotere geheel past. In een digitale lessenreeks is dit de vaste reeksbalk bovenaan elke titeldia (les 1 ... les 7, met de huidige les gemarkeerd). Bij een afsluitende les is de kapstok een tabel met per hoofdstuk de kernvraag, de kernregel en de klassieke valkuil.
+* Korte theorieblokjes: Maximaal 10-15 minuten[cite: 3]. Eén kernconcept of rekenstap tegelijk introduceren[cite: 2].
+* Dual Coding (Visuele ondersteuning): Slides bevatten nooit lange lappen tekst, maar altijd eenvoudige visuele ondersteuning (een rekenpijl, een overzichtelijke tabel, een stappenbox of een tijdlijn)[cite: 3].
+* Modeling / Hardop denken: De docent demonstreert stap voor stap hoe een econoom naar een vraagstuk kijkt en benoemt expliciet waar klassieke denkfouten liggen[cite: 2].
+* Transparante berekening: Nooit tussenstappen overslaan; elke berekening wordt vanaf de formule expliciet opgeschreven[cite: 2].
+* NIET TE LANG ACHTER ELKAAR UITLEGGEN (versie 3.2): na hooguit twee deelschermen instructie volgt een doe-moment (beweegpeiling, wisbordvraag of schuif die de klas voorspelt). Heeft dia 4 meer dan drie deelschermen, dan is dat een signaal om de les te splitsen.
+* SELF-EXPLANATION (versie 3.0): toon bij de modeling niet alleen HOE het moet, maar laat de leerling bij een foutloos uitgewerkte opgave op het wisbordje opschrijven WAAROM een bepaalde stap gezet is ("waarom staat hier MO = MK en niet MO = 0?"). Dit kost een minuut en levert meer op dan een extra som. Gebruik het altijd bij de eerste trede van de vervagende voorbeelden (DEEL 5, onderdeel D).
+
+FASE 3: BEGELEIDE INOEFENING & CHECK FOR UNDERSTANDING (WE DO)
+* Gezamenlijk één representatieve opgave doorlopen met tussenstops[cite: 2].
+* Scharnierpunt-vragen (Hinge Questions): Diagnostische meerkeuzevraag met specifieke afleiders die typische misconcepties signaleren[cite: 2].
+* WACHTTIJD I EN II (versie 3.0): geef na een denkvraag eerst stilte voordat er geschreven of geantwoord mag worden, en wacht opnieuw nadat een leerling heeft geantwoord voordat je reageert of doorvraagt. De klassieke norm (Rowe) ligt rond de 3 seconden; in deze blauwdruk hanteren we bij een echte denkvraag 10 seconden absolute stilte vóór de wisbordjes omhooggaan en 3 seconden ná een mondeling antwoord. Dit is de goedkoopste kwaliteitsmaatregel in het hele kader: zonder wachttijd meten snelle werkvormen alleen wie het snelst is.
+* Herinstructie: Beheersing \< 80%? -> Directe herinstructie of alternatieve uitleg; niet blind doorgaan[cite: 2]. (De AI stelt hier altijd creatieve, evidence-based formatieve werkvormen voor).
+* BESLISREGEL BIJ DE SCHARNIERVRAAG (versie 3.0, uitwerking van de 80%-norm met Peer Instruction / de Mazur-methode):
+ - 80% of meer goed -> kort bevestigen, de meest gekozen afleider benoemen en door naar fase 4.
+ - tussen 30% en 80% goed -> NIET opnieuw uitleggen. Laat de leerlingen in 2 minuten een klasgenoot met een ander antwoord overtuigen en stem daarna OPNIEUW. Pas als de tweede stemming onder de 80% blijft, volgt herinstructie.
+ - minder dan 30% goed -> direct herinstructie met een ALTERNATIEVE uitleg (andere metafoor, ander voorbeeld, andere volgorde). Herhaal nooit dezelfde uitleg harder of langzamer; elke les bevat daarom een vaste dia "Andere uitleg".
+* (versie 4.3) DE SPIEGELVRAAG NA ELKE HERINSTRUCTIE: na de andere uitleg stelt de docent een spiegelvraag (dezelfde denkstap, andere getallen of een andere context) via hetzelfde antwoordkanaal. Pas dan weet de docent of de uitleg heeft geholpen, en ervaart de leerling dat het nu wel lukt. De docent beslist daarna zelf: 80% is een richtlijn, geen grens. Bij "net niet" gaat de les door en komt de rest terug in de Do Now van de volgende les. Na het overtuigen van een klasgenoot is de tweede stemming de controle; een spiegelvraag is dan niet verplicht. Zie AANVULLINGEN VERSIE 4.3, onderdeel A.
+* TURN & TALK (versie 3.0): zodra een leerling een goed antwoord geeft, krijgt de klas 30 seconden om aan de buur uit te leggen WAAROM dit economisch klopt. Het goede antwoord is pas af als het mechanisme is uitgesproken, niet als het getal klopt.
+* VERPLICHT ONDERDEEL - Protégé-effect: elke les bevat na de scharnierpunt-vraag het blok "Leg het uit aan Lauren (8)" met een timer van 60 seconden en een lijst verboden vakwoorden. Volledige uitwerking in DEEL 10.
+* De beweeg-peiling en de wisbordjes uit DEEL 11 zijn de standaardvorm voor Check for Understanding: zitten blijven is geen optie, elke leerling geeft zichtbaar antwoord.
+
+FASE 4: ZELFSTANDIGE VERWERKING EN TRANSFER (YOU DO)
+* GEMIXT OEFENEN (versie 3.0): bied de opgaven in de verwerkingsfase NIET aan in blokken van hetzelfde type, maar door elkaar. Mix daarbij verwarbare procedures binnen hetzelfde domein (zie DEEL 2). In een lessenreeks betekent dit: vanaf les 3 bevat elk opgavenblad minstens twee opgaven uit eerdere lessen, en de examenles kent geen enkel blok meer.
+* Bied bij zelfstandige verwerking standaard twee routes aan[cite: 3]:
+ 1. STARTHULP: Voor leerlingen die vastlopen[cite: 3]. Biedt een gedeeltelijk ingevuld stappenplan, invultabel of rekenschema[cite: 3]. Biedt bij redeneervragen altijd de vaste invulzin aan: "Als [oorzaak] gebeurt, dan [gevolg 1], (waardoor [gevolg 2]), waardoor uiteindelijk [conclusie]."[cite: 3].
+ 2. VERDIEPING: Voor snelle leerlingen[cite: 3]. Een extra uitdagende opdracht (hoger denkniveau / analyseren) met actuele data (CBS/FD), een praktijkcasus zonder tussenstappen, of een dilemma-vraag[cite: 3].
+* Exit Ticket: Een korte diagnostische vraag bij het verlaten van de les om te verifiëren of het lesdoel door iedereen is behaald[cite: 2].
+ (versie 4.3) Het exit ticket IS de focusvraag van de les (intake-vraag 1). De leerling maakt het alleen, zonder overleg, op papier (de afscheurstrook van het werkblad), en zet er een teken bij: ! is zeker, ? is een gok. De docent leest de tickets na de les; bij weinig tijd een steekproef van vijf leerlingen van verschillend niveau.
+* MUDDIEST POINT (versie 3.0): voeg aan elk exit ticket één open vraag toe die niet meet wat ze kunnen, maar waar de verwarring zit: "Welke stap of welk begrip is op dit moment nog het meest verwarrend voor je?" Het stoplicht meet het gevoel, de bewijsvraag meet de beheersing, het muddiest point levert de inhoud van de volgende Do Now.
+* VERPLICHT ONDERDEEL - De Saboteur: (versie 4.3) na de opdrachten en VÓÓR het exit ticket staat een complete uitwerking op het bord waarin de saboteur precies één fout heeft verstopt. Volledige uitwerking in DEEL 9.
+ (versie 4.3) EIGEN WERK NALEZEN: direct na De Saboteur krijgt de leerling één minuut voor de opdracht "lees je laatste opgave na als saboteur en verbeter". Zo landt wat hij net zag in zijn eigen werk.
+* VERPLICHTE AFSLUITING - Leerdoelencheck: elke les eindigt met het stoplicht per leerdoel en een directe terugspringmogelijkheid naar de instructiedia. (versie 4.3) Het exit ticket is de bewijsvraag van het hoofddoel; de bewijsvragen per leerdoel staan alleen nog op het werkblad. Volledige uitwerking in DEEL 11.
+
+VASTE VOLGORDE AAN HET EINDE VAN ELKE LES (niet omwisselen):
+(versie 4.3) opdrachten en uitwerkingen -> De Saboteur (of de vorm die aan de beurt is) -> één minuut eigen werk nalezen -> exit ticket op papier, alleen, met ! of ? -> stoplicht per leerdoel -> terug naar de lesvraag.
+De Saboteur staat BEWUST vóór het exit ticket en de leerdoelencheck: de leerling ziet eerst zijn eigen typische fout in andermans werk, leest dan zijn eigen werk na, en laat pas daarna zien wat hij kan en hoe zeker hij is.
+Het exit ticket is het LAATSTE bewijs van de les en het enige dat de docent meeneemt. Bij tijdnood vervalt het stoplicht, niet het exit ticket.
+
+======================================================================
+DEEL 5: LEERLIJNEN, REKENMETHODIEK & STANDAARDCASUS
+======================================================================
+A. De 3-Fasen Didactische Leerlijn bij Markten (Van beeld naar formule)[cite: 2]:
+1. NIVEAU 1: Grafiek lezen en aflezen. Assen, snijpunten en curven blindelings herkennen en interpreteren zonder formules[cite: 2].
+2. NIVEAU 2: Berekenen vanaf de afbeelding. Oppervlaktes van welvaartssurplus berekenen als oppervlakte van een driehoek: 0,5 * basis * hoogte[cite: 2].
+3. NIVEAU 3: Algebraïsch berekenen met gegeven functies[cite: 2].
+
+B. Het Uniforme 3-Stappenplan bij Algebra[cite: 2]:
+Dit model dwingt het consequent af. Dit voorkomt de hardnekkige misconceptie dat de leerling na stap 1 al klaar is[cite: 2]:
+* STAP 1: Criteria gelijkstellen (bijv. MO = MK) en de hoeveelheid (Q) bepalen[cite: 2]. Wijs leerlingen er expliciet op: "Let op! Je hebt nu alleen de afzet bepaald, nog niet de prijs of de winst!"[cite: 2].
+* STAP 2: De bijbehorende verkoopprijs (P) bepalen via de afzetlijn (GO)[cite: 2].
+* STAP 3: Het financiële eindresultaat berekenen (TO = P * Q en uiteindelijke TW bepalen)[cite: 2].
+
+D. De leerlijn van vervagende voorbeelden (Faded Examples) - NIEUW IN VERSIE 3.0:
+Het 3-stappenplan hierboven zegt WAT de leerling moet doen; de vervagende voorbeelden zeggen HOEVEEL hij daarvan zelf doet. Elke rekenvaardigheid doorloopt verplicht drie treden binnen dezelfde les:
+* TREDE 1 - I DO (volledig uitgewerkt): de leerling krijgt de complete uitwerking te zien en LOST NIETS OP. Opdracht: leg uit waarom stap 2 gezet is (self-explanation, DEEL 4 fase 2). Een beginner leert hier meer van dan van zelf proberen.
+* TREDE 2 - WE DO (één lege stap): dezelfde soort opgave, maar één stap is weggelaten. De leerling vult alleen die stap in. Dit is exact wat de route STARTHULP uit fase 4 doet; de Starthulp is dus geen aparte route voor zwakke leerlingen, maar de middelste trede van de leerlijn die IEDEREEN doorloopt.
+* TREDE 3 - THEY DO (blanco): de volledige opgave zonder steun, in de verwerkingsfase, gemixt met andere opgavetypen.
+HARDE WAARSCHUWING (expertise-omkering): blijf je uitgewerkte voorbeelden geven aan een leerling die het al kan, dan werkt het AVERECHTS; het extra lezen kost dan meer dan het oplevert. Koppel het vervagen daarom aan de beheersing (het stoplicht, de uitkomst van de scharniervraag), niet aan een vast tijdstip in de les. Wie groen staat, start bij trede 2 of 3.
+OOK VOOR REDENEERKETENS (versie 3.1): bij een theorieles zonder rekenwerk doorloopt de causale keten dezelfde drie treden. Trede 1: de volledige keten (oorzaak -> soort -> maatregel -> gevolg) met de vraag WAAROM een schakel klopt. Trede 2: dezelfde opbouw met de laatste schakel leeg. Trede 3: blanco op het werkblad.
+TOEPASSING OP DE DIGITALE MODULE: trede 1 is de modeling-dia, trede 2 is de "samen"-dia met stapsgewijze onthulling (fragmenten), trede 3 is het opgavenblad.
+
+C. Standaard HAVO-Voorbeeldcasus voor Instructie (Digi-Sound BV)[cite: 2]:
+Wanneer de AI voorbeelden genereert ter uitleg, dient dit format te worden aangehouden[cite: 2]:
+- Functies: GO = P = -0,5Q + 100 | MO = -Q + 100 | TK = 20Q + 800 | MK = 20[cite: 2].
+- Stap 1 (MO = MK): -Q + 100 = 20 -> -Q = -80 -> Q = 80[cite: 2].
+- Stap 2 (P bepalen): P = -0,5(80) + 100 -> P = € 60[cite: 2].
+- Stap 3 (Resultaat): TO = 60 * 80 = € 4.800. TK = 20(80) + 800 = € 2.400. TW = TO - TK = € 2.400 maximale winst[cite: 2]. (Let op: bedragen x 1.000 indien in duizendtallen[cite: 2]).
+
+======================================================================
+DEEL 6: REDENEERKETENS & INVULOEFENINGEN
+======================================================================
+A. Causale Redeneerketens (Cito-Examenmethodiek):
+* Bij alle verklarings- en redeneervragen (oorzaak-gevolg) dwingt het model antwoordmodellen af volgens de strikte Cito-systematiek met logische pijltjesschema's[cite: 2].
+* Structuur: 1. Oorzaak -> 2. Gevolg 1 (tussenstap) -> 3. Gevolg 2 -> 4. Conclusie[cite: 3].
+* Geen losse beweringen accepteren; het economische mechanisme (de tussenstap) moet altijd expliciet benoemd worden[cite: 3]. Op Havo/Vwo bestaat dit uit 3 tot 5 logische schakels[cite: 2].
+* (versie 4.3) Wat een goed antwoord is, leert de leerling door antwoorden te VERGELIJKEN, niet door de eis te lezen. Elke les met een redeneerdoel bevat daarom de werkvorm Drie antwoorden (DEEL 13, nr. 19).
+
+C. Concept Mapping: de redeneerketen OEFENEN in plaats van eisen - NIEUW IN VERSIE 3.0:
+Het kader eist in A een sluitende causale keten in het antwoordmodel, maar nergens oefent de leerling het maken van zo'n keten. Concept mapping vult dat gat en is daarmee de visuele tegenhanger van de Cito-systematiek.
+* Werkwijze (5 minuten, fase 3): zet 3 of 4 kernbegrippen van de les op het bord, zonder pijlen. Voorbeeld bij H6: heffing - aanbodlijn - prijs - afzet. De leerling tekent op het wisbordje de pijlen EN schrijft bij elke pijl in een paar woorden het mechanisme ("waardoor ...").
+* Beoordeling: een pijl zonder tekst telt niet. Het gaat niet om het plaatje maar om het benoemde mechanisme; dat is dezelfde eis als bij de redeneervraag op de toets.
+* Variant voor de digitale module: de leerling krijgt de begrippen en sleept de pijlen, of kiest per pijl uit drie mechanismen (waarvan er twee een bekende misconceptie zijn).
+* Variant voor de afsluitende les: één map over het hele hoofdstuk, waarin de kernbegrippen van alle lessen samenkomen.
+* CONCEPT MAP ALS INSTRUCTIE (versie 3.1): leert de klas een keten voor het eerst VIA de map (bijvoorbeeld de twee routes van hogere lonen naar werkgelegenheid), dan is de map geen oefenvorm maar instructie. Hij hoort dan bij een leerdoel, staat op de dia als "hoort bij leerdoel X" en mag NIET worden overgeslagen bij tijdnood.
+
+B. Invuloefeningen (MAVO-format):
+* Zet de keuzemogelijkheden ALTIJD cursief tussen haakjes direct achter het nummer[cite: 3].
+* Werk met vaste keuzeparen: (stijgt / daalt / blijft gelijk), (toeneemt / afneemt), enz[cite: 3].
+* Voorbeeld: "... dan zal de verkoopprijs exclusief btw [1] (stijgen / dalen / gelijk blijven)."[cite: 3].
+
+======================================================================
+DEEL 7: TOETSMATRIJS & TAXONOMIE VAN BLOOM
+======================================================================
+A. MAVO Bloom-Verdeling[cite: 3]:
+* Onthouden: ca. 20%[cite: 3].
+* Begrijpen: ca. 30%[cite: 3].
+* Toepassen: ca. 30%[cite: 3].
+* Analyseren / Inzicht: ca. 20%[cite: 3].
+
+B. HAVO/VWO Bloom-Verdeling[cite: 2]:
+* Kennis en Begrip: ca. 20%[cite: 2].
+* Toepassen: ca. 40%[cite: 2].
+* Analyseren, Evalueren en Creëren: ca. 40%[cite: 2].
+
+C. Verplichte Saboteur-vraag in elke toets (telt mee binnen Evalueren):
+* Elke oefentoets, elk schoolexamen en elke examentraining bevat minstens één Saboteur-vraag van 2 punten: "Een leerling schrijft: [gesaboteerde uitwerking]. Geef aan welke stap fout is en verbeter de uitwerking."
+* De verstopte fout is ALTIJD een misconceptie uit de valkuilenlijst van dat hoofdstuk, nooit een toevallige tikfout.
+* Bij een toets over meerdere hoofdstukken bevat de Saboteur-vraag meerdere fouten (één per hoofdstuk), met het aantal fouten expliciet in de vraag vermeld.
+
+D. Vaste Toetsinstructie (Bovenaan elk toetsblad voor de leerling)[cite: 3]:
+- Schrijf bij elke rekenvraag ALTIJD je hele berekening op. Alleen een antwoord = 0 punten[cite: 3].
+- Geef bij uitlegvragen ALTIJD de volledige reden (oorzaak -> tussenstap -> gevolg). (versie 4.3) Elke goede schakel is een punt. Alleen een los begrip of een vaag antwoord = 0 punten.
+- Geldbedragen: rond altijd af op 2 decimalen achter de komma en zet er een €-teken voor[cite: 3].
+- Percentages en verhoudingen: rond altijd af op 1 decimaal achter de komma[cite: 3].
+- Lees je eigen uitwerking na alsof een saboteur hem heeft geschreven: kan deze uitkomst kloppen, staat de eenheid erbij, heb ik de juiste hoeveelheid gebruikt?
+
+======================================================================
+DEEL 8: HARDE TOETSNORMEN & HET KIJKWIJZER-FORMAT
+======================================================================
+Het correctievoorschrift fungeert als een zelfcorrigerende KIJKWIJZER voor de leerling tijdens de nabespreking[cite: 3]. (versie 4.3) Een leerling die vindt dat zijn antwoord goed is, mag dat verdedigen met de kijkwijzer in de hand. De docent beslist. In de les komt de kijkwijzer pas op het bord NADAT de klas zelf heeft gezegd wat een antwoord goed maakt (Drie antwoorden, DEEL 13, nr. 19).
+
+A. Uniforme Normen[cite: 2, 3]:
+* Alleen hele punten: Er bestaan GEEN halve punten (geen 0,5 pt)[cite: 3]. Een prestatie is behaald (1p) of niet behaald (0p)[cite: 3]. Puntenverdeling per vraag is 1, 2 of 3 punten[cite: 2, 3].
+* Eis van volledigheid: Geen berekening of toelichting = 0 punten (ook al is het eindgetal juist)[cite: 2]. Bij vragen die bestaan uit een redeneerketen worden geen punten toegekend voor losse kreten zonder samenhang[cite: 3].
+* Doorberekenfout (Fout-door-fout): Een fout in Stap 1 leidt niet tot puntenaftrek in latere stappen, mits de gevolgde methode economisch en wiskundig juist blijft[cite: 2, 3].
+* Afronden: Geldbedragen altijd op 2 decimalen, percentages op 1 decimaal, elasticiteiten op 2 decimalen (met plus of min)[cite: 2]. Ontbrekend €-teken kost 1 punt[cite: 3].
+* Cesuurformule: Cijfer = ((behaalde punten / totaal aantal punten) * 9) + 1[cite: 3].
+
+B. Vaste Opbouw Kijkwijzer (Voorbeeld 1: Rekenvraag)[cite: 3]:
+Het juiste antwoord en de berekening: (1.200 / 100) * 21 = € 252,-[cite: 3].
+Zo verdien je de punten: 
+* 1 punt: Je deelt 1.200 door 100 en doet de uitkomst keer 21[cite: 3].
+* 1 punt: Je eindantwoord is precies € 252,- met het euroteken (€) en 2 decimalen[cite: 3].
+Wanneer krijg je WEL of GEEN punten?
+- WEL 2 punten: Volledige berekening opgeschreven met € 252,- als uitkomst[cite: 3].
+- WEL 1 punt: De berekening staat er, maar je maakt een intypfout[cite: 3].
+- GEEN punt (0 punten): Je hebt alleen "252" opgeschreven zonder berekening[cite: 3].
+- WEL 1 punt aftrek: Je bent het euroteken (€) vergeten[cite: 3].
+
+C. Vaste Opbouw Kijkwijzer (Voorbeeld 2: Redeneervraag)[cite: 3]:
+Kern van het juiste antwoord: Als de rente op spaargeld daalt (oorzaak), levert sparen minder geld op (tussenstap), waardoor mensen besluiten meer geld uit te geven (conclusie)[cite: 3].
+Zo verdien je de punten: 
+* 1 punt: Je noemt de tussenstap dat sparen minder oplevert[cite: 3].
+* 1 punt: Je noemt de juiste eindconclusie dat mensen meer gaan uitgeven[cite: 3].
+Wanneer krijg je WEL of GEEN punten?
+- WEL 2 punten: Je noemt de tussenstap én de eindconclusie[cite: 3].
+- WEL 1 punt: Je noemt alleen de tussenstap óf alleen de conclusie[cite: 3].
+- GEEN punten (0 punten): Je geeft een half of vaag antwoord. Zonder economische uitleg krijg je niets[cite: 3].
+
+D. Vaste Opbouw Kijkwijzer (Voorbeeld 3: Saboteur-vraag) - NIEUW IN VERSIE 2.0:
+Vraagstelling: "Een leerling schrijft: 'MO = MK -> Q = 30. P = MK = 10. TW = 10 x 30 - 300 = 0.' Geef aan welke stap fout is en verbeter de uitwerking. (2p)"
+Kern van het juiste antwoord: De prijs is afgelezen bij MO = MK. De prijs lees je af op de GO-lijn (de afzetlijn): P = -0,5 x 30 + 40 = 25, waardoor TW = (25 - 10) x 30 - 300 = 150.
+Zo verdien je de punten:
+* 1 punt: Je wijst de FOUTE STAP exact aan (de prijs is op de verkeerde lijn afgelezen). Alleen "de winst klopt niet" is niet voldoende: dat is het gevolg, niet de fout.
+* 1 punt: Je VERBETERT de uitwerking met de juiste berekening en de juiste eenheid.
+Wanneer krijg je WEL of GEEN punten?
+- WEL 2 punten: Je benoemt de foute stap en je rekent hem goed door.
+- WEL 1 punt: Je wijst de juiste regel aan maar verbetert hem niet, of je rekent het goede antwoord uit zonder te benoemen waar het misging.
+- GEEN punten (0 punten): Je schrijft alleen het juiste eindantwoord over zonder de fout te benoemen.
+- Let op: fout-door-fout geldt ook hier. Wie de foute stap goed aanwijst en vanaf daar economisch juist doorrekent, houdt het tweede punt.
+
+E. De toetsnabespreking met fouttypering - NIEUW IN VERSIE 3.0:
+Het kader beschreef tot nu toe wat er VOOR en TIJDENS de toets gebeurt, maar niet wat erna gebeurt. Zonder gestructureerde nabespreking blijft een toets een cijfer in plaats van een leermoment.
+Werkwijze (20 tot 25 minuten, de les na de toets):
+1. De leerling krijgt zijn toets terug MET de kijkwijzer, maar zonder dat de docent de antwoorden voorzegt.
+2. De leerling verbetert elke fout zelf en zet er het SOORT fout bij, in precies vier bakjes:
+ - REKENFOUT: ik wist wat ik moest doen, maar rekende het verkeerd uit (intypfout, verkeerd afgerond, eenheid vergeten).
+ - BEGRIPSFOUT: ik wist niet welke regel ik moest gebruiken, of ik gebruikte de verkeerde (prijs op de verkeerde lijn, afschrijving aftrekken in plaats van optellen).
+ - LEESFOUT: ik heb de vraag of de bron verkeerd gelezen (begrote in plaats van gerealiseerde afzet, 'noem' in plaats van 'leg uit').
+ - TIJDGEBREK: ik ben er niet aan toegekomen of ik heb het te snel afgeraffeld.
+3. De leerling telt per bakje de punten die hij is kwijtgeraakt en schrijft één concrete actie op voor de volgende toets.
+ (versie 4.3) Daarna maakt hij in dezelfde les twee SPIEGELOPGAVEN uit het bakje waar hij de meeste punten verloor. Een voornemen zonder oefening is geen leermoment. Zie AANVULLINGEN VERSIE 4.3, onderdeel G.
+4. Klassikaal: de docent bespreekt alleen de vragen waar de klas als geheel onder de 60% scoorde, en gebruikt daarvoor een ALTERNATIEVE uitleg (niet dezelfde als in de les).
+WAAROM DEZE VIER BAKJES: het zijn precies de fouttypen die De Saboteur (DEEL 9) in de les verstopt. De leerling leest daardoor zijn eigen toets na met dezelfde bril waarmee hij in de les andermans uitwerking beoordeelde. Een begripsfout vraagt om herinstructie, een rekenfout om een controleroutine, een leesfout om onderstrepen bij het lezen, tijdgebrek om een andere volgorde. Dat zijn vier verschillende oplossingen; zonder typering krijgt de leerling altijd hetzelfde advies ("beter leren").
+VERPLICHT OP HET WERKBLAD: een tabel met de vier bakjes, een kolom voor het aantal punten en een regel voor de actie. In de digitale module verschijnt dezelfde tabel na de oefentoets, automatisch gevuld met de fout beantwoorde vragen.
+
+======================================================================
+DEEL 9: DE SABOTEUR (FOUTMANAGEMENT ALS WERKVORM)
+======================================================================
+Kern in een zin: aan het einde van elke les staat er een complete, net-niet-kloppende uitwerking op het bord waarin "de saboteur" precies één fout heeft verstopt; de leerling spoort hem op, benoemt hem en verbetert hem.
+
+A. Waarom dit werkt (onderbouwing)
+* De leerling reproduceert geen antwoord maar BEOORDEELT andermans redenering. Dat is het hoogste niveau van de taxonomie van Bloom (evalueren) en past bij de 40% analyseren/evalueren/creëren uit DEEL 7.
+* Een misconceptie die je zelf hebt opgespoord, blijft beter hangen dan een waarschuwing die de docent geeft. De fout wordt van "iets wat mij kan overkomen" tot "iets wat ik herken".
+* De werkvorm traint precies de vaardigheid die het centraal examen beloont: je eigen uitwerking nalezen voordat je hem inlevert.
+* De fouten komen niet uit de lucht vallen: het zijn de valkuilen die in de les al met het label "Valkuil!" zijn benoemd. De Saboteur is dus de formatieve afrekening met de valkuilenlijst van dat hoofdstuk.
+NB voor de docent: de genoemde mechanismen zijn uit de leerpsychologie bekend als leren van fouten, het hypercorrectie-effect en productief falen. De bronvermelding is niet in dit document opgenomen; controleer die zelf als je het formeel wilt verantwoorden.
+
+B. Harde ontwerpregels voor de AI
+1. PLAATS: altijd in fase 4 (You do), (versie 4.3) NA de opdrachten en VÓÓR het exit ticket en de leerdoelencheck. Nooit eerder in de les: de leerling moet de stof eerst zelf hebben toegepast.
+2. VORM: een genummerde uitwerking van 4 tot 6 regels waarin alle regels op zich geloofwaardig zijn.
+3. AANTAL FOUTEN: standaard precies ÉÉN. In de examenles of de afsluitende les mogen het er twee of drie zijn, mits het aantal fouten expliciet in de opdracht staat ("twee regels kloppen niet").
+4. SOORT FOUT: altijd een klassieke misconceptie uit de valkuilenlijst. Toegestane soorten:
+ - verkeerde lijn of verkeerde grootheid afgelezen (prijs bij MO = MK in plaats van op de GO-lijn);
+ - een vergeten post (variabele kosten, restwaarde, constante kosten, het woordje "the");
+ - een omgedraaide formule (teller en noemer van de elasticiteit, nieuwe prijs gedeeld door oude prijs in plaats van prijsstijging gedeeld door heffing);
+ - de oude in plaats van de nieuwe hoeveelheid gebruikt;
+ - een automatisme uit een andere situatie (een maximumprijs geeft altijd een tekort, ook bij een monopolie);
+ - een conclusie die niet volgt uit de berekening.
+ VERBODEN als sabotage: rekenfouten zonder betekenis (2 + 2 = 5), spelfouten in vaktermen (behalve bij talen, zie E) en fouten die niemand ooit maakt.
+5. GELOOFWAARDIGHEID: de regels NA de fout rekenen gewoon door met het foute getal. Zo oefent de leerling meteen het principe fout-door-fout uit DEEL 8.
+6. SIGNAALWAARDE: bouw waar mogelijk een uitkomst in die niet KAN kloppen (een afwentelingspercentage van 133%, een negatieve cashflow bij winst). Benoem dat in de feedback als eerste controlemiddel.
+7. FEEDBACK: bij de foute regel verschijnt niet alleen "fout", maar de volledige verbetering met de juiste berekening EN de reden. Bij een goede regel verschijnt: "Deze regel klopt. Zoek verder: waar gaat het voor het eerst mis?"
+8. KLASSENORGANISATIE: eerst schrijft iedereen het regelnummer en de verbetering op het wisbordje, daarna pas klikken. Zonder die stap wordt het een gokspel voor de snelste leerling.
+9. (versie 4.3) EIGEN WERK: direct na De Saboteur leest de leerling één minuut zijn eigen laatste opgave na "als saboteur" en verbetert die. De opdracht staat op de dia. Zonder deze stap blijft het bij andermans fout.
+
+C. De Saboteur in de grafiek (uitbreiding, verplicht bij grafiekonderwerpen)
+* Bij onderwerpen waar het examen om een tekening vraagt (break-even, maximumprijs, subsidie, quotum, surplusvlakken) zit de fout IN de tekening.
+* De grafiek krijgt genummerde badges 1 tot en met 4. De leerling klikt op de regel of op het nummer in de grafiek; beide verwijzen naar dezelfde uitleg.
+* Typische grafiekfouten: een verkeerd gearceerd vlak, een lijn die in de oorsprong begint terwijl hij bij de constante kosten hoort te beginnen, een prijs afgelezen op de aanbodlijn in plaats van de vraaglijn, een kostenvlak dat tot de oude in plaats van de nieuwe hoeveelheid loopt.
+
+D. Word zelf de Saboteur (creëren, verplicht in de examenles)
+* In de examenles of afsluitende les ontwerpen leerlingen ZELF een gesaboteerde uitwerking. Dit is het niveau "creëren" uit DEEL 7.
+* Werkwijze: tweetallen kiezen een opdrachtkaart, schrijven in 5 tot 6 minuten een volledige uitwerking in genummerde regels met precies één verstopte fout, en noteren de fout op een omvouwstrook. De bladen schuiven door; het andere tweetal krijgt 3 minuten om de fout te vinden.
+* Puntentelling: de vinder krijgt 1 punt voor het regelnummer en 1 punt voor de verbetering; de makers krijgen 1 punt als hun fout na één minuut nog niet gevonden is.
+* Op het werkblad staat hiervoor een vast "saboteursblad" met genummerde regels en een afscheurstrook (zie DEEL 12).
+
+E. Vertaling naar andere vakken en naar het basisonderwijs
+* Bij talen en spelling is de sabotage een SPELFOUT in een woord of zin; de leerling tikt de foute regel aan en typt daarna de goede schrijfwijze over. Dat combineert opsporen met inprenten.
+* Bij een leerling die alleen werkt (thuis, digitale module) vervangt de klikbare feedback de klassikale bespreking: foute regel -> uitleg -> zelf de goede versie typen.
+
+F. Verplichte formulering op de dia
+Kicker: "[Les X] - De Saboteur - zoek de fout (wisbordje: regelnummer + verbetering)"
+Titel: "De Saboteur: één regel klopt niet" (of: "De Saboteur zit in de grafiek")
+Naast de regels staat altijd een kader met de instructie en, na afloop, de uitleg waarom dit een klassieke valkuil is.
+
+======================================================================
+DEEL 10: HET PROTÉGÉ-EFFECT ("LEG HET UIT AAN LAUREN")
+======================================================================
+Kern in een zin: de leerling legt het kernbegrip van de les in exact één minuut uit aan Lauren, een denkbeeldig meisje van acht aan de keukentafel, zonder een enkel vakwoord te gebruiken.
+
+A. Waarom dit werkt (onderbouwing)
+* Uitleggen aan een ander dwingt tot het ordenen van je eigen kennis: je moet kiezen wat de kern is, in welke volgorde het komt en wat je weglaat.
+* De verbodenwoordenlijst blokkeert de vluchtroute. Een leerling die "dat is de dekkingsbijdrage" zegt, verbergt daarmee of hij het begrijpt; wie het zonder dat woord moet zeggen, laat zien of het begrip er echt is.
+* Een achtjarige als doelgroep is bewust gekozen: het dwingt tot concrete taal uit de belevingswereld (DEEL 3) en maakt het onmogelijk om met het antwoordmodel te schermen.
+* De docent hoort in één minuut per leerling of de causale keten uit DEEL 6 klopt, zonder een blad na te kijken.
+NB voor de docent: dit staat in de literatuur bekend als het protege-effect en als leren door uit te leggen (learning by teaching), verwant aan self-explanation. Ook hier zijn de bronnen niet in dit document opgenomen.
+
+B. Harde ontwerpregels voor de AI
+1. PLAATS: in fase 3 (We do), direct NA de scharnierpunt-vraag en de eventuele herinstructie. De leerling heeft de uitleg dan net gehad en moet hem meteen omzetten in eigen woorden.
+2. DE VRAAG: altijd een letterlijke vraag VAN Lauren, in kindertaal, over iets uit haar eigen wereld. Dus niet "leg prijsdiscriminatie uit", maar: "Waarom betaalt oma minder voor haar kaartje dan jij?"
+3. TIJD: exact 60 seconden, met een zichtbare, klikbare timer op de dia. De beperking is didactisch: hij dwingt tot de kern.
+4. VERBODEN WOORDEN: altijd 3 tot 5 vaktermen, zichtbaar doorgestreept op de dia. Dit zijn de termen waarachter een leerling zich kan verschuilen.
+5. ORGANISATIE: eerst in tweetallen (allebei één keer aan de beurt), daarna een leerling klassikaal. Bij een afsluitende les: een carrousel in viertallen, waarbij elk groepslid een andere vraag trekt.
+6. KERNZIN: achter een knop staat een voorbeeldantwoord van twee of drie zinnen in kindertaal. Dit is GEEN modelantwoord dat de leerling moet herhalen, maar een ijkpunt voor de docent en een vangnet voor wie vastloopt.
+7. CHECK VOOR DE DOCENT: op de dia staat altijd expliciet waar je op luistert, in de vorm "hoor je X en Y? Dan zit de kern erin". Dat maakt de werkvorm ook bruikbaar voor een invaller.
+8. TOON: de leerling wordt nooit afgerekend op de uitleg. Dit is een formatieve werkvorm, geen beurt.
+
+C. Varianten
+* CARROUSEL (afsluitende les): vier of vijf vragen, een per hoofdstuk of per deelonderwerp; elk groepslid legt zijn eigen vraag uit, de groep kiest de beste uitleg voor de klas.
+* ROLLENSPEL (bij talen en bij praktijkonderwerpen): geen uitleg maar een nagespeeld gesprek van één minuut.
+* THUISVARIANT (digitale module, een leerling alleen): de leerling legt het uit aan een knuffel of aan een ouder en vinkt daarna drie concrete controlepunten af ("ik heb verteld dat ...", "ik heb mijn knuffel een woord laten spellen en de fout verbeterd").
+* OMKERING: de leerling overhoort de ouder of de docent en verbetert diens fouten. Dit combineert het protege-effect met DEEL 9.
+
+D. Verplichte formulering op de dia
+Kicker: "[Les X] - Fase 3 - Protégé-effect - 1 minuut"
+Titel: "Leg het uit aan Lauren (8)"
+Blokken: de vraag van Lauren in een kader | de verboden woorden doorgestreept | de knop "Toon een kernzin" | de timer van 60 seconden | het blokje "Check voor de docent".
+
+======================================================================
+DEEL 11: VASTE WERKVORMEN EN DE LEERDOELENCHECK
+======================================================================
+LET OP het onderscheid met DEEL 13: wat hieronder staat zijn ANTWOORDKANALEN (hoe elke leerling zichtbaar antwoord geeft) en de vaste afsluiting van de les. Ze tellen niet mee in de regel van vier uit DEEL 13 en horen bij elke peiling, in elke les.
+
+A. Bewegen is de norm bij Check for Understanding
+Zitten blijven is geen optie: bij elke peiling geeft elke leerling zichtbaar antwoord.
+* BEWEEG-PEILING met drie of vier antwoordopties: twee armen omhoog | één arm omhoog | staan | (eventueel) staan met de armen over elkaar. De legenda staat altijd op de dia.
+* GOED OF FOUT: staan = goed | twee armen omhoog = fout | één arm omhoog = twijfel.
+* WISBORDJES: bij elke tussenstap van een samen-opgave en verplicht vooraf bij De Saboteur (regelnummer + verbetering).
+* VINGERS OP JE SCHOUDER: 1, 2 of 3 vingers voor een snelle, niet-zichtbare peiling tussen de leerlingen onderling.
+* ABCD-KAART: standaard bij de scharnierpunt-vraag; eerst de kaarten omhoog, dan pas het antwoord op het bord.
+* STAND UP - HAND UP - PAIR UP: bij redeneervragen waar de causale keten hardop geoefend moet worden.
+* (versie 4.3) ZEKER OF GOK: bij de scharniervraag met wisbordjes en op elk exit ticket zet de leerling een teken bij zijn antwoord: ! is zeker, ? is een gok. Niet bij de pre-test: daar is gokken de bedoeling. De docent bespreekt eerst de antwoorden die zeker EN fout waren. Zie AANVULLINGEN VERSIE 4.3, onderdeel D.
+
+* DRIE VASTE BEWEEGMOMENTEN PER LES (versie 3.2). Bij elk moment gaat eerst de HELE klas staan; zitten is nooit een antwoord. De legenda staat op de dia.
+ 1. Stellingen direct na de pre-training (dia 3b), vier stellingen: waar = twee armen omhoog | niet waar = handen op je hoofd | twijfel = handen op je schouders.
+ 2. De scharniervraag (dia 5): A = één arm omhoog | B = twee armen omhoog | C = handen op je schouders | D = handen op je hoofd. Deze houdingen vervangen de ABCD-kaart als de docent dat wil; let erop dat leerlingen eerst zelf kiezen en dan pas om zich heen kijken (tel af: drie, twee, een).
+ 3. De leerdoelencheck (dia 9a): ik kan het = twee armen omhoog | bijna = één arm omhoog | nog niet = handen op je schouders.
+ De wisbordjes blijven het kanaal voor rekenstappen en voor De Saboteur.
+
+B. Experimenten met de eigen klasdata (verplicht bij marktonderwerpen)
+* Elke les bevat waar mogelijk een kort experiment (5 tot 10 minuten) waarin de klas zelf de data produceert: betalingsbereidheid op een briefje, een handelsspel met kaartjes, een geheime prijs per groepje, een spel om een gezamenlijke voorraad.
+* De uitkomsten worden LIVE ingevoerd op een resultatendia en door het model doorgerekend naar de vaktheorie. De klas ziet haar eigen gedrag terug als grafiek of tabel.
+* Eerst voorspellen (wisbordje), dan meten, dan vergelijken met de theorie. De voorspelling is didactisch belangrijker dan de uitkomst.
+* De experimenten keren later terug als geheugenhaak ("weet je nog van de klassenpot?").
+
+C. De leerdoelencheck (verplichte afsluiting van ELKE les)
+1. STOPLICHT PER LEERDOEL: de leerling geeft per leerdoel groen, oranje of rood. Vorm: beweeg-peiling (staan = groen, een arm = oranje, twee armen = rood) of klikken op de dia; bij een individuele digitale module drie gezichtjes.
+ KLEUR (versie 3.1): op een digibord staan rood en groen nooit samen (00_CONSTRUCTIE_EISEN_HTML, regel 10). Het stoplicht krijgt daarom drie VORMEN met een tekstlabel: gevulde cirkel = ik kan het | halve cirkel = bijna | lege cirkel = nog niet. De beweeg-peiling blijft gelijk.
+2. BEWIJSVRAAG: per leerdoel een korte, concrete vraag. Het stoplicht meet het gevoel, de bewijsvraag meet de beheersing. Beide zijn nodig: een leerling die groen kiest maar de bewijsvraag mist, weet nu dat hij nog moet oefenen.
+ (versie 4.3) In de les is het exit ticket de bewijsvraag van het hoofddoel. De bewijsvragen per leerdoel staan alleen op het werkblad, bij de stoplichttabel (punt 5).
+3. HERHAALKNOP: achter elk leerdoel staat een directe sprong terug naar de instructiedia van dat doel ("herhaal").
+4. TERUG NAAR DE LESVRAAG: de les sluit af met het antwoord op de lesvraag uit de leerdoelendia.
+5. OP PAPIER: op elk werkblad staat onderaan dezelfde stoplichttabel, zodat de leerling thuis dezelfde check doet.
+6. AAN HET EINDE VAN DE REEKS: een leerdoelencheck over het hele hoofdstuk of domein, met per onderdeel de weging van de toets erbij.
+
+D. Differentiatie in drie routes (uitbreiding op DEEL 4, fase 4)
+* STARTHULP (voor wie vastloopt) | VERDIEPING op niveau van de doelgroep | PLUS of de verdieping van het hogere niveau.
+* (versie 4.3) WIE WELKE ROUTE: de route volgt uit het ANTWOORD van de leerling (scharniervraag, spiegelvraag, eerste opgave), niet uit het stoplicht. Een beginner schat zichzelf vaak te hoog in en kiest de makkelijkste weg.
+* Bij een gecombineerde havo/vwo-reeks: havo krijgt de functies GEGEVEN en lost op; vwo leidt de functies ZELF af, inclusief varianten die net anders zijn dan in de methode (per persoon gegeven, in centen, als totale opbrengst, met een geknikte lijn). Op het centraal examen wordt juist die variatie getoetst.
+* Elke verdiepingsroute kent een derde opgave met het label "anders dan normaal": dezelfde techniek in een onbekende jas.
+
+======================================================================
+DEEL 12: FORMAT DIGITALE LESMODULE (HET ALLESOMVATTENDE BESTAND)
+======================================================================
+Standaardopdracht: lever per hoofdstuk ÉÉN zelfstandig HTML-bestand met de volledige lessenreeks. Het bestand werkt offline, zonder installatie, op laptop en tablet.
+
+A. Vaste opbouw
+* Menu met alle lessen; sneltoetsen voor lesnummer, menu, overzicht en printweergave.
+* Per les de vier fasen uit DEEL 4, in de vaste volgorde, met per dia een kicker (les, fase, werkvorm), een titel en de eindtermchips.
+* Elke les: lesvraag + leerdoelen volgens de methodiek uit bronbestand 05 (Bloom-niveau, "Je kunt + werkwoord + begrip + clausule").
+* Interactieve onderdelen die de theorie laten bewegen: schuifbalken, invoervelden voor de klasdata, klikbare grafieken.
+* Afsluiting van elke les: (versie 4.3) De Saboteur -> eigen werk nalezen -> exit ticket op papier -> leerdoelencheck.
+* Printweergave met per les een werkblad (Starthulp / verdieping / plus), een docentuitwerking, het saboteursblad en aan het einde de oefentoets met correctiemodel en cesuur.
+
+* (versie 3.1) Op het bord staat per leerdoel een KORTE doelzin; de volledige formule met kwaliteitsclausule staat op het werkblad (zie 04_DIDACTIEK_LEERDOELEN_METHODIEK, principe 5).
+* (versie 3.1) De module wordt in twee vormen opgeleverd: als Artifact om direct te testen en als los HTML-bestand voor op school. Afdrukken van de werkbladen gebeurt vanuit het losse bestand.
+* (versie 3.1) Alle actuele cijfers en wettelijke bedragen staan in een FEITENBLOK bovenin de code, met bron en datum, zodat de docent ze op een plek bijwerkt.
+* (versie 4.3) Bij elke scharniervraag horen twee spiegelvragen in het bestand: één op de dia "Andere uitleg" en één in de Do Now van de volgende les. Het exit ticket staat ook als afscheurstrook op het werkblad.
+
+B. Voor een individuele leerling (basisonderwijs of zelfstandig oefenen)
+* De leerling klikt zelf door de opdrachten; elke opdracht eindigt met sterren en een voortgangsbalk.
+* Vaste opbouw per les: ophalen -> uitleg met beeld en geluid -> oefenen (koppelen, kiezen, bouwen) -> zelf schrijven (kijk-bedek-schrijf, uit het hoofd, dictee) -> scharniervraag met herinstructie -> De Saboteur -> uitleggen aan een knuffel -> leerdoelencheck.
+* Fouten worden per letter of per stap teruggekoppeld; een fout item komt binnen dezelfde opdracht nog een keer terug en wordt onthouden als "lastig woord" voor extra oefening.
+* De voortgang wordt lokaal op het apparaat bewaard; het bestand werkt ook als dat niet mag.
+
+C. Harde eisen aan alles wat de AI oplevert
+* Geen videofragmenten als dat door de docent is uitgesloten; de hook is dan een experiment, een visuele prikkel of een korte casus.
+* Fictieve cases worden ALTIJD als fictief gelabeld op de dia zelf.
+* Actualiteit (ACM, CBS, FD, NOS) wordt met bron en datum vermeld in een bronregel onderaan de dia.
+* Elke rekenuitkomst in de lesmodule is vooraf doorgerekend; het model controleert elke berekening numeriek voordat het materiaal wordt opgeleverd.
+* (versie 3.1) TESTPROTOCOL voor oplevering: elk scherm is in de eindstand gecontroleerd op overlopende tekst; alle sneltoetsen, timers en het herstel na F5 zijn getest; alle kleurparen halen 7:1. De AI meldt ook wat NIET getest is (het echte digibord, de klikker, een afdruk op papier).
+* (versie 3.1) De AI meldt elke afwijking van de bronbestanden en elke aanname apart, niet verstopt in de tekst.
+* (versie 3.2) DUBBELE CONTROLE VAN CIJFERS: elk actueel cijfer wordt twee keer opgehaald; bij een verschil vraagt de AI de letterlijke tabelregel op. Cijfers uit een tweede bron (geen overheid, CBS of CPB) worden als zodanig gemeld.
+* (versie 3.2) Cijfers die bij verschillende definities horen (bijvoorbeeld een tekort in miljarden en een tekort als percentage van het bbp) zet de AI niet naast elkaar in een som; een leerling zou bij narekenen op een ander getal uitkomen.
+* (versie 3.2) Eigen kennis van de AI over wetten en tarieven geldt als onbetrouwbaar tot ze is opgezocht.
+* Na oplevering meldt de AI expliciet welke onderdelen de docent zelf moet controleren (actualiteit, wetgeving, eindtermteksten, fictieve bedragen).
+
+======================================================================
+DEEL 13: WERKVORMENBIBLIOTHEEK (NEGENTIEN WERKVORMEN MET HUN BASIS; nr. 18 en 19 nieuw in versie 4.3)
+======================================================================
+Deze bibliotheek vervangt het improviseren bij intake-vraag 4 en 9. De AI kiest hier uit; hij verzint geen nieuwe werkvormen tenzij de docent daar expliciet om vraagt.
+
+----------------------------------------------------------------------
+A. DE REGEL VAN VIER (bindend)
+----------------------------------------------------------------------
+* Een les van 60 minuten bevat maximaal VIER werkvormen.
+* Twee zijn VAST en staan in elke les: De Saboteur (nr. 12) en Leg het uit aan Lauren (nr. 13).
+* Maximaal TWEE zijn wisselend en worden gekozen bij intake-vraag 9.
+* Meer werkvormen betekent minder denktijd per werkvorm. Past het niet, dan splitst de AI de les of schuift hij een werkvorm door naar de volgende les; hij propt niet.
+* De werkvormen uit DEEL 11 (wisbordjes, beweeg-peiling, vingers op je schouder, ABCD-kaart) tellen NIET mee in deze vier: dat zijn geen werkvormen maar antwoordkanalen. Ze horen bij elke peiling.
+* (versie 4.3) De spiegelvraag (nr. 18) telt NIET mee in de vier: hij is de afsluiting van het scharniermoment en komt alleen na een herinstructie. Drie antwoorden (nr. 19) komt er niet bovenop: hij neemt de plek in van de vorm "twee uitwerkingen vergelijken".
+
+----------------------------------------------------------------------
+B. SNELKEUZE PER LESFASE
+----------------------------------------------------------------------
+FASE 1 (Do Now) : 1 Grid Quiz | 2 Pre-Test | 16 Cliffhanger (van de vorige les)
+FASE 2 (I do) : 3 Advance Organizer | 4 Faded Examples (trede 1) | 5 Self-Explanation | 6 Concrete Voorbeelden
+FASE 3 (We do) : 4 Faded Examples (trede 2) | 7 Wachttijd | 8 Peer Instruction | 9 Turn & Talk | 10 Concept Mapping | 13 Protégé-effect (VAST) | 14 No Opt-Out | 18 De spiegelvraag (na elke herinstructie)
+FASE 4 (You do) : 4 Faded Examples (trede 3) | 11 Gemixt Oefenen | 12 De Saboteur (VAST) | 15 Muddiest Point | 16 Cliffhanger | 19 Drie antwoorden (bij een redeneerdoel)
+NA DE TOETS : 17 Toetsnabespreking met fouttypering (eindigt met spiegelopgaven, versie 4.3)
+
+----------------------------------------------------------------------
+C. DE NEGENTIEN WERKVORMEN
+----------------------------------------------------------------------
+
+1. GRID QUIZ
+* Basis: retrieval practice (het actief ophalen van kennis versterkt het geheugen meer dan herlezen).
+* Fase: 1. Tijd: 5 minuten.
+* Inzet: vier wisbordvragen in vaste tijdlagen: vorige les, vorige week, vorige maand, vorig jaar.
+* Let op: de vierde laag (vorig jaar) is verplicht in de examenjaren en optioneel in leerjaar 4. Begin met de rode en oranje leerdoelen uit de vorige leerdoelencheck.
+* Onderbouwing: sterk.
+
+2. DE PRE-TEST
+* Basis: pre-test effect (gokken vóór de uitleg maakt het brein ontvankelijk voor het juiste antwoord).
+* Fase: 1, direct na de hook. Tijd: 2 tot 4 minuten.
+* Inzet: laat de klas een antwoord of uitkomst voorspellen en vastleggen vóór de instructie. Zeg er altijd bij dat fout gokken normaal is.
+* Let op: de uitleg moet er SNEL op volgen, binnen dezelfde les. Zonder die feedback werkt het niet. Gebruik het nooit als beoordeling.
+* Onderbouwing: goed, met randvoorwaarden (het effect is het best aangetoond voor afgebakende kennis en korte termijn).
+
+3. ADVANCE ORGANIZERS (DE KAPSTOK)
+* Basis: Ausubel: nieuwe kennis hecht beter als de leerling eerst het grotere geheel ziet.
+* Fase: 2, vóór de eerste uitleg. Tijd: 1 tot 2 minuten.
+* Inzet: toon het stroomschema van de reeks of het hoofdstuk en wijs aan waar de les van vandaag zit. In een digitale reeks is dit de reeksbalk op elke titeldia.
+* Let op: het is een kapstok, geen samenvatting. Hou het visueel en kort; geen tekstdia.
+* Onderbouwing: matig tot goed.
+
+4. FADED EXAMPLES (VERVAGENDE VOORBEELDEN)
+* Basis: cognitive load theory en het worked-example effect.
+* Fase: 2 (trede 1), 3 (trede 2), 4 (trede 3). Tijd: verdeeld over de hele les.
+* Inzet: volledig uitgewerkt -> dezelfde som met één lege stap -> blanco opgave. Volledige uitwerking in DEEL 5, onderdeel D.
+* Let op: EXPERTISE-OMKERING. Voor een leerling die het al kan, werkt een uitgewerkt voorbeeld averechts. Koppel het vervagen aan de beheersing, niet aan de klok.
+* Onderbouwing: sterk.
+
+5. SELF-EXPLANATION
+* Basis: self-explanation effect (uitleggen aan jezelf waarom een stap klopt, levert meer op dan nog een som maken).
+* Fase: 2, bij trede 1 van de vervagende voorbeelden. Tijd: 1 tot 2 minuten.
+* Inzet: toon een foutloze uitwerking en laat op het wisbordje opschrijven WAAROM een specifieke stap gezet is.
+* Let op: vraag naar één concrete stap ("waarom hier MO = MK?"), niet naar de hele opgave. Dit is de tegenhanger van De Saboteur: daar zoekt de leerling de fout, hier verantwoordt hij het goede.
+* Onderbouwing: sterk.
+
+6. CONCRETE VOORBEELDEN
+* Basis: concreetheid en dual coding; abstracte begrippen worden pas bruikbaar via meerdere concrete gevallen.
+* Fase: 2. Tijd: 2 minuten.
+* Inzet: koppel elk abstract begrip aan TWEE sterk verschillende alledaagse voorbeelden en laat de leerling direct een DERDE bedenken op het wisbordje.
+* Let op: het derde voorbeeld van de leerling is de check, niet de twee van de docent. Twee voorbeelden uit dezelfde hoek (twee keer een supermarkt) tellen als één.
+* Onderbouwing: goed.
+
+7. WACHTTIJD I EN II
+* Basis: Rowe: denktijd na een vraag en na een antwoord verhoogt de lengte en de kwaliteit van de antwoorden en de deelname.
+* Fase: 3, bij elke denkvraag. Tijd: 10 seconden vóór, 3 seconden ná.
+* Inzet: absolute stilte voordat de wisbordjes omhooggaan; opnieuw stilte nadat een leerling mondeling heeft geantwoord, voordat de docent reageert.
+* Let op: de klassieke norm van Rowe ligt rond de 3 seconden; de 10 seconden in dit kader zijn een eigen keuze bij echte denkvragen. Schrijf 10 seconden dus niet toe aan Rowe.
+* Onderbouwing: goed en klassiek.
+
+8. PEER INSTRUCTION (DE MAZUR-METHODE)
+* Basis: Mazur: leerlingen die het net begrijpen, overtuigen een klasgenoot effectiever dan de docent, omdat zij de misconceptie nog kennen.
+* Fase: 3, bij de scharniervraag. Tijd: 2 minuten overleg plus een tweede stemming.
+* Inzet: zie de beslisregel in DEEL 4, fase 3: boven 80% door, tussen 30% en 80% overtuigen en opnieuw stemmen, onder 30% herinstructie.
+* Let op: de docent geeft het antwoord NIET tussen de twee stemmingen. Dat is de hele werkvorm.
+* Onderbouwing: goed; breed toegepast in het hoger onderwijs, vooral bij conceptvragen met sterke afleiders.
+
+9. TURN & TALK
+* Basis: elaborative interrogation (het waarom uitspreken verankert de kennis).
+* Fase: 3, direct na een goed antwoord. Tijd: 30 seconden.
+* Inzet: de hele klas legt aan de buur uit waarom dit economisch klopt.
+* Let op: alleen bij een antwoord met een mechanisme erachter, niet bij een feitje. Het goede antwoord is pas af als het mechanisme is uitgesproken.
+* Onderbouwing: goed.
+
+10. CONCEPT MAPPING
+* Basis: generatieve leertheorie; de leerling brengt zelf structuur voort in plaats van die te herkennen.
+* Fase: 3. Tijd: 5 minuten.
+* Inzet: 3 of 4 kernbegrippen op het bord, de leerling tekent de pijlen en schrijft bij elke pijl het mechanisme. Volledige uitwerking in DEEL 6, onderdeel C.
+* Let op: een pijl zonder tekst telt niet. Dit is de oefenvorm van de Cito-redeneerketen uit DEEL 6.
+* Onderbouwing: matig tot goed.
+
+11. GEMIXT OEFENEN (INTERLEAVED PRACTICE)
+* Basis: interleaving; door elkaar oefenen leidt tot beter kunnen kiezen welke regel waar hoort.
+* Fase: 4. Tijd: de hele verwerkingsfase.
+* Inzet: geen blokken van hetzelfde type, maar verwarbare procedures door elkaar (MO = MK, MO = 0, break-even, dekkingsbijdrage).
+* Let op: mixen van losse ONDERWERPEN is vooral afwisseling; mixen van verwarbare PROCEDURES is leerwinst. Het voelt tijdens het oefenen moeilijker en levert toch meer op; zeg dat tegen de klas, anders denken ze dat het niet werkt.
+* Onderbouwing: sterk, met die randvoorwaarde.
+
+12. DE SABOTEUR (VAST IN ELKE LES)
+* Basis: error management; leren van een bewust ingebouwde fout.
+* Fase: 4, (versie 4.3) na de opdrachten en vóór het exit ticket en de leerdoelencheck; daarna één minuut eigen werk nalezen.
+* Inzet en alle ontwerpregels: DEEL 9.
+* Onderbouwing: matig tot goed.
+
+13. PROTÉGÉ-EFFECT - LEG HET UIT AAN LAUREN (VAST IN ELKE LES)
+* Basis: leren door te doceren.
+* Fase: 3, na de scharniervraag.
+* Inzet en alle ontwerpregels: DEEL 10.
+* Onderbouwing: matig tot goed.
+
+14. NO OPT-OUT
+* Basis: Lemov: verantwoordingsplicht; "ik weet het niet" is geen eindstation.
+* Fase: 3, bij elke mondelinge beurt.
+* Inzet: accepteer "ik weet het niet" niet. Vraag de klas om hulp en laat de eerste leerling het juiste antwoord daarna ALTIJD in eigen woorden herhalen.
+* Let op: de toon bepaalt alles. Dit is geen afstraffing maar een belofte: ik laat jou niet los. Combineer met wachttijd (nr. 7), anders wordt het een overhoring.
+* Onderbouwing: praktijkonderbouwd (uit de lerarenpraktijk, geen experimenteel bewijs).
+
+15. MUDDIEST POINT
+* Basis: metacognitie; de leerling benoemt zelf waar de verwarring zit.
+* Fase: 4, als extra regel op het exit ticket. Tijd: 1 minuut.
+* Inzet: "Welke stap of welk begrip is op dit moment nog het meest verwarrend voor je?"
+* Let op: de opbrengst is alleen iets waard als de docent er de volgende les IETS mee doet. Gebruik de antwoorden als de Do Now van de volgende les.
+* Onderbouwing: praktijkonderbouwd; het bredere principe (metacognitie) is wel goed onderbouwd.
+
+16. DE CLIFFHANGER (OPTIONEEL, GEEN NORM)
+* Basis: Zeigarnik-effect; onafgemaakte taken blijven hangen.
+* Fase: 4, als allerlaatste dia.
+* Inzet: sluit af met een probleem dat net buiten bereik ligt en dat de volgende les oplost.
+* Let op: het bewijs dat dit het LEERRESULTAAT verbetert is dun; het is vooral een motivatie- en nieuwsgierigheidsmiddel. Het botst bovendien met de vaste afsluiting van dit kader (terug naar de lesvraag). Gebruik het dus alleen bij een tweeluik, NA de leerdoelencheck, en nooit in plaats daarvan.
+* Onderbouwing: zwak voor leerresultaat, aannemelijk voor motivatie.
+* IN DE HTML-LESSENREEKS (versie 3.1): een lessenreeks is per definitie een veelluik. De cliffhanger is daar een vast scherm (dia 9b), altijd NA de leerdoelencheck en de terugkeer naar de lesvraag. De laatste les verwijst naar het volgende hoofdstuk.
+
+17. TOETSNABESPREKING MET FOUTTYPERING
+* Basis: metacognitie en zelfregulatie; de leerling leert zijn eigen fouten categoriseren.
+* Fase: de les NA de toets. Tijd: 20 tot 25 minuten.
+* Inzet: vier bakjes (rekenfout, begripsfout, leesfout, tijdgebrek). Volledige uitwerking in DEEL 8, onderdeel E.
+* Let op: dit is het sluitstuk van De Saboteur. Zonder typering krijgt elke leerling hetzelfde advies ("beter leren"), terwijl de vier fouttypen om vier verschillende oplossingen vragen.
+* Onderbouwing: matig; het achterliggende principe is goed onderbouwd.
+
+18. DE SPIEGELVRAAG (versie 4.3)
+* Basis: de vijfde stap van het handelingsgerichte onderzoeksproces (verifiëren): een vervolgactie is pas af als is gecontroleerd of ze heeft geholpen. Toetsrevolutie, p. 14, 16, 33, 52-55, 141.
+* Fase: 3, na elke herinstructie; en 1, als eerste vraag van de Do Now van de volgende les. Tijd: 1 tot 2 minuten.
+* Inzet: dezelfde denkstap als de scharniervraag, met andere getallen of een andere context. Zelfde antwoordkanaal. De docent beslist daarna zelf of de les doorgaat.
+* Let op: herkenbaar, maar niet identiek. En niet moeilijker dan de eerste vraag: de leerling moet kunnen merken dat het nu wel lukt. Volledige uitwerking in AANVULLINGEN VERSIE 4.3, onderdeel A.
+* Onderbouwing: praktijkonderbouwd in het boek; het onderliggende principe (ophalen, en feedback die wordt toegepast) is goed onderbouwd.
+
+19. DRIE ANTWOORDEN (versie 4.3)
+* Basis: kwaliteitsbesef ontwikkelen door voorbeelden van verschillende kwaliteit te vergelijken en er samen over te praten. Toetsrevolutie, p. 16, 44-45, 84-88, 124, 197-198.
+* Fase: 3 of 4, in een les met een redeneerdoel. Tijd: 6 tot 8 minuten.
+* Inzet: eerst zelf schrijven, dan stemmen op drie antwoorden, dan zeggen waarom, dan de kijkwijzer, dan het eigen antwoord verbeteren. Volledige uitwerking in AANVULLINGEN VERSIE 4.3, onderdeel B.
+* Let op: de kijkwijzer komt pas NA het gesprek. En zonder de laatste stap (het eigen antwoord verbeteren) is het een leuk gesprek, geen leermoment.
+* Onderbouwing: goed (vergelijken van goede en foute uitwerkingen: Durkin en Rittle-Johnson, zie de startlijst in versie 3.5; controleer de bron voordat je hem citeert).
+
+----------------------------------------------------------------------
+D. WAT DE AI MOET MELDEN BIJ OPLEVERING
+----------------------------------------------------------------------
+Bij elk lesontwerp vermeldt de AI onderaan expliciet:
+* welke vier werkvormen zijn gebruikt en in welke fase;
+* (versie 4.3) per les de focusvraag met het focusantwoord, de scharniervraag met haar twee spiegelvragen, en de stap uit de mini-DiRK waar de scharniervraag over gaat;
+* welke werkvorm is weggelaten omdat de regel van vier anders werd overschreden;
+* welke onderdelen de docent zelf moet controleren (actualiteit, wetgeving, eindtermteksten, fictieve bedragen, en de onderbouwing uit dit deel).
+
+----------------------------------------------------------------------
+AANVULLINGEN VERSIE 3.3 (3 oktober 2026, na H6 Iedereen betaalt belasting)
+----------------------------------------------------------------------
+Bij DEEL 1 (intake)
+16. OVERLAP: leg bij de intake het nieuwe hoofdstuk naast de vorige. Stof die al is gemodelleerd krijgt een korte herhaling (Grid Quiz, één dia), geen tweede volledige uitleg. Meld de overlap aan de docent en stel voor waar de vrijgekomen tijd heen gaat.
+17. EXAMENGEWICHT: vraag bij rekenstof of het centraal examen ermee laat rekenen. Zo niet, en wil de docent het toch behandelen, leg dan de verhouding in de oefentoets ter keuze voor (hoeveel van de 24 punten).
+
+Bij DEEL 5 (rekenmethodiek)
+* LEERTARIEVEN: rekenen echte tarieven lastig, gebruik dan afgeronde leertarieven. Eén set voor het hele hoofdstuk, in les, werkblad en toets gelijk. De echte cijfers staan als feit op de hook-dia. Zeg er op de dia bij dat de echte tarieven elk jaar veranderen.
+* ANKERPERSONEN: kies per hoofdstuk twee of drie verzonnen personen die in alle lessen terugkomen (H6: Sam met een bijbaan, Karin met een volledige aangifte, Bram voor de We do). Hun uitkomst uit les n is het gegeven in les n+1.
+* VAST REKENSCHEMA: heeft een hoofdstuk één grote som in stappen (zoals de aangifte), geef die som dan vanaf de eerste les dezelfde vorm op papier. Elke les vult één regel meer in.
+* VERWARBARE REGELS: benoem in de afsluitende les de regels die op elkaar lijken in één beeld (H6: "drie keer aftrekken, drie plekken").
+
+Bij DEEL 11 (vaste werkvormen)
+* THUISBLAD: elke uitlegles krijgt een thuisblad met nakijkblad. De laatste twee sommen komen altijd uit eerdere lessen of hoofdstukken (spreiden en mixen). Een thuisblad met alleen dezelfde somsoort geeft vertrouwen, maar weinig onthouden.
+* VASTLEGGEN: het exit ticket en de leerdoelencheck verdwijnen met het wisbordje. Advies: laat leerlingen het exit ticket ook op het werkblad schrijven en haal per les de vraag "wat is nog verwarrend" op. Zo ziet de docent een patroon over de lessenreeks.
+
+Bij DEEL 12 (format digitale lesmodule)
+* LOSSE LES FINANCIËLE EDUCATIE: mag als extra les na de examentraining. De les volgt de negen dia's, maar telt niet mee voor de toets. Privacy: nooit inloggen op het digibord, geen privébedragen van leerlingen vragen, een alternatief voor wie geen bijbaan, DigiD of helpende ouder heeft. Eigen oefenmateriaal lijkt niet op het echte formulier en zegt dat ook.
+* TYPEN OP HET BORD: geen typvelden op dia's; gebruik keuzeknoppen of schuiven. Typen hoort op papier.
+
+----------------------------------------------------------------------
+AANVULLINGEN VERSIE 3.4 (3 oktober 2026, na H7 Nederland en het buitenland)
+----------------------------------------------------------------------
+Bij DEEL 1 (intake)
+18. NIEUWE STOF OF OPFRISSER: vraag of de klas de stof al eerder heeft gehad en of die al getoetst is. Is het een opfrisser, stel dan de opfris-variant voor (zie hieronder) en vraag hoeveel lessen de docent eraan wil besteden.
+* LESVERDELING BEVESTIGEN: zet de lesverdeling na de intake ALTIJD in een tabel (lesnummer, paragraaf, stof) en laat de docent die bevestigen voordat de bouw begint. Vul een onduidelijk antwoord over het aantal lessen nooit zelf in. (Aanleiding: "zes lessen met de examentraining" werd gelezen als vijf plus een; bedoeld was zes plus een.)
+ (versie 4.3) De tabel krijgt drie kolommen erbij: nodig van eerder | nieuw vandaag | focusvraag. Dat is de mini-DiRK van de les. Zie AANVULLINGEN VERSIE 4.3, onderdeel F.
+
+Bij DEEL 4 (lesmodel): DE OPFRIS-VARIANT
+Voor stof die de klas al heeft gehad. De negen dia's blijven, maar de nadruk verschuift:
+* Dia 1 wordt een DIAGNOSE: de Grid Quiz gaat over de stof van DEZE les, niet over eerdere hoofdstukken. De docent ziet op de wisbordjes wat nog zit.
+* Dia 3 en 4 (instructie) zijn kort: alleen de regel, het vaste beeld en de valkuil. Wat de klas bij de diagnose al kon, slaat de docent over met de pijltjestoets.
+* Dia 5 tot en met 8 (oefenen, Lauren, Saboteur) blijven volledig: daar zit de leerwinst.
+* De gemixte slotsommen op het thuisblad komen uit de hoofdstukken waarover nog een toets komt.
+
+Bij DEEL 5 (rekenmethodiek)
+* VUISTREGELS TESTEN: een vuistregel ("het getal wordt kleiner") moet kloppen voor ALLE gevallen in het hoofdstuk. Test hem op elke munt, elk tarief of elk land dat in de sommen voorkomt. Klopt hij niet overal, leer dan de regel zelf aan ("naar euro's: altijd delen door de koers").
+* ANKERBEDRIJF UIT DE EIGEN OMGEVING: kies bij een hoofdstuk over handel of bedrijven een verzonnen bedrijf op een echte, bekende plek van de leerlingen (H7: een vishandel bij de visafslag van IJmuiden). Echte cijfers van die plek horen in de hook; het bedrijf zelf blijft verzonnen en krijgt dat label.
+
+Bij DEEL 11 (vaste werkvormen): KLASSENEXPERIMENT IN TWEE RONDES
+1. De klas staat en is in groepen verdeeld (bijvoorbeeld linker- en rechterhelft).
+2. Ronde 1: elke groep beslist zelf en schrijft de keuze op het wisbordje. Pas daarna toont de dia de uitkomst.
+3. Ronde 2: de regel verandert (bijvoorbeeld: nu mag je ruilen). Groepen onderhandelen en schrijven de afspraak op.
+4. De dia toont de uitkomst van ronde 2 en vergelijkt die met ronde 1. De conclusie komt van de leerlingen.
+5. Twee minuten per ronde. De spelregels staan onder de hulptoets.
+
+Bij DEEL 12 (format digitale lesmodule)
+* EEN BRON: lukt het niet om een actueel feit bij twee bronnen te vinden, dan mag het erin, maar het staat in de lijst "zelf controleren" met de woorden "een bron". Een bedrag dat volgens een bron binnenkort wijzigt, wordt niet stilzwijgend weggelaten maar gemeld.
+
+----------------------------------------------------------------------
+AANVULLINGEN VERSIE 3.5 (3 oktober 2026, na H8 Ontwikkelingslanden)
+----------------------------------------------------------------------
+Bij DEEL 13 (werkvormenbibliotheek): DE FUNCTIE BLIJFT VAST, DE VORM WISSELT
+Aanleiding: na vijf hoofdstukken (34 lessen) had elke les dezelfde zestien schermen in dezelfde volgorde. Voorspelbaarheid bespaart uitlegtijd, maar een werkvorm die elke les terugkomt verliest zijn prikkel: leerlingen gaan op de automatische piloot.
+
+1. VAST is de FUNCTIE van elke lesstap: (a) ophalen uit het geheugen, (b) uitleggen met een beeld, (c) samen doen met een scharniermoment, (d) hardop uitleggen aan een ander, (e) redeneren in een keten, (f) zelf doen, (g) fouten leren zien, (h) controleren per leerdoel. Geen van deze functies mag uit een les verdwijnen.
+2. WISSELEND is de VORM. De AI kiest per stap uit het keuzemenu hieronder.
+3. REGELS VOOR DE AFWISSELING
+ * Nooit twee lessen achter elkaar dezelfde vorm op dezelfde plek.
+ * Per hoofdstuk hoogstens drie of vier verschillende vormen per stap; ze komen terug, zodat de uitlegtijd beperkt blijft.
+ * Een nieuwe vorm krijgt de eerste keer een regel uitleg op de dia en de spelregels onder de hulptoets.
+ * Elke les heeft EEN werkvorm die eruit springt (een experiment, een spel, een casus, een wedstrijd). Die staat in de kapstok van de les.
+ * Lauren en De Saboteur blijven de bekendste vormen en komen in elk hoofdstuk meerdere keren terug, maar niet meer in elke les.
+ * De drie beweegmomenten (iedereen staat) blijven; de vorm van het bewegen wisselt.
+4. KEUZEMENU PER LESSTAP (elke vorm doet hetzelfde werk als de vorm die er nu staat)
+ * Ophalen: Grid Quiz - alles opschrijven wat je nog weet (brain dump) - twee waarheden en een leugen - de fout in de les van gisteren - diagnose bij een opfrisser.
+ * Hardop uitleggen: Leg het uit aan Lauren - teken het zonder woorden - Lauren vraagt drie keer "waarom?" - pitch van dertig seconden - denken, delen, uitwisselen.
+ * Fouten leren zien: De Saboteur - drie uitwerkingen rangschikken van goed naar fout - een goede en een foute uitwerking vergelijken - zelf een fout verstoppen voor de buur.
+ * Bewegen en kiezen: stellingen met armen - vier hoeken - een lijn door het lokaal - loop naar het goede antwoord.
+ * Redeneren in een keten: concept mapping - kaartjes in de goede volgorde leggen - de ontbrekende schakel zoeken - de keten achterstevoren.
+ * Scharniermoment: de poll met houdingen - wisbordjes tegelijk omhoog - peer instruction (eerst alleen stemmen, dan overleggen, dan opnieuw stemmen).
+ * Afsluiten: exit ticket op de afscheurstrook - muddiest point - een vraag bedenken voor de volgende les.
+5. EEN ANDER SOORT LES: de AI mag per hoofdstuk voorstellen om een van de lessen een andere opbouw te geven (casusles rond een krantenbericht, carrousel met vier tafels, toernooi als training). De docent beslist bij de intake. De functies uit punt 1 blijven ook dan aanwezig.
+6. De regel van vier en de vaste volgorde aan het einde van de les (fouten leren zien, daarna de leerdoelencheck) blijven gelden.
+
+Bij DEEL 13: DE AI MAG BEWEZEN WERKVORMEN VOORSTELLEN (op verzoek van de docent)
+De AI mag bij elke intake en in elke Fase 4 NIEUWE werkvormen voor formatief handelen voorstellen die niet in de bibliotheek staan. Voorwaarden, alle zes verplicht:
+1. BEWEZEN: er is onderzoek dat laat zien dat de werkvorm leerprestaties verbetert. De AI noemt de onderzoeker of het overzichtswerk en het jaartal. Een bron verzinnen is verboden. Weet de AI de bron niet zeker, dan zegt zij dat erbij en zoekt zij hem op voordat de werkvorm in een les komt.
+2. FORMATIEF: de werkvorm maakt het denken van ALLE leerlingen zichtbaar, zodat de docent ter plekke kan bijsturen. Een werkvorm die alleen leuk is, valt af.
+3. INTERACTIEF IN HET LOKAAL: de werkvorm werkt met een hele klas (22 tot 30 leerlingen), met wisbordjes, papier of beweging, zonder apparaten voor leerlingen.
+4. FUNCTIE: de AI zegt welke lesstap uit het keuzemenu de werkvorm vervult en welke vorm zij vervangt. Zij komt er niet bovenop.
+5. KOSTEN: de AI noemt de tijd in minuten en wat de docent moet klaarleggen.
+6. TOETS IN DE KLAS: de AI zegt waaraan de docent ziet dat het werkt. In Fase 4 wordt de werkvorm geevalueerd; een vorm die werkte gaat de bibliotheek in, een vorm die niet werkte gaat eruit.
+De AI doet per hoofdstuk hoogstens DRIE zulke voorstellen. De docent keurt ze goed bij de intake; zonder akkoord komt een nieuwe werkvorm niet in een les.
+Startlijst van onderzoek waar de AI uit mag putten (uit het geheugen van de AI opgesteld op 3 oktober 2026; controleer een bron voordat je hem citeert):
+ * Formatief evalueren, scharniervragen, alle leerlingen laten antwoorden: Black en Wiliam (1998); Wiliam (2011).
+ * Ophalen uit het geheugen en gespreid oefenen: Roediger en Karpicke (2006); Dunlosky e.a. (2013).
+ * Uitgewerkte voorbeelden en het laten vervagen ervan: Sweller en Cooper (1985); Renkl.
+ * Zelf uitleggen: Chi e.a. (1994).
+ * Leren van foute uitwerkingen en vergelijken van goed en fout: Durkin en Rittle-Johnson (2012).
+ * Peer instruction: Crouch en Mazur (2001).
+ * Door elkaar oefenen: Rohrer en Taylor (2007).
+ * Wachttijd na een vraag: Rowe (1986).
+ * Directe instructie in kleine stappen met veel controle: Rosenshine (2012).
+
+Bij DEEL 1 (intake)
+19. HOE HARD MAG HET: vraag bij maatschappelijk gevoelige stof (armoede, werkloosheid, schulden) hoe concreet en hard het materiaal mag zijn. Zegt de docent "de echte wereld", gebruik dan echte landen, echte cijfers en een concreet beeld van het dagelijks leven, zonder sensatie.
+* BOTSING MET EEN EIGEN REGEL: vraagt de docent iets dat tegen een regel uit de bronbestanden ingaat (bijvoorbeeld een schuif per punt, tegen de regel van twee schuiven), dan lost de AI dat NIET stil op. Zij benoemt de botsing, geeft twee opties en laat de docent kiezen.
+
+Bij DEEL 4 (lesmodel): DE OPFRIS-VARIANT, CONCREET
+* Dia 1: diagnose over de stof van deze les (drie vragen) plus een vraag uit een hoofdstuk waarover nog een toets komt.
+* Dia 3a: hoogstens DRIE woordkaarten, alleen de woorden die bij de diagnose misgingen of nieuw zijn.
+* Dia 4: hoogstens TWEE uitlegschermen: het vaste beeld en het uitgewerkte voorbeeld. Wat de klas bij de diagnose al kon, slaat de docent over.
+* De vrijgekomen tijd gaat naar oefenen en naar de werkvorm die eruit springt.
+
+Bij DEEL 5
+* ECHT EN VERZONNEN: landen, organisaties en statistieken zijn echt en krijgen een bron met datum. Personen en hun bedragen zijn verzonnen en krijgen het label "Fictief".
+* TUSSENSTAPPEN: een getal in een tussenstap staat er zoals in de opgave. Een percentage met een komma (2,5%) wordt nooit afgerond weergegeven.
+
+----------------------------------------------------------------------
+AANVULLINGEN VERSIE 3.6 (3 oktober 2026, afwisseling gebouwd voor H4 tot en met H8)
+----------------------------------------------------------------------
+Bij DEEL 13: DE EERSTE SET (door de docent gekozen als eerste stap)
+1. Zes lesstappen wisselen van vorm. Per stap zijn er precies DRIE vormen:
+ * Ophalen: Grid Quiz - omgekeerde quiz (de leerling krijgt vier antwoorden en bedenkt de vraag) - alles opschrijven (twee minuten vrij ophalen, daarna afvinken).
+ * Bewegen en kiezen: stellingen met armen - twee kanten van het lokaal - de zekerheidslijn (links zeker waar, rechts zeker niet waar).
+ * Scharniermoment: houdingen - wisbordjes tegelijk omhoog - stemmen, overleggen, opnieuw stemmen.
+ * Hardop uitleggen: Leg het uit aan Lauren - teken het zonder woorden (de buur raadt de vakwoorden) - pitch van dertig seconden (de buur turft de vakwoorden).
+ * Redeneren in een keten: concept mapping - kaartjes in de goede volgorde - de ontbrekende schakel.
+ * Fouten leren zien: De Saboteur - twee uitwerkingen vergelijken (welke klopt, en waar verschillen ze?) - zelf een fout verstoppen voor de buur.
+ (versie 4.3) In een les met een redeneerdoel wordt "twee uitwerkingen vergelijken" de werkvorm Drie antwoorden (DEEL 13, nr. 19). In een rekenles blijft de vorm zoals hij was.
+2. BEURTREGEL: elke stap schuift per les een vorm op. De stappen starten op verschillende vormen, zodat een les nooit zes "nieuwe" of zes "oude" vormen tegelijk heeft. Elke vorm komt om de drie lessen terug. Lauren en De Saboteur staan dus elk in een op de drie lessen, en niet meer samen in dezelfde les.
+3. WAT VAST BLIJFT: de negen dia's en hun functie, de volgorde aan het einde (fouten leren zien, daarna de leerdoelencheck), de drie beweegmomenten, het klassenexperiment waar dat er al was, de trainingsles met drie fouten en "Word zelf de Saboteur".
+4. DE INHOUD VERANDERT NIET: elke vorm gebruikt dezelfde vragen, dezelfde verboden woorden, dezelfde keten en dezelfde fout als de les al had. De AI schrijft een les dus een keer; de vorm volgt uit de beurt.
+5. EEN LES VASTZETTEN: past een vorm niet bij de stof van een les (bijvoorbeeld een omgekeerde quiz met antwoorden van een woord), dan zet de AI dat scherm vast op de geschreven vorm en meldt dat bij de oplevering.
+6. GEPARKEERD: de casusles, de carrousel met vier tafels en het toernooi (versie 3.5, punt 5). De docent geeft die als losse les en bouwt ze zelf. De AI biedt ze alleen aan als de docent erom vraagt.
+7. VERVALLEN ALS EIS: "elke les heeft een werkvorm die eruit springt" (versie 3.5, punt 3). Het blijft een aanbeveling waar de stof erom vraagt (handelsspel, klassenexperiment).
+8. NOG NIET GEBRUIKT: de regel dat de AI bewezen werkvormen mag voorstellen (versie 3.5) blijft staan. Er zijn nog geen voorstellen gedaan of goedgekeurd; de eerste set komt geheel uit het keuzemenu.
+9. EVALUEREN: na twee weken lesgeven vraagt de AI in Fase 4 per vorm: werkte hij, hoeveel uitlegtijd kostte hij, en moet hij blijven? Een vorm die niet werkt gaat eruit en wordt vervangen door een andere uit het keuzemenu van versie 3.5.
+
+Bij DEEL 4: DE OPFRIS-VARIANT
+* Het scherm met woordkaarten (dia 3a) heeft het label "Kan weg als de diagnose goed ging". De docent slaat het dan over.
+* Een overzichtsscherm in een opfrisser heeft hoogstens vier punten per kolom; de volledige lijst staat in het boek.
+
+----------------------------------------------------------------------
+AANVULLINGEN VERSIE 3.7 (4 oktober 2026, na de ombouw van H4)
+----------------------------------------------------------------------
+Bij DEEL 1: TERUGWERKENDE KRACHT
+Aanleiding: H4 was gebouwd voordat de splitsregel en de vergelijking van kader en syllabus bestonden. Vier hoofdstukken later bleek paragraaf 4.2 te vol en ontbraken negen begrippen uit de examenstof.
+1. Komt er een nieuwe regel bij die over de INHOUD of de INDELING gaat, dan loopt de AI in dezelfde Fase 4 alle hoofdstukken na die al af zijn. Zij meldt per hoofdstuk wat er niet aan voldoet. De docent beslist of het wordt hersteld.
+2. De AI zoekt daarbij elk begrip uit het kader en uit de afbakening met de syllabus op in de lessen. Een begrip dat nergens staat, is een gat; een begrip dat alleen op een werkblad staat, is een half gat.
+3. De AI zegt erbij waar zij NIET naar gekeken heeft (bijvoorbeeld: de syllabus zelf niet opnieuw gelezen).
+4. (Bijgewerkt 4 oktober 2026, later op de dag) Gedaan: H5, H6, H7 en H8 zijn nagelopen met een begrippenlijst in de test. Gevonden en gedicht: 11 begrippen in H5, 1 in H6, 5 in H7 en 4 in H8. Geen hoofdstuk hoefde opnieuw ingedeeld te worden.
+5. Een gat dichten kost meestal een woord of een regel op een bestaand scherm. Voeg er geen scherm voor toe, tenzij het begrip een eigen uitleg nodig heeft.
+
+Bij DEEL 1: DE SPLITSREGEL, AANGESCHERPT
+* Meer dan zes nieuwe begrippen in een paragraaf: splitsen. Tel de begrippen uit het kader EN uit de afbakening met de syllabus.
+* Een enkele optelling of aftrekking (bezette plaatsen plus vacatures; schuld min bedrijfsvermogen) telt niet als nieuwe rekenregel. Een regel met een breuk of een percentage wel.
+* Een les heeft hoogstens drie uitlegschermen. Zijn het er vier, dan zegt de AI dat erbij en stelt zij voor wat een eigen les kan worden.
+* De AI legt de verdeling ALTIJD als tabel voor en noemt daarna bij de oplevering elke afwijking van die tabel.
+
+Bij DEEL 1 (intake)
+20. TOETSMOMENT: wanneer wordt dit hoofdstuk getoetst, en samen met welk ander hoofdstuk? Daaruit volgt of het nieuwe stof of een opfrisser is, en uit welk hoofdstuk de gemixte slotsommen komen.
+
+Bij DEEL 5
+* HET VASTE VOORBEELD DRAAGT OOK OUDE STOF: een lokaal bedrijf dat de rode draad is, mag ook begrippen dragen die niet in het nieuws zijn (de geschiedenis van de fabriek als voorbeeld van fusie en overname). Jaartallen en namen krijgen dan net zo goed een bron met datum.
+* THUISBLAD: elk hoofdstuk dat nog getoetst wordt, heeft per uitlegles een thuisblad met nakijkblad. Dat geldt nu ook voor H4 en H5.
+
+----------------------------------------------------------------------
+AANVULLINGEN VERSIE 3.8 (5 oktober 2026, na vwo 6, H15 Goede tijden, slechte tijden)
+----------------------------------------------------------------------
+Bij DEEL 3 B: DE VWO-VARIANT
+1. ZINSGRENS: een zin op een dia of werkblad telt hoogstens 22 woorden. Zinnen uit een examen of correctievoorschrift mogen letterlijk blijven.
+2. EXAMENTAAL: gebruik de woorden van de syllabus en het examen, ook als de methode of de docent een ander woord gebruikt (IS-curve, niet IS-lijn; "schuift omhoog", niet "schuift naar rechts"). Botst het eigen materiaal van de docent met de syllabus, dan legt de AI de verschillen in de intake in een tabel voor. De docent beslist; zonder besluit geldt de syllabus.
+3. LAUREN MET EXAMENZIN: de uitleg aan Lauren blijft, ook in vwo 6. De check voor de docent eindigt met dezelfde gedachte in examentaal. Zo oefent de leerling beide: begrijpen en formuleren.
+4. GEEN LOS BEGRIP ALS ANTWOORD: op elk werkblad staat dat alleen een begrip noemen ("door de multiplier") geen punten oplevert. Elke uitlegvraag van n punten vraagt ten minste n schakels.
+
+Bij DEEL 8: HET CORRECTIEVOORSCHRIFT ALS KIJKWIJZER
+* Bestaan er examen- of voorbeeldopgaven bij het onderwerp, dan komen die IN de lessen en op de werkbladen, met het correctievoorschrift als kijkwijzer (scorebolletjes met punten). De AI neemt de formulering over en vermeldt de vindplaats.
+* Het proef-SE en de oefenvragen in de trainingsles zijn EIGEN, parallelle vragen in dezelfde vorm: een context, daarna vragen, daarna een beoordelingsmodel.
+* Vindt de AI een fout in een gepubliceerd beoordelingsmodel, dan staat op het blad de juiste versie met een noot voor de docent.
+* Kan de AI de echte examens niet openen, dan zegt zij dat bij oplevering. De docent legt het proef-SE dan zelf naast een recent examen.
+
+Bij DEEL 5: MODELHOOFDSTUKKEN
+* EEN VAST LAND: een hoofdstuk dat een model opbouwt, rekent in alle lessen met één verzonnen land en dezelfde getallen. De leerling hoeft dan alleen de nieuwe stap te leren, niet steeds een nieuwe casus. Echte cijfers staan alleen op de hook.
+* VOLGORDE BOVEN SCHUIF: is de volgorde van de stappen de leerstof, dan bouwt de figuur per klik op (stapfiguur). Een schuif gebruikt de AI alleen waar de leerling moet zien wat er gebeurt als één grootheid groter of kleiner wordt.
+* KORTE EN LANGE TERMIJN staan op aparte schermen. Het derde scherm toont de schets zoals het examen hem vraagt.
+* EEN ONBEKENDE FIGUUR: de trainingsles bevat één figuur of curve die niet in de syllabus staat maar wel op een examen kan verschijnen. De leerling leert hem lezen met wat hij al weet.
+
+Bij DEEL 11 en DEEL 13: DE KLEINE KLAS (twee tot tien leerlingen)
+* De drie beweegmomenten blijven; iedereen staat.
+* "Twee kanten van het lokaal" wordt "Kiezen aan het bord": de leerlingen zetten hun paraaf links of rechts op het bord en zeggen er één argument bij.
+* De scharniervraag: iedereen goed, dan door. Verschillende antwoorden: elkaar overtuigen en opnieuw kiezen. Niemand goed: de andere uitleg.
+* De toevalsknop (toets R) loopt van 1 tot het aantal leerlingen; bij twee leerlingen is hij overbodig.
+* "Word zelf de Saboteur": elke leerling maakt één blad en ruilt met de ander.
+* NIET GETEST: deze varianten zijn bedacht voor H15 en nog niet in een les geprobeerd. De AI vraagt er in de volgende Fase 4 naar.
+
+Bij DEEL 1: DE LESVERDELING
+* De tabel die de docent bevestigt, noemt bij de laatste les ook de toets: hoeveel minuten, en in de les of thuis.
+* Zit een les na de bouw boven de splitsregel (zoals les 2 van H15: bestedingen, werkloosheid en reële rente), dan meldt de AI dat bij oplevering met een voorstel voor een extra les. Zij verplaatst zelf geen stof zonder dat te melden.
+* Na de lesverdeling legt de AI de BEELDLIJST voor (DEEL 14, onderdeel G): zij vraagt zelf per les om het beeld dat het leren helpt.
+* Intake-vraag 21 (BEELD EN VIDEO): heeft de docent eigen foto's, een grafiek uit de krant of een kort filmpje bij dit hoofdstuk? Zo ja, als bestand aanleveren, met bron. Zo nee, dan werkt de AI met eigen tekeningen en schema's. Zie DEEL 14.
+
+Bij DEEL 2: BEELD EN BEWEGING
+* Vervangen door DEEL 14 (versie 3.9), onderaan dit document.
+
+Bij "WAT DE AI MOET MELDEN BIJ OPLEVERING" (DEEL 13 D)
+* Welke bronnen de AI NIET kon openen (bijvoorbeeld de examens zelf).
+* Welke feiten uit algemene kennis komen en niet uit een bron die vandaag is geopend.
+* Of de werkruimte is gewist en wat daarbij verloren ging.
+* Voor welk examenjaar de gebruikte syllabus geldt, met het advies de versie voor het eigen examenjaar ernaast te leggen.
+
+======================================================================
+DEEL 14: BEELD, BEWEGING, VIDEO EN GELUID (versie 3.9)
+======================================================================
+GELDT VOOR: mavo 3 en 4, havo 4 en 5, vwo 4, 5 en 6; economie en bedrijfseconomie; elke les, elke presentatie en elk werkblad.
+Aanleiding: de docent miste animatie en ondersteunende afbeeldingen. De oude regels verboden versiering, maar zeiden niet waar beeld het leren WEL helpt.
+
+A. DE KERNREGEL
+Beeld, beweging en video komen erbij als ze de leerstof LATEN ZIEN. Ze blijven weg als ze de dia alleen aankleden.
+Elke toevoeging moet op drie vragen "ja" krijgen:
+1. Gaat het precies over het leerdoel van deze les?
+2. Begrijpt de leerling de stof ermee beter of sneller dan zonder?
+3. Weet de docent welke vraag hij erbij stelt?
+Is een antwoord "nee", dan komt het er niet in.
+
+B. HET BEWIJS (opgehaald bij de bron op 5 oktober 2026)
+Effectgrootte: 0,2 is klein, 0,5 middelgroot, 0,8 groot. De r is een omrekening door de AI (benadering bij twee even grote groepen).
+ Wat | Onderzoek | Effect | r
+ Afbeelding bij tekst | Guo e.a., 2020 (39 studies) | g = 0,39 | 0,19
+ Woord plus beeld tegenover alleen woord | Mayer (11 eigen experimenten) | mediaan d = 1,39 | 0,57
+ Animatie in plaats van stilstaand beeld | Höffler en Leutner, 2007 (26 studies) | d = 0,37; echt verloop 0,40 | 0,18
+ Animatie in plaats van stilstaand beeld | Berney en Bétrancourt, 2016 (61) | g = 0,23; zonder tekst erbij 0,88 | 0,11
+ Video in plaats van andere uitleg | Noetel e.a., 2021 (105 studies) | g = 0,28 | 0,14
+ Video erbij, bovenop de les | Noetel e.a., 2021 | g = 0,80 | 0,37
+ Aandacht sturen met kleur, pijl of markering | Schneider e.a., 2018 (103 studies) | onthouden g = 0,53; toepassen g = 0,33 | 0,26 en 0,16
+ Gesproken uitleg bij beeld (in plaats van tekst)| overzicht uit 2016 | d = 0,24; bij bewegend beeld 0,50 - 0,59 | 0,12
+ Leuk maar niet ter zake doend beeld of verhaal | Sundararajan en Adesope, 2020 (58) | g = -0,33; stilstaand beeld -0,70 | -0,16 en -0,33
+ Achtergrondmuziek | De la Mora Velasco e.a., 2023 (47) | d = 0,31, botst met ouder onderzoek | 0,15
+ Zelf tekenen door de leerling | Leutner en Biele, 2024 (14 studies) | zonder steun 0; met steun g = 0,35 | 0,17
+Kanttekeningen:
+* Het zijn experimenten, geen correlaties. Dat is sterker bewijs.
+* Het cijfer van Mayer komt uit korte laboratoriumlessen met studenten. Reken in de klas op het cijfer van Guo.
+* Video is alleen in het hoger onderwijs onderzocht. Voor mavo, havo en vwo is het aannemelijk, niet bewezen.
+* De cijfers van Sundararajan en Adesope komen uit een overzichtspagina, niet uit het artikel zelf.
+* Wie weinig voorkennis heeft, heeft het meeste aan beeld. Bij veel voorkennis kan dezelfde steun hinderen (Kalyuga, het voorkennisprincipe).
+
+C. DE VIER SOORTEN: WAT MAG, EN WAAR
+1. BEELD
+ a. UITLEGGEND beeld (grafiek, schema, balk, keten, tijdlijn, tabel als blokken): op elke uitlegdia. Dit is de norm.
+ b. CONCREET beeld (foto of tekening van het echte ding): op de hook en op woordkaarten bij tastbare begrippen. Bij abstracte begrippen niet.
+ c. GEHEUGENSTEUN (een vast pictogram bij een metafoor): bij de "andere uitleg" en op woordkaarten. Het pictogram blijft in het hele hoofdstuk hetzelfde.
+ d. De docent wijst aan waar de leerling moet kijken: het actieve deel is gemarkeerd, de rest gedempt.
+2. BEWEGING
+ a. Alleen als de beweging zelf de stof is: een lijn die verschuift, een bedrag dat stroomt, een balk die groeit of krimpt, een stap in een keten.
+ b. Na een klik, 0,4 tot 0,8 seconde, één beweging per klik, daarna een stilstaand eindbeeld met de oude stand gestreept.
+ c. De docent PRAAT erbij. Bij een animatie staat zo weinig mogelijk tekst: de uitleg in tekst komt pas daarna als genummerde stap.
+3. VIDEO
+ a. Als EXTRA bij de les, nooit in plaats van de uitleg of het oefenen.
+ b. Hoogstens twee minuten. Langer: de docent stopt halverwege voor een vraag.
+ c. Vaste volgorde: eerst de voorspelvraag, dan kijken, dan het antwoord en één kijkvraag over het leerdoel.
+ d. Plek: de hook (dia 1b). In een trainingsles niet.
+ e. Hoogstens in één op de drie lessen. (Dit maximum is een keuze, geen uitkomst van onderzoek: het beschermt de oefentijd.)
+ f. (versie 4.0) Een BESTAND gaat voor een LINK. Een videobestand speelt overal en zonder internet. Een link van YouTube speelt meestal niet in een los lesbestand en niet binnen Claude (zie 00_CONSTRUCTIE_EISEN_HTML, regel 24).
+ g. (versie 4.0) NIET GEZIEN, NIET BESCHRIJVEN: kan de AI de video niet bekijken, dan vraagt zij de docent om één zin over afzender en boodschap. Tot die er is, zegt de dia niets over de inhoud.
+4. GELUID
+ a. Geen achtergrondmuziek en geen geluidseffecten tijdens uitleg. Het bewijs spreekt elkaar tegen.
+ b. Wel: de zachte ping aan het einde van een timer, en het geluid van een video.
+
+D. PER NIVEAU
+* MAVO (taalniveau B1): beeld helpt hier het meest, omdat het de tekst draagt. Elk tastbaar nieuw begrip krijgt op de woordkaart een eigen kleine afbeelding. De hook heeft waar mogelijk een foto uit de eigen omgeving. Animaties tonen één ding tegelijk. Video hoogstens twee minuten.
+* HAVO: concreet beeld op de hook; op de uitlegdia's vooral schema's en grafieken. Animatie bij elke verschuiving in een grafiek.
+* VWO: vooral schema's, grafieken en modelfiguren. Een foto alleen als het onderwerp tastbaar is. De figuren volgen de vorm van het examen (symbolen op de assen, geen getallen).
+* NIEUWE STOF tegenover OPFRISSER (alle niveaus): bij nieuwe stof veel beeld en stapsgewijze opbouw. In een opfrisser of trainingsles minder: wie het al kan, heeft er last van. Daar staat de figuur in één keer, in toetsvorm.
+
+E. PER VAK: VASTE PLEKKEN VOOR BEELD EN BEWEGING
+ECONOMIE
+* Vraag en aanbod, maximumprijs, heffing, subsidie: de lijn schuift; het surplusvlak kleurt in.
+* Arbeidsmarkt: balken voor vraag en aanbod die groeien of krimpen.
+* Kringloop en multiplier: het bedrag stroomt van sector naar sector, ronde voor ronde.
+* Conjunctuur en het IS-MB-GA-model: de curve schuift, het punt loopt langs de curve.
+* Lorenzkromme en belastingen: de kromme buigt; de schijven vullen zich.
+* Wisselkoers en handel: de koers beweegt; de stroom van goederen en geld loopt tegengesteld.
+* Speltheorie: de gekozen cel in de matrix licht op.
+* Concreet beeld: de markt of het bedrijf uit de omgeving, een loonstrook, een kassabon, een prijskaartje.
+BEDRIJFSECONOMIE
+* Balans: links en rechts als blokken die even hoog blijven; een boeking verplaatst een blok.
+* Resultatenrekening: van omzet naar winst als trap die stap voor stap daalt.
+* Break-even: de lijnen van opbrengst en kosten; het snijpunt verschuift bij andere vaste kosten of een andere prijs.
+* Liquiditeitsbegroting: de kas per maand als balk die stijgt en daalt; ontvangsten erin, uitgaven eruit.
+* Afschrijving: de boekwaarde als balk die elk jaar krimpt tot de restwaarde.
+* Voorraad en kostprijs: blokken die binnenkomen en vertrekken.
+* Investeringsselectie: een tijdlijn met kasstromen; contant maken laat een latere balk krimpen.
+* Rechtsvormen en financiering: het schot tussen privévermogen en bedrijfsvermogen; de vermogensstructuur als twee kolommen.
+* Concreet beeld: een echte factuur, een bladzijde uit een jaarverslag, een bedrijfspand uit de omgeving.
+
+F. ALTIJD AFSLUITEN IN TOETSVORM
+De toets en het examen zijn van papier en staan stil. Daarom:
+1. Na elke animatie staat de figuur stil in de vorm waarin de toets hem vraagt.
+2. De leerling schetst de figuur daarna ZELF (wisbordje of werkblad). Geef daarbij steun: een figuur met de assen en de beginlijn erin. Zelf tekenen zonder steun levert niets op.
+3. Op het werkblad staat de figuur zonder beweging en zonder kleur die op papier wegvalt.
+
+G. DE BEELDLIJST: DE AI VRAAGT ZELF OM BEELD (toegevoegd 5 oktober 2026, later op de dag)
+De AI wacht niet tot de docent beeld aanbiedt. Zij vraagt er zelf om, op een vast moment en in een vaste vorm.
+1. MOMENT: direct nadat de docent de lesverdeling heeft bevestigd, en vóór de bouw. Dan weet de AI welke hook en welke begrippen elke les heeft.
+2. VORM: een tabel, de BEELDLIJST, met per regel:
+ les en dia | wat er op het beeld moet staan | bij welk leerdoel het hoort | waarom het helpt | soort (foto, grafiek uit de krant, video) | wat de AI doet als het er niet komt.
+ (versie 4.0) Bij elke VIDEO staat er een extra vraag bij: "Heb je de video als BESTAND, of alleen als link?" De AI legt er meteen bij uit: een bestand speelt in de les zelf, ook zonder internet; een link van YouTube opent meestal alleen in een nieuw tabblad. Ook vraagt zij om één zin: wie is de afzender en wat is de boodschap?
+3. ALLEEN WAT HELPT: een regel komt alleen op de lijst als de drie vragen van onderdeel A "ja" krijgen. De AI zegt er eerlijk bij als een les GEEN beeld nodig heeft ("les 5: geen foto; de figuur is hier het beeld").
+4. NIET TE VEEL: hoogstens één foto per les en hoogstens één video per drie lessen. (versie 4.0) Een les met een video krijgt in principe geen foto erbij: één beeld per les. De docent mag anders kiezen; de AI zegt het dan bij oplevering (H1, les 3: een video en een foto, op verzoek van de docent). Bij mavo komen daar de afbeeldingen voor tastbare begrippen op de woordkaarten bij. De lijst telt voor een hoofdstuk zelden meer dan tien regels.
+5. EISEN PER BEELD: liggend formaat, scherp, zonder herkenbare leerlingen, met bron of maker. Een eigen foto van de docent heeft de voorkeur boven een foto van internet.
+6. ANIMATIES EN SCHEMA'S vraagt de AI niet aan: die maakt zij zelf. Zij noemt ze wel in een tweede, korte tabel ("dit teken en animeer ik zelf"), zodat de docent kan schrappen.
+7. DE BOUW WACHT NIET: de docent antwoordt per regel met "komt eraan", "heb ik niet" of "sla over". Wat niet komt, krijgt het alternatief uit de laatste kolom, meestal een schema of het vak "docent levert aan". Levert de docent later aan, dan zet de AI het beeld erin zonder de les opnieuw te bouwen.
+8. NA DE BOUW: bij oplevering staat de beeldlijst er opnieuw, nu met per regel: geplaatst, nog open, of vervallen.
+9. BIJ BESTAANDE HOOFDSTUKKEN: op verzoek maakt de AI dezelfde beeldlijst achteraf.
+10. (versie 4.0) DE TEKST WACHT OP HET BEELD: zolang een foto er niet is, schrijft de AI de dia zo dat hij bij elke passende foto klopt. Zij noemt geen product of detail dat zij niet gezien heeft. Komt de foto binnen, dan leest zij de dia opnieuw na en maakt van de foto een KIJKVRAAG ("Voor welke doelgroep is deze poster gemaakt?"). Een foto zonder vraag is versiering.
+11. (versie 4.0) ZELF GETEKEND BEELD: wat de AI zelf kan tekenen, vraagt zij niet aan. Een kassabon, een loonstrook of een prijskaartje tekent zij algemeen, met verzonnen bedragen en het label Fictief. Voorbeeld H1: twee kassabonnen met dezelfde boodschappen, vorig jaar en nu; één prijs daalt, zodat de leerling ziet dat inflatie een gemiddelde is.
+
+G2. WAT DE DOCENT AANLEVERT
+* De AI haalt geen foto's of video's van het internet. Zij tekent zelf schema's, grafieken en pictogrammen.
+* Intake-vraag 21: heb je bij dit hoofdstuk eigen foto's, een grafiek uit de krant of een kort filmpje? Lever ze aan als bestand, met bron.
+* Heeft de AI geen beeld, dan zet zij een vak neer met de tekst "Hier past een foto van ... (docent levert aan)" en meldt dat bij oplevering.
+* (herschreven in versie 4.0) Een video zit niet in het HTML-bestand. De docent kiest het videobestand één keer in de videospeler van de les; het wordt bewaard in de browser van die computer. Bewaar het bestand ook op een stick of in de cloud: op een andere computer, of na het wissen van de browsergegevens, kiest de docent het opnieuw.
+* (versie 4.0) Hoe komt de docent aan het bestand? Bij de maker of op de website van de campagne, of in YouTube Studio als de video van de docent of de school is. De AI raadt geen downloadsites aan.
+* Geen herkenbare leerlingen in beeld. Geen merken of personen natekenen. Hard beeld alleen na intake-vraag 19.
+
+H. WAT NIET
+* Sfeerbeeld, stockfoto's, clipart en een plaatje omdat de dia leeg oogt.
+* Bewegende tekst, dia-overgangen, knipperen en lussen.
+* Twee bewegingen tegelijk die de leerling moet vergelijken.
+* Een video als vervanging van de uitleg of van oefentijd.
+* Achtergrondmuziek.
+
+I. INVOEREN EN EVALUEREN
+* Nieuwe hoofdstukken: de AI past dit deel toe en noemt bij oplevering elke foto, animatie en video met de plek en het leerdoel.
+* Bestaande hoofdstukken: de AI maakt per hoofdstuk een lijst van plekken waar beeld of beweging past. De docent beslist wat erbij komt (terugwerkende kracht, versie 3.7).
+* Na twee weken lesgeven vraagt de AI in Fase 4 per toevoeging: hielp het, of maakte het de les alleen drukker? Wat niet hielp, gaat eruit.
+* Verwachting: een kleine tot middelgrote winst. Ophalen, vervagende voorbeelden en feedback op fouten blijven de dragers van de les.
+
+J. BRONNEN (titel en jaar; opgehaald 5 oktober 2026)
+Guo e.a. (2020), Do You Get the Picture? A Meta-Analysis of the Effect of Graphics on Reading Comprehension, AERA Open.
+Mayer, Multimedia Learning, hoofdstuk Multimedia Principle, Cambridge University Press.
+Höffler en Leutner (2007), Instructional animation versus static pictures: A meta-analysis, Learning and Instruction.
+Berney en Bétrancourt (2016), Does animation enhance learning? A meta-analysis, Computers & Education.
+Noetel e.a. (2021), Video Improves Learning in Higher Education: A Systematic Review, Review of Educational Research.
+Noetel e.a. (2022), Multimedia Design for Learning: An Overview of Reviews With Meta-Meta-Analysis, Review of Educational Research (alleen de samenvatting gelezen).
+Schneider e.a. (2018), A meta-analysis of how signaling affects learning with media, Educational Research Review.
+Sundararajan en Adesope (2020), Keep it Coherent: A Meta-Analysis of the Seductive Details Effect, Educational Psychology Review.
+De la Mora Velasco e.a. (2023), The impact of background music on learners: A systematic review and meta-analysis, Psychology of Music.
+Leutner en Biele (2024), Drawing Support in Generative Drawing: A Meta-Analysis on Learning Outcomes, Educational Psychology Review.
+Kalyuga, The Prior Knowledge Principle in Multimedia Learning, Cambridge Handbook of Multimedia Learning.
+Niet geopend, alleen bij naam bekend: Moreno en Mayer (2000) over storende geluiden; Ginns (2005) over gesproken uitleg; Rey (2012) over verleidelijke details.
+
+----------------------------------------------------------------------
+AANVULLINGEN VERSIE 4.0 (5 oktober 2026, na mavo 4, H1 Hoe welvarend ben jij?)
+----------------------------------------------------------------------
+A. OEFENTOETS IN EXAMENVORM (examenklassen)
+* De oefentoets van een hoofdstuk in een examenklas heeft de vorm van het centraal examen: een kort verhaal, zo nodig een informatiebron, en daarna de vragen. De vraagsoorten zijn die van het examen (meerkeuze, bereken, leg uit, noteer de nummers, twee stellingen).
+* Het TEMPO van het examen is de norm. Economie vmbo-gl/tl 2025, eerste tijdvak: 43 vragen in 120 minuten, dus ongeveer 2,8 minuut per vraag en ongeveer de helft meerkeuze. Een oefentoets van 50 minuten heeft dan hoogstens 18 vragen. De AI meldt het tempo bij oplevering.
+* De Bloom-verdeling van DEEL 8 blijft gelden. De Saboteur-vraag mag in een toets in examenvorm vervallen, omdat het examen die vorm niet kent; de Saboteur zit dan in de trainingsles en op het saboteursblad. De AI meldt dat.
+* De trainingsles zelf oefent de examenvorm: de vraagsoorten (dia 3a), de signaalwoorden die de rekenregel aanwijzen (dia 4a) en een uitlegvraag van twee punten met een antwoord dat 0 punten krijgt (dia 4b).
+* Baseer de vorm op meer dan één examen als dat kan, en zeg erbij op welke examens de vorm is gebaseerd.
+
+B. HET EERSTE HOOFDSTUK VAN EEN LEERJAAR
+* Er is nog geen eerdere stof van dit jaar om te mengen. De twee gemixte slotsommen op elk thuisblad zijn dan de STANDAARDSOMMEN uit het vorige leerjaar. Voor economie mavo: deel van het geheel (deel : geheel x 100%) en procentuele verandering ((nieuw - oud) : oud x 100%).
+* Staat zo'n som op het thuisblad vóór de les waarin hij wordt uitgelegd, dan staat de formule erbij in een hulpvak. De AI meldt bij oplevering in welke les de uitleg komt.
+* De eerste dia van les 1 haalt begrippen uit het vorige leerjaar op.
+
+C. EEN VASTE PERSOON ALS RODE DRAAD
+* Bij een hoofdstuk over consumeren, werken of geld volgt de reeks één verzonnen jongere uit de eigen omgeving (H1: Yara, 16 jaar, IJmuiden). Dezelfde bedragen komen in elke les terug en staan op één plek in de code. Dit is de tegenhanger van "één vast land" bij een modelhoofdstuk (versie 3.8).
+* De persoon is verzonnen en draagt het label Fictief. De AI zegt het erbij als een verzonnen bedrag toevallig gelijk is aan een echt gemiddelde.
+
+D. EEN BEELD DAT MEEGROEIT
+* Heeft een hoofdstuk één overzicht dat stap voor stap af komt (een begroting, een loonstrook, een balans), dan toont elke les hetzelfde overzicht met het nieuwe deel gemarkeerd. De leerling ziet zo waar de les van vandaag in het geheel past.
+
+E. NIEUWE BEGRIPPEN PER LES
+* Richtlijn voor mavo: hoogstens zes nieuwe begrippen op de woordkaarten van één les. Vraagt de stof om meer, dan stelt de AI bij de lesverdeling voor de les te splitsen, of de docent kiest bewust voor een volle les (H1, les 4: zeven begrippen, gekozen door de docent).
+* Een les met twee nieuwe rekenregels en een redeneerdoel (H1, les 6) is vol. De AI meldt dat bij de lesverdeling en wijst aan welk onderdeel bij tijdnood weg kan.
+
+======================================================================
+AANVULLINGEN VERSIE 4.1 (5 oktober 2026, na havo 4 en vwo 4, H3 Producentengedrag)
+----------------------------------------------------------------------
+INTAKE (aanvulling op DEEL 1)
+22. LEERJAAR EN NIVEAU: voor welk leerjaar en welk niveau is dit hoofdstuk? Is de klas gemengd (havo en vwo samen)? De AI leidt het leerjaar NIET af uit de bestandsnaam van het kader of uit eerdere hoofdstukken. (Aanleiding: H1 en H2 zijn eerst voor mavo 4 gebouwd en waren voor mavo 3 bedoeld.)
+23. HET KADER ALS TEKST: de AI controleert bij de intake of het kader leesbare tekst is. Een pdf met alleen een afbeelding van een pagina meldt zij meteen en zij vraagt om de tekst. Zij maakt geen lesverdeling op een kader dat zij niet heeft kunnen lezen.
+
+A. DE GEMENGDE KLAS (HAVO EN VWO IN ÉÉN LOKAAL)
+* Eén les, één verhaal, één bedrijf. De kern (hook, kapstok, begrippen, het model in de figuur, We do, Lauren, Saboteur, check) is voor beide niveaus gelijk.
+* Het verschil zit in hoogstens één of twee dia's per les: een I do voor havo en een I do voor vwo. Vwo leidt af (functies, afgeleide, abc-formule); havo rekent met gegeven formules of leest af.
+* Tijdens een dia voor één niveau werkt de andere groep. De dia zegt welke opgaven. Dat zijn opgaven die de groep zonder nieuwe uitleg kan maken. De wachttijd is hoogstens vijf minuten.
+* Hoogstens vier leerdoelen per niveau. Twee of drie daarvan zijn gemeenschappelijk.
+* Op het werkblad staan de gemeenschappelijke opgaven eerst (1 tot en met 8). Daarna de opgaven voor één niveau, met een eigen letter. Zo praat de hele klas over "opgave 5" en bedoelt iedereen dezelfde opgave.
+* Elk niveau heeft een eigen oefentoets. De context mag gelijk zijn; de bronnen en de vragen verschillen.
+* De docent kiest het niveau vóór de les. Een homogene klas ziet niets van het andere niveau.
+
+B. VASTE STAPPENPLANNEN (INSLIJPEN)
+* Heeft een hoofdstuk één rekenroute die op het examen terugkomt, dan krijgt die route een vast stappenplan met vaste woorden. Het plan staat in elke les waarin het gebruikt wordt op dezelfde plek en in dezelfde woorden: op de I do, op het thuisblad en in de trainingsles.
+* Havo, maximale winst: 1 MO = MK geeft Q · 2 Q invullen: TO en TK · 3 TW = TO - TK. (Vastgesteld door de docent.)
+* Vwo, maximale winst: 1 MO = TO' en MK = TK' · 2 MO = MK geeft Q · 3 P via de GO-lijn · 4 TO = P x Q · 5 TK berekenen · 6 TW = TO - TK. (De zes stappen van het boek, met het afleiden ervoor.)
+* De stapnummers staan ook in de uitwerkingen en in de kijkwijzer van de toets: elke stap is daar een punt.
+* De Saboteur verstopt zijn fout bij voorkeur IN het stappenplan (de prijs aflezen op de MO-lijn, het kwadraat vergeten).
+
+C. HET TIJDSBUDGET VOOR EEN EXPERIMENT
+* Een klassenexperiment kost acht tot tien minuten. Een les van vijftig minuten met een experiment EN alle negen dia's is te vol.
+* Bij de lesverdeling zegt de AI daarom per les met een experiment welke TWEE onderdelen bij tijdnood wegkunnen (niet alleen de concept map). Vaste kandidaten: de concept map, de stellingen, of het thuisblad in plaats van werktijd in de les.
+* Een experiment hoort in de les als het de cijfers levert voor de uitleg erna (bootjesfabriek: de tabel voor de marginale kosten; "Nog eentje?": de tabel voor de marginale winst). Een experiment dat alleen leuk is, gaat eruit.
+* Hoogstens één experiment per twee lessen, tenzij de docent om meer vraagt (H3: vier in tien lessen, op verzoek van de docent).
+* Nog niet in een klas getest: of de vier experimenten van H3 in de tijd passen. De AI vraagt dit in de eerstvolgende evaluatie na.
+
+D. HET KADER VÓÓR DE LESVERDELING
+* De volgorde is: kader lezen, kader naast de syllabus leggen, DAN de lesverdeling. Komt het kader later, dan loopt de AI alle lessen opnieuw langs en meldt per les wat is aangepast.
+* Wat in de syllabus staat en niet in het kader (H3: totaal surplus), legt de AI aan de docent voor. De keuze komt in de docenttekst.
+
+E. AFWIJKEN VAN DE SYLLABUS
+* Vraagt de docent meer dan de syllabus (H3: havo rekent MO = MK uit, terwijl de syllabus dit onderdeel voor havo "alleen verbaal en grafisch" noemt), dan bouwt de AI wat de docent vraagt. Zij zegt het één keer bij de intake en zet het in de docenttekst.
+* De oefentoets mag zo'n onderdeel bevatten, maar de kijkwijzer en de leerdoelencheck noemen de eindterm zoals de syllabus hem formuleert.
+* Eindtermcodes dragen het jaar van de syllabus. Bij een nieuwe syllabus loopt de AI de codes na.
+
+F. EEN VOORBEELD DAT HET BEGRIP LAAT ZIEN
+* Controleer bij elk rekenvoorbeeld of het begrip er ook ZICHTBAAR in is. Twee missers uit H3:
+ - het sluitingspunt (MK = GVK) ligt bij de gekozen kostenfunctie op Q = 0: de leerling ziet geen snijpunt;
+ - maximale omzet en kostendekkend vallen bij het vaste bedrijf samen op dezelfde afzet: het verschil tussen de twee doelen verdwijnt.
+* Kies de getallen van het vaste bedrijf dus zo dat elk bijzonder punt (break-even, maximale winst, maximale omzet, sluitingspunt) op een EIGEN plek ligt. Reken dat na vóór de bouw van les 1.
+* Lukt dat niet met één bedrijf, gebruik dan voor dat ene begrip een tweede bedrijf en zeg waarom.
+
+G. KLAS 3 EN DE EXAMENVORM (correctie op versie 4.0)
+* H1 en H2 zijn mavo 3. Versie 4.0, onderdeel A ("oefentoets in examenvorm, examenklassen") geldt daar in deze vorm: de vraagsoorten van het examen (meerkeuze, bereken, leg uit, noteer de nummers), op het niveau van klas 3 en alleen over de stof van het kader. Geen begrippen uit de syllabus van klas 4 toevoegen.
+* Versie 4.0, onderdeel B (het eerste hoofdstuk van een leerjaar), C (een vaste persoon), D (een beeld dat meegroeit) en E (nieuwe begrippen per les) blijven ongewijzigd gelden.
+* Het tegenstuk bij havo en vwo: het vaste BEDRIJF dat meegroeit (H3: de kibbelingkraam van Noor), met een weekoverzicht dat elke les een regel langer wordt.
+* Tempo bij havo en vwo: examen 2025 ongeveer 29 vragen en 56 tot 59 punten in 180 minuten, dus ruim 3 minuten per punt. Een oefentoets van 50 minuten heeft dan 16 tot 18 punten. (Eén bron: examenanalyses; de AI zegt dat erbij.)
+
+======================================================================
+DEEL 15: BEDRIJFSECONOMIE IN DE EXAMENKLAS (versie 4.2, 6 oktober 2026)
+======================================================================
+Dit deel is geschreven na de lessenreeks De naamloze vennootschap (havo 5: § 5.1 eigen vermogen, § 5.2 de jaarrekening, § 5.3 kengetallen; dertien lessen en een proefexamen). Het geldt voor bedrijfseconomie in de bovenbouw van havo en vwo. Alles uit DEEL 1 tot en met 14 blijft gelden; dit deel zegt wat bij bedrijfseconomie ANDERS of EXTRA is. Status: de onderdelen B, D, H en I zijn door de docent gevraagd of bevestigd; de rest is een keuze van de AI en nog niet in een klas getest.
+
+A. HET UITGANGSPUNT: AAN DE HAND MEENEMEN
+* Een methode voor bedrijfseconomie werkt vaak zo: theorie lezen, opgaven maken. De opgaven beginnen meteen op examenniveau. Er zijn weinig startsommen.
+* De les neemt de leerling aan de hand: eerst het begrip, dan één rekenroute in vaste stappen, dan oefenen in treden. Pas op de laatste trede staat de examenopgave.
+* De AI telt bij de intake de opgaven van de methode: hoeveel startsommen, hoeveel opgaven per rekenroute, hoeveel in de context van het hoofdstuk? (Bij De naamloze vennootschap: 75 vragen, geen startsommen, de opgaven van § 5.2 in de context van een eenmanszaak, bijna niets voor liquiditeit en solvabiliteit.) Wat ontbreekt, maakt zij zelf.
+* Splits ruim. Drie paragrafen werden twaalf lessen. Een paragraaf met vier rekenroutes is vier lessen (splitsregel, DEEL 1).
+
+B. DE OEFENLADDER IN VIER TREDEN
+Elk werkblad bij bedrijfseconomie heeft dezelfde vier treden. De namen staan boven de onderdelen van het werkblad.
+* TREDE 1 · KALE SOM MET HULP: één rekenregel, ronde getallen, een invulregel met de formule al half ingevuld. Twee sommen. Doel: iedereen begint.
+* TREDE 2 · DE ROUTE MET TABEL: de hele route van de les, met een invultabel of een lege staffel. De leerling vult in, de volgorde ligt vast.
+* TREDE 3 · DE ROUTE ZONDER TABEL: dezelfde route, nu zonder steun, en gemixt met routes van eerdere lessen (vanaf de derde les). Eén opgave "uit les ..." haalt een oude route op.
+* TREDE 4 · EXAMENNIVEAU: een of twee korte opgaven die de route omdraaien of combineren, en de opgave uit de examenbundel (onderdeel H).
+* Het thuisblad loopt van trede 1 naar trede 3 en heeft een nakijkblad met stappen.
+ (versie 4.3) De steun in het NAKIJKEN bouwt ook af. Trede 1 en 2: het nakijkblad toont de stappen. Trede 3 en 4: de voorkant toont alleen de eindantwoorden, door elkaar en zonder opgavenummer; de stappen staan op de achterkant. De leerling zoekt eerst zelf waar het misging. Zie AANVULLINGEN VERSIE 4.3, onderdeel G.
+* De differentiatie zit in de ladder: wie trede 1 foutloos maakt, slaat die de volgende les over; wie vastloopt op trede 3, gaat terug naar de tabel van trede 2.
+* Een opgave met een eigen formule in de tekst ("in deze opgave geldt: solvabiliteit = eigen vermogen : totaal vermogen") hoort op trede 3 of 4. Regel van de docent: "Staat er een andere formule, dan gebruik je die."
+
+C. HET VASTE BEDRIJF EN DE JAARREKENING DIE MEEGROEIT
+* Eén verzonnen onderneming loopt door het hele thema, uit de omgeving van de school (De naamloze vennootschap: visverwerker Zilverschub nv uit IJmuiden, die naar de beurs gaat).
+* De jaarrekening is het beeld dat meegroeit (versie 4.0, onderdeel D): emissie, beginbalans, resultatenrekening, liquiditeitsrekening, eindbalans, winstverdeling, kengetallen. Elke les komt er een regel bij.
+* Reken het hele bedrijf door VÓÓR de bouw van les 1, van emissie tot en met de laatste ratio. De bedragen moeten rond uitkomen, de balans moet in elke stand sluiten en elk kengetal moet een uitkomst hebben waarover iets te zeggen valt (versie 4.1, onderdeel F).
+* Kies bedragen in duizenden euro's en zeg dat op elke dia en elk blad ("× € 1.000"). Het examen doet dat ook, en wisselt tussen × € 1 en × € 1.000: oefen beide.
+* De werkbladen gebruiken een TWEEDE, kleiner oefenbedrijf dat over meerdere lessen meeloopt. Het vaste bedrijf van de dia's staat niet als som op het werkblad.
+* Alle andere bedrijven in opgaven zijn ook verzonnen en dragen dat label. Echte ondernemingen alleen in een hook, met een bron (Adyen: het persbericht van de beursgang).
+
+D. FORMULES UIT HET HOOFD
+* De standaardformules staan NIET bij het centraal examen: current ratio, quick ratio, solvabiliteit, REV, IVV, RTV, break-even. De leerling leert ze uit het hoofd.
+* Vanaf de eerste les over kengetallen begint elke les met een ophaalquiz van de formules (dia 1a). In de trainingsles schrijft de leerling eerst alle formules op, vóór de eerste opgave.
+* Solvabiliteit: de leerling leert EV : VV en VV : TV. Het correctievoorschrift keurt beide goed als de opgave geen formule noemt (examen 2025-I, vraag 14; 2025-II, vraag 10).
+* Noemt de opgave een formule of een schrijfwijze (EV/VV; "eigen vermogen in procenten van het balanstotaal"), dan gebruikt de leerling die.
+* De schrijfwijze en de afronding staan in 03_REKENREGELS_HAVO_BEDRIJFSECONOMIE_NV.
+
+E. VASTE STAFFELS EN STAPPENPLANNEN
+* Elke rekenroute heeft een vaste vorm die in alle lessen, bladen en nakijkmodellen gelijk is (versie 4.1, onderdeel B). Bij De naamloze vennootschap: de staffel van de winstverdeling; van bruto naar netto; eind = begin + erbij − eraf; interest in twee perioden bij aflossen; het gemiddelde vermogen.
+* De staffel is ook de vorm van de uitwerkbijlage op het examen. Wie de staffel kent, herkent de uitwerkbijlage.
+* Bij een examenvraag geldt een vaste aanpak in vijf stappen: lees de vraag · kies de informatiebron · schrijf de formule · reken · antwoord of conclusie.
+* De Saboteur verstopt zijn fout in de staffel of het stappenplan: het hoge tarief over het hele resultaat, het resultaat dubbel geteld, de aflossing als kosten.
+
+F. MOMENTEN OP DE BALANS
+* Examenvragen over de nv noemen een MOMENT: vóór de winstverdeling, na de verdeling maar vóór de betaling, of na de betaling. Het antwoord hangt daarvan af.
+* Na de verdeling en vóór de betaling zijn de vennootschapsbelasting en het dividend een schuld (kort vreemd vermogen). Het eigen vermogen is dan al gedaald; de liquide middelen nog niet (examen 2026-II, vraag 27).
+* Na de betaling dalen de vlottende activa; het kort vreemd vermogen is weer zoals voor het besluit (examen 2026-I, vraag 19).
+* Deze stof stond niet in het kader van de methode en niet in de eerste versie van de lessen. Zij kwam pas boven bij het lezen van de correctievoorschriften. REGEL: de AI leest van elk onderwerp de correctievoorschriften van de laatste drie jaar, en zoekt daarin naar stappen die in het kader ontbreken.
+
+G. LEERTARIEVEN EN ECHTE TARIEVEN
+* De sommen in de lessen rekenen met leertarieven (15% tot € 200.000 en 25% daarboven), zodat de uitkomsten rond zijn (00_CONSTRUCTIE_EISEN_HTML, DEEL 1, regel 18).
+* Het examen geeft de tarieven in de opgave, in een tabelletje, en gebruikt de echte tarieven (2026-II: 19% tot en met € 200.000 en 25,8% over het meerdere). Daarom staan de echte tarieven één keer als feit in de les, en rekenen de examenbundel en het proefexamen ermee.
+* Elk werkblad heeft minstens één som met de regel "in deze opgave geldt: ...", zodat de leerling leert het tarief uit de opgave te halen.
+
+H. DE EXAMENBUNDEL
+* Bij een examenklas levert de AI per thema een examenbundel: opgaven die zijn afgeleid van ECHTE examenopgaven van de laatste drie jaar over deze stof.
+* Afleiden gaat zo: de opzet, de volgorde van de vragen, de vraagsoorten, de punten per vraag, de vorm van de bron en van de uitwerkbijlage en de deelscores blijven gelijk. De context, de namen en ALLE bedragen zijn nieuw. Reken de nieuwe bedragen zo dat de conclusie niet altijd dezelfde kant op valt als in het echte examen.
+* De AI neemt geen zinnen uit het examen over, behalve vaste examentaal ("In deze opgave blijft de dividendbelasting buiten beschouwing.", "Betrek in het antwoord zowel de teller als de noemer.").
+* Vraagt het echte examen iets dat uit de syllabus is verdwenen (agio in 2024-II), dan komt er een andere vraag van hetzelfde gewicht. De docenttekst zegt dat.
+* Elke opgave hoort bij de les waarin de laatste benodigde stof is uitgelegd. Staat een opgave eerder, dan zegt de docenttekst welke stof vooruitloopt.
+* Bij elke opgave staat het aantal punten en de tijd: drie minuten per punt. Een opgave van 16 punten past niet in de werktijd van één les; de AI zegt dat erbij.
+* De herkomst staat alleen bij de uitwerkingen. De leerling kan de echte opgave dan later nog onbevangen maken.
+* De bundel vervangt de eigen oefenopgaven op examenniveau niet. De echte examens van de laatste jaren blijven over voor de examentraining aan het eind van het jaar.
+
+I. HET PROEFEXAMEN IN EXAMENVORM
+* Een proefexamen aan het eind van een thema in de examenklas heeft de vorm van het centraal examen, in vier losse delen: opgavenboekje, bijlage, uitwerkbijlage en correctievoorschrift (00_CONSTRUCTIE_EISEN_HTML, DEEL 4, punt 34).
+* Twee lesuren (100 minuten) voor ongeveer 33 punten: drie minuten per punt.
+* Drie opgaven over drie verschillende ondernemingen. Elke opgave mengt de paragrafen; de paragrafen staan niet op volgorde.
+* De informatiebronnen bevatten ook gegevens die de leerling NIET nodig heeft (een verwachte beurskoers, een percentage webverkoop, het dividend van vorig jaar).
+* Geen steun: geen invultabel bij elke som, geen schrijflijnen, geen formules. De enige tabellen zijn die van de uitwerkbijlage.
+* Eerdere thema's komen terug zoals op het examen: lonen met vakantiegeld en sociale lasten, afschrijven per maand, interest bij aflossen in de loop van het jaar, btw.
+* De leerling kijkt na met het correctievoorschrift en typeert zijn fouten. Bij bedrijfseconomie is er een vijfde soort fout: de BRONFOUT (de verkeerde informatiebron, of een gegeven dat niet nodig was).
+* Een proefexamen over één thema is smaller dan het echte examen, dat zes opgaven uit alle domeinen heeft. De AI zegt dat bij oplevering.
+
+J. DE MAATSTAVEN VOOR EXAMENNIVEAU (gemeten op zes examens bedrijfseconomie havo, 2024 tot en met 2026; zie 02_EXAMENCONTEXT_HAVO_BECO_EXAMENANALYSE_2024_2026)
+* Omvang: 28 tot 30 vragen, 55 tot 59 punten, 180 minuten, zes opgaven. Ruim drie minuten per punt.
+* Punten per vraag: vooral 1 en 2 punten (driekwart of meer van de vragen), enkele van 3, en per examen een tot drie vragen van 4 tot 6 punten.
+* Leeswerk: opgaven en bijlage samen 3.100 tot 3.650 woorden, dus ongeveer 60 woorden per punt (54 tot 64; geteld met voorblad en paginavoeten). Het proefexamen De naamloze vennootschap heeft er ongeveer 47.
+* Bronnen: 4 tot 7 informatiebronnen in een losse bijlage van 7 tot 9 pagina's.
+* Uitwerkbijlage: een tot drie vragen per examen. Vaak de vragen met de meeste punten (4 tot 6), maar ook kleinere (2025-II: 2 en 3 punten).
+* Opgaven over de nv zijn KORT: 6 tot 9 punten, drie tot vijf vragen, de balans in de tekst, vaak zonder informatiebron. De grote vragen met bronnen en uitwerkbijlage gaan over begroting, balans en resultaat.
+* Vraagsoorten: bereken · leg uit (vaak met "betrek ... in het antwoord") · toon met een berekening aan · noem · meerkeuze (A, B of C) · vul de uitwerkbijlage in.
+* Combinatievragen: een besluit uit de ene paragraaf (dividend, emissie) met een kengetal uit de andere.
+* REGEL: de AI noemt een opgave of toets pas "examenniveau" als zij die langs deze maatstaven heeft gelegd. Zij meldt bij oplevering de woorden per punt en de verdeling van de punten per vraag.
+
+K. GEEN VERWIJZING NAAR DE METHODE
+* De AI vraagt in de intake of leerlingen het aangeleverde materiaal zelf hebben (intake-vraag 25). Bij De naamloze vennootschap kwamen de opgaven uit een uitgave die de leerlingen niet hebben.
+* Is het antwoord nee, dan staan de naam van de methode en opgavenummers nergens in het materiaal. De AI gebruikt de opgaven als voorbeeld van vorm en niveau en maakt eigen opgaven, of past een opgave aan.
+* Alle oefenstof staat dan in het lesbestand zelf.
+
+L. WAT BIJ DEZE REEKS MISGING, EN DE REGEL DIE ERUIT VOLGT
+* Het eerste proefexamen was te makkelijk: 24 woorden per punt, een invultabel bij bijna elke som, geen vraag boven de 4 punten. De AI had het "examenvorm" genoemd zonder een echt examen te hebben gelezen. REGEL: eerst de examens, dan trede 4 en het proefexamen (intake-vraag 24).
+* De examencijfers op een dia kwamen uit een samenvatting van een andere website. REGEL: een examencijfer komt van het voorblad van het examen zelf.
+* Een uitkomst in het nakijkmodel was met de hand getypt en fout. REGEL: ook een nakijkmodel haalt zijn bedragen uit de rekenhulp; daarna leest de AI alle bladen als tekst na.
+* De eerste versie verwees naar opgaven van de methode. REGEL: onderdeel K.
+* Nog niet in een klas getest: of dertien lessen van vijftig minuten met deze ladder haalbaar zijn, of het proefexamen in 100 minuten past, en of de examenbundel het niveau van de leerlingen zichtbaar verhoogt. De AI vraagt dit na in de eerstvolgende evaluatie.
+
+----------------------------------------------------------------------
+AANVULLINGEN VERSIE 4.2 (6 oktober 2026, na havo 5 bedrijfseconomie, De naamloze vennootschap)
+----------------------------------------------------------------------
+INTAKE (aanvulling op DEEL 1)
+24. DE ECHTE EXAMENS: bij een examenklas vraagt de AI in de intake om de examens van de laatste drie jaar als bestand: opgaven, bijlage, uitwerkbijlage en correctievoorschrift, beide tijdvakken. Zij leest ze zelf en maakt een lijst van de opgaven over deze stof, met de vraagsoorten en de punten. Zonder die bestanden bouwt zij de lessen en trede 1 tot en met 3, en zegt zij dat trede 4 en het proefexamen wachten.
+25. DE METHODE BIJ DE LEERLING: hebben de leerlingen het aangeleverde materiaal zelf, met de uitwerkingen? Mag de les ernaar verwijzen? (Zie DEEL 15, onderdeel K.)
+26. EERDERE THEMA'S: welke thema's zijn afgesloten (balans, resultatenrekening, liquiditeitsbegroting, btw, leningen, rechtsvormen)? Die stof komt terug in de ophaalvragen, in de gemixte opgaven en in het proefexamen. Wat niet behandeld is, blijft eruit.
+
+BIJ ANDERE DELEN
+* DEEL 8 (kijkwijzer): bij een proefexamen in examenvorm heet de kijkwijzer correctievoorschrift. Elke regel is een deelscore. Een fout die doorwerkt in een volgende vraag, wordt één keer aangerekend. Voor een rekenfout gaat geen punt af, tenzij de leerling een onmogelijke uitkomst laat staan (vakspecifieke regel van het examen).
+* DEEL 8, onderdeel E (toetsnabespreking): de soort "bronfout" komt erbij voor elk vak met informatiebronnen.
+* DEEL 12 (digitale lesmodule): bij een examenklas hoort bij het lesbestand ook de examenbundel en een proefexamen in vier delen.
+* Versie 4.0, onderdeel A (oefentoets in examenvorm): geldt ongewijzigd voor mavo en voor een toets van één lesuur. Voor havo en vwo aan het eind van een thema geldt DEEL 15, onderdeel I.
+* Terugwerkende kracht (versie 3.7): voor een ander thema van bedrijfseconomie in de examenklas maakt de AI op verzoek dezelfde examenbundel achteraf.
+
+======================================================================
+AANVULLINGEN VERSIE 4.3 (6 oktober 2026, na toetsing aan Toetsrevolutie)
+----------------------------------------------------------------------
+Bron bij dit hele blok: R. Kneyber en V. Devid (red.), Toetsrevolutie: formatief handelen in de praktijk, Telos Uitgevers 2026. De paginanummers verwijzen naar dit boek. Het boek noemt drie strategieën: (1) het handelingsgerichte onderzoeksproces in vijf stappen (oriënteren en voorspellen - nadenken en produceren - interpreteren, communiceren en beslissen - geïnformeerde vervolgactie - verifiëren), (2) kwaliteitsbesef ontwikkelen en (3) feedbackprocessen organiseren (p. 13-18).
+Waar dit blok botst met oudere tekst, geldt dit blok.
+
+WAT HET KADER AL DEED (blijft zo)
+* Stap 1, voorspellen: de valkuilenlijst per hoofdstuk en intake-vraag 7.
+* Stap 2, alle leerlingen antwoorden zichtbaar en denken eerst zelf: de antwoordkanalen van DEEL 11 en de wachttijd.
+* Stap 3 en 4, beslissen en handelen: de beslisregel bij de scharniervraag en de vaste dia "Andere uitleg".
+* Kwaliteitsbesef bij REKENROUTES: de vervagende voorbeelden met self-explanation (DEEL 5, onderdeel D). Het boek noemt dit met name als de vorm van kwaliteitsbesef bij vakken met één goed antwoord (p. 190-195).
+* Wat ontbrak: stap 5 (onderdeel A), kwaliteitsbesef bij UITLEGVRAGEN (onderdeel B en C), zicht op de eigen inschatting (onderdeel D), een leseinde waar de docent iets mee kan (onderdeel E), de route van de les op papier (onderdeel F) en een plek waar feedback landt (onderdeel E en G).
+
+A. DE SPIEGELVRAAG (bij DEEL 4, fase 1 en 3; DEEL 12; DEEL 13, nr. 18)
+1. Bij elke scharniervraag bouwt de AI TWEE spiegelvragen: dezelfde denkstap, andere getallen of een andere context.
+ * Spiegelvraag 1 staat op de dia "Andere uitleg", na de uitleg.
+ * Spiegelvraag 2 is de eerste vraag van de Do Now van de volgende les, met het label "kan weg als het vorige les goed ging".
+2. Na ELKE herinstructie stelt de docent spiegelvraag 1, via hetzelfde antwoordkanaal als de scharniervraag.
+3. De docent beslist daarna zelf. 80% is een richtlijn, geen grens. Bij "net niet" gaat de les door (Lauren, de opdrachten, De Saboteur). De leerlingen die het nog niet hadden, zoekt de docent op tijdens het zelfstandig werken.
+4. Wat niet af is, komt terug: spiegelvraag 2 in de volgende les. Ging het goed, dan slaat de docent hem over.
+5. Na het overtuigen van een klasgenoot (tussen 30% en 80%) is de tweede stemming de controle. Een spiegelvraag is dan niet verplicht.
+6. Maak de spiegelvraag niet moeilijker dan de eerste vraag. Het doel is tweeledig: de docent ziet of de uitleg werkte, en de leerling merkt dat het nu wel lukt.
+7. Voorbeeld (havo, maximale winst). Scharniervraag: "GO = -0,5Q + 100, MO = -Q + 100 en MK = 20. Bij welke afzet is de winst maximaal?" met de afleider Q = 160 (GO = MK in plaats van MO = MK). Spiegelvraag 1: "GO = -2Q + 60, MO = -4Q + 60 en MK = 12. Bij welke afzet is de winst maximaal?" (goed: Q = 12; afleider GO = MK: Q = 24).
+WAAROM: "een hop is niet compleet zonder een check of de gekozen vervolgactie geholpen heeft" (p. 14). De spiegelvraag is die check en geeft de leerling een succeservaring (p. 16, 33, 52-55). Het uitgewerkte voorbeeld in het boek sluit elk controlemoment zo af (p. 141). De 80% staat ook in het boek als richtlijn, met het advies de overige leerlingen later in de les op te zoeken (p. 175).
+
+B. DRIE ANTWOORDEN (bij DEEL 6; DEEL 13, nr. 19)
+Functie: fouten leren zien, bij een les met een redeneerdoel. De vorm neemt de plek in van "twee uitwerkingen vergelijken" (versie 3.6) en telt dus niet als extra werkvorm.
+1. Iedereen schrijft eerst zijn EIGEN antwoord op het werkblad. Alleen, zonder overleg.
+2. Op het bord staan drie antwoorden op dezelfde vraag:
+ * een antwoord dat de volle punten krijgt;
+ * een antwoord dat bijna goed is (bijvoorbeeld: de tussenstap ontbreekt);
+ * een antwoord met een bekende valkuil of alleen een los begrip ("door de multiplier").
+ De volgorde wisselt. Het langste antwoord is niet altijd het beste.
+3. De klas stemt via het antwoordkanaal dat aan de beurt is: welk antwoord krijgt de volle punten?
+4. Leerlingen zeggen WAAROM. De docent zegt nog niet welk antwoord goed is. Hij schrijft twee of drie kenmerken van een goed antwoord op het bord, in de woorden van de klas en in de taal van het vak (bijvoorbeeld: "elke pijl heeft een waardoor", "de richting staat erbij: stijgt of daalt", "het antwoord eindigt bij wat de vraag vraagt").
+5. Dan pas komt de kijkwijzer ernaast. De klas legt de eigen kenmerken naast de punten van de kijkwijzer.
+6. Iedereen VERBETERT zijn eigen antwoord uit stap 1. Dit is de plek waar het gesprek landt; zonder deze stap vervalt de werkvorm.
+7. De kenmerken blijven staan: ze komen op het werkblad van de volgende lessen bij elke uitlegvraag terug, als controlelijst.
+HERKOMST VAN DE ANTWOORDEN: bij voorkeur echte antwoorden uit oude toetsen, zonder naam. Zijn die er niet, dan schrijft de AI ze. Ze krijgen dan het label "gemaakt voorbeeld" en de fouten komen uit de valkuilenlijst. De AI vraagt bij de intake of de docent oude leerlingantwoorden heeft.
+TIJD: zes tot acht minuten. In de examenklas (DEEL 15) gebruikt de AI een vraag van 2 of 3 punten uit de examenbundel, met de deelscores van het correctievoorschrift als kijkwijzer.
+NIET DOEN: het ABC-model uit het boek (accuraat, begrijpelijk, compleet; p. 86) overnemen. Dat is door een geschiedenisklas voor bronvragen gemaakt. De kracht zit in het zelf benoemen.
+WAAROM: kwaliteitsbesef groeit door voorbeelden van verschillende kwaliteit te vergelijken en erover te praten (p. 16). Het boek beschrijft deze werkvorm twee keer, voor open vragen met een beoordelingsmodel (p. 44-45 en p. 84-88), en noemt de vervolgvraag waarin de leerling het toepast "steeds essentieel" (p. 89). Een rubric of kijkwijzer zonder gesprek aan de hand van voorbeelden biedt onvoldoende houvast (p. 197-198).
+
+C. DE KIJKWIJZER (bij DEEL 7, onderdeel D en DEEL 8)
+1. De zin "Er is geen ruimte voor discussie" is vervallen. Een leerling die vindt dat zijn antwoord goed is, mag dat verdedigen met de kijkwijzer in de hand. De docent beslist. Bij een toets voor een cijfer geldt daarna de kijkwijzer.
+2. "Half antwoord = 0 punten" is vervallen. Nieuw: elke goede schakel is een punt; alleen een los begrip of een vaag antwoord is 0 punten. Dat is gelijk aan kijkwijzer 8C en aan versie 3.8 ("elke uitlegvraag van n punten vraagt ten minste n schakels").
+3. De AI controleert bij elke oefentoets of de toetsinstructie bovenaan het blad en de kijkwijzer hetzelfde zeggen.
+4. OPEN: het euroteken (zie de changelog). De AI past dit niet zelf aan.
+WAAROM: het doel van kwaliteitsbesef is een GEDEELD begrip van goed werk tussen docent en klas (p. 16). Twee regels die elkaar tegenspreken geven dat niet. En het gesprek over de criteria is volgens het boek belangrijker dan de rubric zelf (p. 197-198).
+
+D. ZEKER OF GOK (bij DEEL 11, onderdeel A en D)
+1. Bij de scharniervraag met wisbordjes en op elk exit ticket zet de leerling een teken bij zijn antwoord: ! is zeker, ? is een gok.
+2. Niet bij de pre-test (daar is gokken de bedoeling) en niet bij de vormen met houdingen (daar kan het niet).
+3. De docent bespreekt eerst de antwoorden die zeker EN fout waren: "Wie had een uitroepteken en toch B? Wat dacht je?" Daar zit de misvatting. Daarna, kort: wie had een vraagteken en toch goed?
+4. De toon is die van DEEL 10, regel 8: niemand wordt afgerekend op een teken.
+5. De route in fase 4 (Starthulp, verdieping, plus) volgt uit het ANTWOORD, niet uit het stoplicht.
+WAAROM: beginners overschatten zichzelf en merken dat niet vanzelf (p. 48). Het boek raadt aan de leerling bij zijn antwoord te laten aangeven hoe zeker hij is en dat in het gesprek te betrekken (p. 50-51). Een open vraag als "wat vind je nog moeilijk?" levert volgens het boek vaak "niks" of "alles" op (p. 35); het teken bij een echt antwoord is concreter. Vrije keuze van een route werkt slecht bij leerlingen die zichzelf nog niet kunnen inschatten (p. 171-172).
+(Het muddiest point uit versie 3.0 blijft staan. Levert het in de praktijk vooral "niks" of "alles" op, dan vervalt het ten gunste van het teken. De AI vraagt ernaar in de evaluatie.)
+
+E. HET LESEINDE EN DE FOCUSVRAAG (bij DEEL 1, intake-vraag 1; DEEL 4; DEEL 9; DEEL 11, onderdeel C)
+1. DE FOCUSVRAAG: per les één vraag die IEDERE leerling aan het einde minimaal moet kunnen beantwoorden, met het antwoord dat goed genoeg is (het focusantwoord). "Minimaal" betekent: wat nodig is om de volgende les te kunnen volgen, niet het wensniveau.
+2. De focusvraag is het exit ticket. De docent mag hem ook aan het begin van de les tonen: "deze vraag kun je straks beantwoorden".
+3. Het exit ticket: alleen, zonder overleg, op papier (de afscheurstrook), één of hoogstens twee vragen, met ! of ?. De docent zegt erbij dat het geen toets is.
+4. DE NIEUWE VASTE VOLGORDE: opdrachten en uitwerkingen -> De Saboteur (of de vorm die aan de beurt is) -> één minuut eigen werk nalezen -> exit ticket -> stoplicht per leerdoel -> terug naar de lesvraag (-> cliffhanger).
+5. Het stoplicht blijft, als snelle peiling van het gevoel. De bewijsvragen per leerdoel staan alleen nog op het werkblad. Bij tijdnood vervalt het stoplicht, niet het exit ticket.
+6. DE VOLGENDE LES opent met twee of drie antwoorden uit de exit tickets, zonder naam: een goed antwoord, een antwoord dat er net naast zit en een antwoord met een misvatting. Dat is Drie antwoorden in het klein, en het laat de klas zien dat de docent de tickets leest.
+7. In een HTML-les kan de AI de echte antwoorden niet kennen. Zij bouwt daarom op de eerste dia een vak "Uit de exit tickets van vorige les" waar de docent de antwoorden voorleest of opschrijft, met ernaast het focusantwoord achter een knop.
+WAAROM: het oude leseinde haalde op vijf manieren informatie op (exit ticket, muddiest point, Saboteur, stoplicht, bewijsvragen) op een moment dat de docent er niets meer mee kon. Het boek noemt precies dat de twee meest voorkomende valkuilen: te veel informatie ineens, en informatie die er niet toe doet omdat de les gewoon verdergaat (p. 13). De focusvraag met focusantwoord, het individuele ticket en het terugkomen met drie antwoorden staan in het boek (p. 57-58 en p. 126-129). Feedback is pas af als er een landingsplek is: een concrete actie van de leerling (p. 17, 209); vandaar de minuut eigen werk na De Saboteur.
+
+F. DE MINI-DIRK IN DE LESVERDELING (bij DEEL 1; DEEL 4, fase 1)
+1. De tabel met de lesverdeling krijgt per les drie kolommen: NODIG VAN EERDER | NIEUW VANDAAG | FOCUSVRAAG. Dat is de didactische miniroutekaart van de les.
+2. De AI vult de tabel als eerste versie in en markeert per les de stap waar het naar verwachting misgaat (uit de valkuilenlijst en uit de correctievoorschriften). De docent verbetert: hij weet uit ervaring waar deze klas vastloopt.
+3. De scharniervraag van de les gaat over DIE stap, niet over een willekeurig onderdeel.
+4. Eén vraag van de Do Now controleert de kennis uit de kolom "nodig van eerder". Er ligt één dia klaar om die kennis te herstellen (label: "kan weg als de voorkennis er is").
+5. Voorbeeld (havo, maximale winst):
+ nodig van eerder: een vergelijking met één onbekende oplossen | het verschil tussen GO en MO | TK = TVK + TCK
+ nieuw vandaag: MO = MK geeft de afzet | de prijs volgt uit de GO-lijn | TW = TO - TK
+ focusvraag: "GO = -Q + 80, MO = -2Q + 80, TK = 20Q + 400, MK = 20. Bereken de maximale winst." (focusantwoord: Q = 30, P = 50, TW = 500, met alle drie de stappen)
+ stap waar het misgaat: de prijs aflezen bij MO = MK in plaats van op de GO-lijn -> daar staat de scharniervraag.
+6. Voor een heel hoofdstuk hoeft geen aparte routekaart: de kapstok (DEEL 4, fase 2) en de lesverdeling doen dat werk. De AI meldt wel bij de lesverdeling welke twee of drie lessen het knelpunt van het hoofdstuk zijn.
+WAAROM: de miniroutekaart laat zien waar de opbouw kan haperen; "een veelgemaakte fout is om alleen te controleren op de nieuwe lesstof" (p. 138-140). Voorwaardelijke kennis controleer je vóór de uitleg, met de reparatie klaar (p. 27). Een routekaart helpt bepalen WAAR een controlemoment nodig is, in plaats van overal even vaak (p. 132, 134-135).
+
+G. NA DE TOETS EN THUIS (bij DEEL 8, onderdeel E; DEEL 15, onderdeel B en I)
+1. TOETSNABESPREKING: na het typeren van de fouten maakt de leerling in dezelfde les twee spiegelopgaven uit het bakje waar hij de meeste punten verloor. De AI levert bij elke oefentoets per bakje twee spiegelopgaven met uitwerking.
+2. NAKIJKBLAD: de steun in het nakijken bouwt af, net als de steun in de opgaven.
+ * Trede 1 en 2 (en elke eerste les van een nieuwe route): het nakijkblad toont de stappen.
+ * Trede 3 en 4: de voorkant toont alleen de eindantwoorden, door elkaar en zonder opgavenummer. Staat het eigen antwoord er niet bij, dan zoekt de leerling eerst zelf waar het misging. De stappen staan op de achterkant.
+3. PROEFEXAMEN (DEEL 15, onderdeel I): de regel van punt 1 geldt ook hier, met de bronfout als vijfde bakje.
+WAAROM: feedback moet de leerling aan het denken zetten vóórdat hij er iets mee doet, en eindigen in een concrete actie (p. 17, 168, 209). Naarmate de leerling verder is, hoort de feedback minder voor te zeggen: eerst concrete aanwijzingen, later zelf de fout zoeken, tot en met "het juiste antwoord bieden zonder te zeggen welk antwoord waarbij hoort" (p. 206-208). Repareren wat niet goed was in plaats van alleen terugkijken: p. 216.
+KANTTEKENING: het boek zegt zelf dat er geen onderzoek is dat precies aangeeft welke feedbackvorm bij welk moment past (p. 204). De volgorde in punt 2 is dus beredeneerd, niet bewezen.
+
+H. WAT NIET IS VERANDERD (besluit van de docent, 6 oktober 2026)
+* De Saboteur blijft, in de beurtregel van versie 3.6. Het boek rekent "zoek zelf de fout" tot de feedback voor gevorderden (p. 204, 208); omdat de verstopte fout in de les al als valkuil is benoemd, vindt de docent de vorm ook bij nieuwe stof passend.
+* De beurtregel van versie 3.6 (de vorm wisselt per les) blijft. Het boek pleit voor vaste momenten en een vaste manier (p. 167, 186). Vast blijven daarom: het moment van elke stap, de afteltelling, "eerst alleen, dan pas kijken", en het leseinde van onderdeel E.
+* Leg het uit aan Lauren blijft ongewijzigd.
+* De regel van vier blijft.
+
+I. BRONNEN EN VOORBEHOUD
+* Alle paginanummers in dit blok zijn op 6 oktober 2026 nagelopen in de tekst van het boek zelf (p. 9 tot en met 230; de eindnoten zijn niet gelezen).
+* Toetsrevolutie is een bundel praktijkbijdragen van verschillende auteurs. De bijdragen verwijzen naar onderzoek, maar zijn zelf geen onderzoek. Wil je een onderdeel verantwoorden richting sectie, schoolleiding of inspectie, citeer dan het boek met de pagina en zoek voor de sterkste claims de primaire bron in de eindnoten op.
+* Gebruikte bijdragen: Formatief handelen in het kort (p. 12-20); Acht beweegredenen (p. 26-36); Formatief handelen met open vragen (p. 43-47); Zelfregulerend leren ondersteunen (p. 48-51); Zes tips voor spiegelvragen (p. 52-55); Acht tips voor exit tickets (p. 56-59); Formatief handelen met open bronvragen (p. 83-89); Leerdoelen concreter maken met focusvragen (p. 126-129); De didactische routekaart (p. 130-137); De didactische miniroutekaart (p. 138-143); Over rollenpatronen en ambitieuze verwachtingen (p. 165-169); Afstemmen werkt (p. 170-176); Klassenmanagement en formatief handelen (p. 177-187); Kwaliteitsbesef bij de bètavakken (p. 190-195); Rubrics ontwerpen en gebruiken (p. 196-202); De juiste feedbackvorm organiseren (p. 203-210); Feedback op het labjournaal (p. 211-217).
+* TERUGWERKENDE KRACHT (versie 3.7): onderdeel A, E en F raken de inhoud van bestaande hoofdstukken. De AI loopt op verzoek van de docent de hoofdstukken na die al af zijn en meldt per les wat ontbreekt: de focusvraag, de twee spiegelvragen, de afscheurstrook en de nieuwe volgorde aan het leseinde.
+* EVALUEREN: na twee weken lesgeven vraagt de AI per onderdeel: werkte het, hoeveel tijd kostte het, en moet het blijven

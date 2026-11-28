@@ -1,0 +1,32 @@
+EXAMENANALYSE - STATISTIEK CENTRALE EXAMENS HAVO BECO
+Automatisch berekend uit de lokale teksten van de CvTE-examens (opgaven + correctievoorschriften).
+Gebruik: als referentie voor toetsopbouw (aantal vragen, puntenverdeling, vraagtypen/signaalwoorden, bronnengebruik).
+
+PER EXAMEN (jaar/tijdvak: vragen | punten | 1p/2p/3p/4p+)
+- 2023 tv1: 29 vragen | 57 p | 6/18/4/1
+- 2023 tv2: 30 vragen | 62 p | 9/13/5/3
+- 2024 tv1: 30 vragen | 54 p | 12/13/3/2
+- 2024 tv2: 30 vragen | 57 p | 11/15/2/2
+- 2025 tv1: 30 vragen | 58 p | 10/15/3/2
+- 2025 tv2: 29 vragen | 58 p | 8/14/6/1
+- 2026 tv1: 30 vragen | 58 p | 8/18/3/1
+- 2026 tv2: 28 vragen | 58 p | 9/13/3/3
+
+GEMIDDELD OVER 8 EXAMENS
+- vragen per examen: 29.5
+- punten per examen: 57.8
+- gemiddeld punten per vraag: 1.96
+- puntenverdeling vragen: 1p 31%, 2p 50%, 3p 12%, 4+p 6%
+
+SIGNAALWOORDEN (begin van de vraag, % van alle vragen; overig = o.a. meerkeuze en vragen die anders beginnen)
+- bereken: 32%
+- noem: 22%
+- leg uit: 15%
+- geef: 10%
+- toon aan: 9%
+- welk: 2%
+- laat zien: 1%
+- kies: 0%
+- licht toe: 0%
+- bepaal: 0%
+- overig: 8%

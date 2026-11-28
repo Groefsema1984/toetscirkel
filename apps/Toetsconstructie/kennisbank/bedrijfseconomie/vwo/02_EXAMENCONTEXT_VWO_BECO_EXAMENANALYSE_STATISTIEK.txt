@@ -1,0 +1,34 @@
+EXAMENANALYSE - STATISTIEK CENTRALE EXAMENS VWO BECO
+Automatisch berekend uit de lokale teksten van de CvTE-examens (opgaven + correctievoorschriften).
+Gebruik: als referentie voor toetsopbouw (aantal vragen, puntenverdeling, vraagtypen/signaalwoorden, bronnengebruik).
+
+PER EXAMEN (jaar/tijdvak: vragen | punten | 1p/2p/3p/4p+)
+- 2021 tv1: 31 vragen | 72 p | 7/16/2/6
+- 2021 tv2: 29 vragen | 60 p | 7/15/4/3
+- 2021 tv3: 30 vragen | 68 p | 4/19/6/1
+- 2023 tv1: 30 vragen | 61 p | 8/17/3/2
+- 2023 tv2: 32 vragen | 67 p | 7/19/4/2
+- 2024 tv1: 31 vragen | 67 p | 7/18/1/5
+- 2024 tv2: 32 vragen | 63 p | 8/18/5/1
+- 2025 tv1: 30 vragen | 63 p | 7/18/1/4
+- 2025 tv2: 30 vragen | 63 p | 5/21/1/3
+- 2026 tv1: 29 vragen | 61 p | 6/16/5/2
+- 2026 tv2: 29 vragen | 58 p | 9/13/5/2
+
+GEMIDDELD OVER 11 EXAMENS
+- vragen per examen: 30.3
+- punten per examen: 63.9
+- gemiddeld punten per vraag: 2.11
+- puntenverdeling vragen: 1p 23%, 2p 57%, 3p 11%, 4+p 9%
+
+SIGNAALWOORDEN (begin van de vraag, % van alle vragen; overig = o.a. meerkeuze en vragen die anders beginnen)
+- bereken: 37%
+- leg uit: 16%
+- noem: 13%
+- geef: 9%
+- toon aan: 5%
+- welk: 2%
+- verklaar: 1%
+- licht toe: 0%
+- schrijf: 0%
+- overig: 16%

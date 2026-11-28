@@ -1,0 +1,44 @@
+EXAMENANALYSE - STATISTIEK CENTRALE EXAMENS VWO ECO
+Automatisch berekend uit de lokale teksten van de CvTE-examens (opgaven + correctievoorschriften).
+Gebruik: als referentie voor toetsopbouw (aantal vragen, puntenverdeling, vraagtypen/signaalwoorden, bronnengebruik).
+
+PER EXAMEN (jaar/tijdvak: vragen | punten | 1p/2p/3p/4p+)
+- 2018 tv1: 32 vragen | 49 p | 11/19/2/0
+- 2018 tv2: 30 vragen | 57 p | 3/27/0/0
+- 2019 tv1: 29 vragen | 59 p | 5/19/4/1
+- 2019 tv2: 27 vragen | 57 p | 3/18/6/0
+- 2021 tv1: 29 vragen | 60 p | 3/22/3/1
+- 2021 tv2: 28 vragen | 60 p | 2/21/4/1
+- 2021 tv3: 29 vragen | 58 p | 1/27/1/0
+- 2022 tv1: 29 vragen | 61 p | 1/24/4/0
+- 2022 tv2: 29 vragen | 60 p | 1/25/3/0
+- 2022 tv3: 30 vragen | 60 p | 4/22/4/0
+- 2023 tv1: 29 vragen | 60 p | 2/23/4/0
+- 2023 tv2: 29 vragen | 58 p | 3/23/3/0
+- 2024 tv1: 29 vragen | 59 p | 3/23/2/1
+- 2024 tv2: 29 vragen | 59 p | 4/20/5/0
+- 2025 tv1: 29 vragen | 59 p | 2/25/1/1
+- 2025 tv2: 29 vragen | 59 p | 2/24/3/0
+- 2026 tv1: 29 vragen | 59 p | 3/22/4/0
+- 2026 tv2: 29 vragen | 60 p | 4/19/6/0
+
+GEMIDDELD OVER 18 EXAMENS
+- vragen per examen: 29.1
+- punten per examen: 58.6
+- gemiddeld punten per vraag: 2.01
+- puntenverdeling vragen: 1p 11%, 2p 77%, 3p 11%, 4+p 1%
+
+SIGNAALWOORDEN (begin van de vraag, % van alle vragen; overig = o.a. meerkeuze en vragen die anders beginnen)
+- leg uit: 48%
+- bereken: 15%
+- verklaar: 10%
+- geef: 5%
+- toon aan: 5%
+- noem: 2%
+- laat zien: 1%
+- bepaal: 1%
+- onderbouw: 1%
+- licht toe: 1%
+- schrijf: 0%
+- beschrijf: 0%
+- overig: 11%
