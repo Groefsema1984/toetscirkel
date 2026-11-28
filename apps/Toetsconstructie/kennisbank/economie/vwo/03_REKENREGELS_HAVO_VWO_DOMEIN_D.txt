@@ -1,0 +1,114 @@
+CHANGELOG
+5 oktober 2026, eerste versie (na de lessenreeks havo 4 en vwo 4, H3 Producentengedrag)
+* Nieuw bestand. Status: CONCEPT. De stappenplannen in DEEL 3 zijn op 5 oktober 2026 door de docent vastgesteld. De overige keuzes zijn gemaakt door de AI bij het bouwen van H3 en zijn nog niet vastgesteld.
+
+BRONBESTAND: 03_REKENREGELS_HAVO_VWO_DOMEIN_D
+FUNCTIE: de vaste schrijfwijze voor berekeningen, stappenplannen, grafieken en redeneringen bij domein D (Markt), onderdeel producentengedrag, voor havo en vwo.
+INTEGRATIE: gebruik samen met 01_KADER_VWO_DOMEIN_D_ECONOMIE_INTEGRAAL_H3_PRODUCENTENGEDRAG (inhoud en begrippen), 00_CONSTRUCTIE_EISEN_HTML (twaalfde update: niveauknop) en 04_DIDACTIEK_MASTER versie 4.1.
+BRON VAN DE INHOUD: syllabus economie havo, centraal examen 2027, domein D (D2, D4, D5, D7, D8.6); syllabus economie vwo, centraal examen 2026, domein D (D1.10 tot en met D1.21, D2.1, D2.2, D3.2, D3.3); methode Economie Integraal, hoofdstuk 3. Controleer of de syllabus voor het eigen examenjaar gelijk is.
+
+[DEEL 1: ALGEMENE SCHRIJFWIJZE]
+1. Een berekening heeft drie regels: formule of voorwaarde, berekening, antwoord met eenheid. Alleen een antwoord levert geen punten op.
+2. Bedragen: euroteken, spatie, twee decimalen, punt bij duizendtallen (€ 4.200,00). Rond pas af in het eindantwoord.
+3. Hoeveelheden: hele getallen met de eenheid erbij (600 porties, 200 kilo). Een break-evenafzet rond je altijd naar BOVEN af.
+4. In een functie staan geen eurotekens en geen eenheden: P = 10 - 0,005Q. In de regel waarin je een bedrag uitrekent, staat het euroteken er wel: P = 10 - 0,005 x 600 = € 7,00.
+5. Een coëfficiënt krijgt geen overbodige nullen (0,01Q, niet 0,010Q) en een coëfficiënt van 1 schrijf je niet (Q, niet 1Q).
+6. Een negatief resultaat: het minteken vóór het euroteken, met het woord erbij: - € 250,00: een verlies.
+7. Symbolen en afkortingen zoals in de syllabus: Q (afzet, productie), P (prijs), TO, GO, MO, TK, TCK, TVK, GTK, GVK, GCK, MK, TW, BEA, BEO, Qa, Qv, PS, CS. Een afgeleide schrijf je met een accent: MO = TO'.
+8. Delen: op het bord een verticale breuk; op papier mag het deelteken ( : ). Geen schuine streep.
+9. Percentages (btw, marktaandeel): één decimaal, ook als die nul is (20,0%).
+10. De omzet reken je exclusief btw. Van inclusief naar exclusief: delen door 109 of 121, daarna keer 100. Nooit keer 0,91 of keer 0,79.
+
+[DEEL 2: FORMULES]
+A. Kosten (§ 3.1)
+   TK = TCK + TVK. Bij proportioneel variabele kosten: TVK = GVK x Q.
+   GTK = TK : Q · GVK = TVK : Q · GCK = TCK : Q · GTK = GVK + GCK.
+   MK = ΔTK : ΔQ (tabel). Vwo: MK = TK'.
+   Constante kosten heten ook capaciteitskosten. Proportioneel: MK constant. Degressief: MK daalt. Progressief: MK stijgt.
+B. Opbrengsten (§ 3.1)
+   TO = P x Q · GO = TO : Q = P · MO = ΔTO : ΔQ. Vwo: MO = TO'.
+   Prijsnemer (hoeveelheidsaanpasser): GO = MO = P. Prijszetter: de MO-lijn begint in hetzelfde punt als de GO-lijn en daalt twee keer zo snel.
+   Marktaandeel = eigen afzet : totale afzet x 100%.
+C. Break-even (§ 3.2)
+   BEA = TCK : (P - GVK). P - GVK is de dekkingsbijdrage. BEO = BEA x P.
+   Vwo: ook via TO = TK of GO = GTK. Bij een prijszetter geeft TO = TK een vierkantsvergelijking met twee break-evenpunten.
+   TW = TO - TK. Gewenste winst: afzet = (TCK + gewenste winst) : (P - GVK).
+D. Doelstellingen (§ 3.3)
+   Maximale winst: MO = MK. Maximale omzet: MO = 0. Kostendekkend: TO = TK (ook: GO = GTK). Continuïteit: op lange termijn zijn alle kosten gedekt.
+   Marginale winst = MO - MK. Bij MO = MK is de marginale winst nul.
+E. Prijsnemer (§ 3.3)
+   Maximale winst bij P = MK. Winst in de grafiek: (P - GTK) x Q.
+   Vwo: break-evenprijs bij MK = GTK; sluitingspunt bij MK = MO = GVK.
+   Korte termijn: doorgaan met verlies is verstandig zolang het verlies kleiner is dan de kosten die bij stoppen doorlopen.
+F. Aanbod en surplus (§ 3.4)
+   Collectief aanbod = de optelsom van de hoeveelheden van alle aanbieders bij dezelfde prijs. Bij n gelijke aanbieders: Qa = n x (individuele Qa).
+   Vwo: de individuele aanbodlijn van een prijsnemer is zijn MK-lijn vanaf het sluitingspunt: zet P = MK en maak Q vrij.
+   Surplus van één aanbieder = marktprijs - verkoopbereidheid (bodemprijs). Wie een bodemprijs boven de marktprijs heeft, verkoopt niet en telt mee met € 0,00.
+   Vwo, met lineaire lijnen: PS = ½ x (P - laagste aanbodprijs) x Q · CS = ½ x (hoogste vraagprijs - P) x Q · totaal surplus = PS + CS.
+   Havo: surplus alleen aanwijzen in de grafiek en verbaal verklaren.
+
+[DEEL 3: DE VASTE STAPPENPLANNEN] (vastgesteld door de docent, 5 oktober 2026)
+Deze plannen staan in elke les, op elk thuisblad en in de kijkwijzer in dezelfde woorden. Elke stap is bij een toetsvraag één punt.
+A. HAVO, maximale winst met gegeven formules, drie stappen:
+   1. MO = MK geeft Q.
+   2. Q invullen: TO en TK. (Bij een prijszetter eerst P via de prijsafzetlijn.)
+   3. TW = TO - TK.
+   Voorbeeld: MO = 10 - 0,01Q · MK = 4 · P = 10 - 0,005Q · TK = 4Q + 1.000.
+   Stap 1: 10 - 0,01Q = 4, dus Q = 600. Stap 2: P = € 7,00; TO = € 4.200,00; TK = € 3.400,00. Stap 3: TW = € 800,00.
+B. VWO, maximale winst, zes stappen (de vwo-leerling leidt de functies zelf af):
+   1. MO = TO' en MK = TK'.   2. MO = MK geeft Q.   3. P via de GO-lijn.   4. TO = P x Q.   5. TK berekenen.   6. TW = TO - TK.
+   Staat de vraag als Qv = aP + b, dan is er een stap 0: maak eerst P vrij.
+   Bij een prijsnemer is stap 3 geen rekenwerk: de marktprijs is gegeven en MO = P.
+C. HET BOEK, aflezen in de grafiek, zes stappen:
+   1. MO = MK.   2. Q aflezen of berekenen.   3. P via de GO-lijn.   4. TO = P x Q.   5. TK = GTK x Q.   6. TW = TO - TK.
+   In de grafiek: eerst recht omlaag naar de Q-as, dan recht omhoog naar de GO-lijn.
+D. LET OP: de syllabus havo noemt de marginale benadering (D7.4) en het producentensurplus (D7.10) "alleen verbaal en grafisch, niet rekenkundig". Plan A gaat op verzoek van de docent verder dan het centraal examen eist.
+
+[DEEL 4: GRAFIEKEN]
+1. Assen: horizontaal Q met de eenheid, verticaal € (of € per eenheid). Bij getallen in de les staan er getallen op de assen.
+2. Vaste kleuren: opbrengstlijnen (TO, GO, MO, vraag) blauw; kostenlijnen (TK, MK, aanbod) oranje; GTK grijs; winstvlak groen, verliesvlak rood.
+3. Elke lijn draagt zijn naam op de lijn. Bij een verschuiving: aanbod₀ gestreept, aanbod₁ doorgetrokken.
+4. Het winstvlak bij maximale winst is de rechthoek tussen de prijs en de GTK, van 0 tot Q.
+5. Het producentensurplus ligt onder de prijslijn en boven de aanbodlijn; het consumentensurplus boven de prijslijn en onder de vraaglijn. Beide lopen tot de evenwichtshoeveelheid.
+6. Een verschuiving LANGS de lijn komt alleen door de eigen prijs. Elke andere oorzaak verschuift de lijn zelf. "Naar links" betekent: bij elke prijs minder aanbod.
+
+[DEEL 5: REDENEREN]
+1. Een uitleg van twee punten heeft drie schakels: oorzaak, tussenstap, gevolg. De tussenstap noemt de grootheid die verandert (dekkingsbijdrage, MK, aantal aanbieders).
+2. De vijf aanbodfactoren naast de prijs: technologie, factorprijzen, het aantal aanbieders, verwachtingen en overige factoren (zoals het weer).
+3. Een verandering van de CONSTANTE kosten verandert MK niet. De afzet en de prijs bij maximale winst blijven gelijk; alleen de winst verandert.
+4. Het producentensurplus is geen winst: de constante kosten zijn er nog niet af.
+
+[DEEL 6: VALKUILENLIJST VOOR DE SABOTEUR]
+* 3.1 De constante kosten vergeten in TK (alleen GVK x Q).
+* 3.1 GTK en MK verwisselen: het gemiddelde geven waar het extra stuk gevraagd wordt.
+* 3.1 De omzet berekenen met de prijs inclusief btw. Of: terugrekenen met keer 0,91.
+* 3.2 Delen door P in plaats van door P - GVK.
+* 3.2 De break-evenafzet naar beneden afronden.
+* 3.2 Zeggen dat een bedrijf met verlies altijd meteen moet stoppen.
+* 3.3 De prijs aflezen op de MO-lijn in plaats van op de GO-lijn.
+* 3.3 Maximale winst en maximale omzet verwisselen (Q bij MO = 0 geven).
+* 3.3 Het kwadraat vergeten bij TK = aQ² + bQ + c.
+* 3.3 Bij een prijsnemer een prijs boven de marktprijs "kiezen".
+* 3.3 (vwo) Bij het afleiden van MO de factor 2 vergeten.
+* 3.4 Langs de lijn en van de lijn verwisselen.
+* 3.4 De prijzen optellen in plaats van de hoeveelheden bij de collectieve aanbodlijn.
+* 3.4 Een aanbieder met een bodemprijs boven de marktprijs meetellen met een negatief surplus.
+* 3.4 (vwo) De factor ½ vergeten bij het surplus.
+
+[DEEL 7: DE VASTE BEDRIJVEN VAN H3] (verzonnen; staan op één plek in de code)
+A. De kibbelingkraam van Noor, prijszetter, per week: TCK € 1.000,00 · GVK € 4,00 · huidige prijs € 6,50 · prijsafzetlijn P = 10 - 0,005Q.
+   Afzet bij € 6,50: 700 porties, winst € 750,00. BEA 400, BEO € 2.600,00. Maximale winst: Q = 600, P = € 7,00, TW = € 800,00. Break-evenpunten als prijszetter: 200 en 1.000. Maximale omzet: Q = 1.000, P = € 5,00.
+B. Oom Kees, prijsnemer op de afslag, per dag: TK = 0,02Q² + 2Q + 200 · MK = 0,04Q + 2 · marktprijs € 10,00.
+   Q = 200, TO € 2.000,00, TK € 1.400,00, TW € 600,00. Break-evenprijs € 6,00 (Q = 100). Individueel aanbod Qa = 25P - 50; veertig boten: Qa = 1.000P - 2.000.
+C. De markt voor schol: Qa = 1.000P - 2.000 en Qv = -1.000P + 18.000. Evenwicht P = € 10,00 en Q = 8.000. PS = € 32.000,00, CS = € 32.000,00.
+   Na een kostenstijging van € 2,00 per kilo: Qa = 1.000P - 4.000, P = € 11,00, Q = 7.000, PS = € 24.500,00.
+D. De twintig kaartjes van de verkopersveiling: 1 · 1,5 · 1,5 · 2 · 2 · 2 · 2,5 · 2,5 · 3 · 3 · 3 · 3,5 · 3,5 · 4 · 4 · 4,5 · 5 · 5,5 · 6 · 7. Bij € 3,00: 11 verkopers en € 9,00 surplus. Bij € 4,00: 15 verkopers en € 21,00 surplus.
+
+[DEEL 8: OPEN PUNTEN VOOR EEN VOLGENDE VERSIE VAN H3]
+1. Het sluitingspunt van oom Kees ligt op Q = 0 (P = € 2,00), omdat zijn MK-lijn recht is. De leerling ziet geen snijpunt van MK en GVK. Beter: een kostenfunctie met een GVK-lijn die eerst daalt en dan stijgt.
+2. Bij Noor vallen maximale omzet en het tweede break-evenpunt samen op 1.000 porties. Dat staat op de dia als toeval, maar een bedrijf waar die twee punten uit elkaar liggen is duidelijker.
+3. De docent stelt vast: mag havo bij de toets het surplus berekenen, of blijft het bij aanwijzen en verklaren (zoals nu)?
+4. De eindtermcodes in de lessen volgen de syllabus havo 2027 en vwo 2026.
+
+[DEEL 9: CONTROLE DOOR DE AI]
+Elke uitkomst in een les, werkblad of toets wordt voor oplevering nagerekend. De uitwerkingen op de werkbladen komen uit rekenhulpen in de code; de AI leest ze na op nette getallen (DEEL 1, regel 5). Alle bedrijven, personen en bedragen zijn fictief en worden zo gelabeld, behalve actualiteit met bron en datum.
