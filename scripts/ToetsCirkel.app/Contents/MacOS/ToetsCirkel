@@ -1,0 +1,12 @@
+#!/bin/bash
+# Dock-icoon voor ToetsCirkel.
+# Draait ToetsCirkel al? Dan alleen de pagina openen.
+# Anders: 'Start ToetsCirkel.command' in Terminal starten. Dat script opent de pagina zelf zodra alles klaar is.
+# Sleep dit icoon (ToetsCirkel.app in de map scripts) naar je Dock.
+ADRES="http://127.0.0.1:5050"
+HIER="$(cd "$(dirname "$0")/../../.." && pwd)"
+if /usr/bin/curl -s -o /dev/null --max-time 2 "$ADRES/api/toetscirkel"; then
+  /usr/bin/open "$ADRES"
+else
+  /usr/bin/open -a Terminal "$HIER/Start ToetsCirkel.command"
+fi

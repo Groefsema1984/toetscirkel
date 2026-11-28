@@ -7,7 +7,8 @@ Het plan staat in het document *ToetsCirkel: architectuur- en migratieplan*. Dez
 
 ## Starten
 
-Dubbelklik `scripts/Start ToetsCirkel.command`. De browser opent op http://127.0.0.1:5050 met één menu:
+Dubbelklik `scripts/Start ToetsCirkel.command`, of sleep `scripts/ToetsCirkel.app` naar je Dock en klik daarop.
+Het icoon opent de pagina als ToetsCirkel al draait, en start het anders eerst in Terminal. De browser opent op http://127.0.0.1:5050 met één menu:
 
 | Adres | Onderdeel |
 |---|---|
