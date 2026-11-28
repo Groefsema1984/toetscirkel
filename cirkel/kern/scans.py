@@ -120,8 +120,14 @@ def vak(tekst: str) -> str:
     return ""
 
 
+def oef_code(tekst: str) -> str:
+    """De code van een oefentoets uit de Oefentool, bijvoorbeeld OEF3A."""
+    m = re.search(r"(?<![A-Za-z0-9])OEF\s*(\d{1,4})\s*([A-Z])(?![A-Za-z0-9])", tekst or "", re.I)
+    return f"OEF{m.group(1)}{m.group(2).upper()}" if m else ""
+
+
 def hints(tekst: str) -> dict:
-    return {"at": at_code(tekst), "klas": klascode(tekst), "versie": versie(tekst), "vak": vak(tekst),
+    return {"at": at_code(tekst) or oef_code(tekst), "klas": klascode(tekst), "versie": versie(tekst), "vak": vak(tekst),
             "tweefasen": None if "tweefasen" not in (tekst or "").lower() else not re.search(r"geen[\s_-]*tweefasen", tekst, re.I),
             "oe": bool(re.search(r"(^|_)OE(_|$)", tekst or ""))}
 
@@ -180,6 +186,8 @@ class Toets:
     extra: dict = field(default_factory=dict)
 
     def toets_id(self, tweefasen: bool | None = None) -> str:
+        if self.extra.get("toets_id"):               # oefentoets uit de Oefentool: de naam ligt daar al vast
+            return self.extra["toets_id"]
         code = re.sub(r"[^A-Za-z0-9.\-]", "", self.at or self.project)[:30] or "Toets"
         tf = (self.klas in TWEEFASEN_STANDAARD) if tweefasen is None else tweefasen
         uit = f"{code}_{'OE' if self.oe else 'SE'}_{self.klas}_{self.vak}"
@@ -222,6 +230,35 @@ def gebouwde_toetsen(toetsen_map: Path) -> list[Toets]:
             t.versies_in_project = len(per_versie)
         uit += per_versie
     return uit
+
+
+def oefen_toetsen(opdrachten_map: Path | None) -> list[Toets]:
+    """Fase 5: de oefentoetsen die de Oefentool maakte, één per groep, met code OEF{nr}{letter}. Ze worden net zo herkend
+    als gebouwde toetsen (code in de bestandsnaam of op de scan, of een scanvoorblad)."""
+    uit = []
+    for oj in sorted(opdrachten_map.glob("*/opdracht.json")) if opdrachten_map and opdrachten_map.is_dir() else []:
+        try:
+            o = json.loads(oj.read_text(encoding="utf-8"))
+        except (OSError, ValueError):
+            continue
+        for ex in (o.get("uitvoer") or {}).get("oefenexamens") or []:
+            cv = next((oj.parent / b for b in ex.get("bestanden", []) if b.endswith("_correctievoorschrift.docx")), None)
+            delen = str(ex.get("toets_id", "")).split("_")          # OEF3A_OE_5H_Economie[_tweefasen]
+            if cv is None or not cv.exists() or len(delen) < 4 or not ex.get("code"):
+                continue
+            try:
+                gemaakt = date.fromisoformat(str(o.get("gemaakt", ""))[:10])
+            except ValueError:
+                gemaakt = None
+            uit.append(Toets(project=ex["code"], naam=f"Oefentoets {ex['code']} ({ex.get('groep', '')})", vak=delen[3],
+                             niveau=o.get("niveau", ""), klas=delen[2], at=ex["code"], versie="", cv=cv, datum=gemaakt,
+                             minuten=ex.get("minuten"), oe=True, extra={"oid": o.get("id", oj.parent.name),
+                                                                         "toets_id": ex["toets_id"]}))
+    return uit
+
+
+def alle_toetsen(toetsen_map: Path, opdrachten_map: Path | None = None) -> list[Toets]:
+    return gebouwde_toetsen(toetsen_map) + oefen_toetsen(opdrachten_map)
 
 
 # ------------------------------------------------------------------------------------------ herkennen

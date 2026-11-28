@@ -167,7 +167,8 @@ def maak_portaal(status: dict, kern: dict | None = None) -> Flask:
         from .kern import scans
         _sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
         import paden
-        toetsen = scans.gebouwde_toetsen(paden.TOETSCONSTRUCTIE / "toetsen")
+        inst = _sys.modules.get("oefentool.instellingen")
+        toetsen = scans.alle_toetsen(paden.TOETSCONSTRUCTIE / "toetsen", getattr(inst, "OPDRACHTEN", None))
         sleutel = lambda t: f"{t.project}|{t.versie}"  # noqa: E731
         keuze = request.args.get("t", "")
         try:
