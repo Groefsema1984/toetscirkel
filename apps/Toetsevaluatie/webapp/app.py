@@ -908,6 +908,27 @@ def leerdoelen_pagina():
         aantal_vragen=len(alle), register_leeg=not register.register(vak, sector))
 
 
+@app.get("/leerlingen")
+def leerlingen_pagina():
+    """Overzicht per leerling van de leerdoelen over alle toetsen heen (beheerst, bijna, nog niet)."""
+    toets_ids = [t["toets_id"] for t in database.toetsen() if t["aantal"]]
+    profiel = leerprofiel.profielen(leerprofiel.rijen(toets_ids))
+    if not profiel:
+        return render_template("leeg.html", titel="Leerlingen",
+                               tekst="Er staan nog geen definitieve scores in de database.")
+    for lid, p in profiel.items():
+        laatste = max((m for d in p["leerdoelen"] for m in d["metingen"]),
+                      key=lambda m: m["datum"] or "", default=None)
+        p["naam"] = (rapport.naam_van(laatste["toets_id"], lid) if laatste else "") or lid
+    klassen = sorted({p["klas"] for p in profiel.values() if p["klas"]})
+    klas = request.args.get("klas") or (klassen[0] if klassen else "")
+    lid = request.args.get("leerling", "")
+    lijst = sorted((p for p in profiel.values() if not klas or p["klas"] == klas),
+                   key=lambda p: p["naam"].lower())
+    return render_template("leerlingen.html", klassen=klassen, klas=klas, lijst=lijst,
+                           gekozen=profiel.get(lid))
+
+
 @app.post("/api/register/bijwerken")
 def api_register_bijwerken():
     d = request.get_json(silent=True) or {}
