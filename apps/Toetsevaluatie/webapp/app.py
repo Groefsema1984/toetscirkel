@@ -952,6 +952,20 @@ def leerlingen_pagina():
                    key=lambda p: p["naam"].lower())
     return render_template("leerlingen.html", klassen=klassen, klas=klas, lijst=lijst,
                            gekozen=profiel.get(lid))
+@app.get("/vraagkwaliteit")
+def vraagkwaliteit():
+    """Alle vragen met een kwaliteitssignaal (P-waarde, Rir), per toets."""
+    import itemkwaliteit as kwaliteit
+    stats = []
+    for t in database.toetsen():
+        if t["aantal"]:
+            stat = rapport.statistiek_voor(t["toets_id"])
+            if stat:
+                stats.append((t, stat))
+    if not stats:
+        return render_template("leeg.html", titel="Vraagkwaliteit",
+                               tekst="Er staan nog geen definitieve scores in de database.")
+    return render_template("vraagkwaliteit.html", o=kwaliteit.overzicht(stats), k=kwaliteit)
 
 
 @app.post("/api/register/bijwerken")
