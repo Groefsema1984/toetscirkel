@@ -96,6 +96,18 @@ def _scanblok(kern: dict) -> str:
             n = w["open"].get("totaal", 0)
             regels.append(f'<div><b>Wacht op jou:</b> {tid}, {n} punt{"en" if n != 1 else ""} om te beslissen. '
                           f'<a href="/evalueren/review?toets={tid}">Naar valideren</a></div>')
+    try:
+        plannen = wacht.oefenplannen_klaar() if wacht else []
+    except Exception:  # noqa: BLE001
+        plannen = []
+    for p in plannen:
+        oid, tid = escape(p["oid"]), escape(p["toets_id"])
+        if p["status"] == "plan_fout":
+            regels.append(f'<div class="status fout">● Oefenplan {tid} niet gelukt: {escape(p["fout"])[:200]}. '
+                          f'<a href="/oefenen/opdracht/{oid}">Opnieuw</a></div>')
+        else:
+            regels.append(f'<div><b>Wacht op jou:</b> oefenplan voor {tid} staat klaar. '
+                          f'<a href="/oefenen/opdracht/{oid}">Bekijk het plan en klik op Genereer</a></div>')
     return f'<div class="kern">{"".join(regels)}</div>' if regels else ""
 
 

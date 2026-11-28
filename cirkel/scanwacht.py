@@ -169,6 +169,53 @@ class Scanwacht:
                     s2["melding"] = f"Automatisch definitief maken mislukte: {fout}"
         return gedaan
 
+    # ---------------------------------------------------------------- fase 4: gericht oefenen
+    def oefenplannen(self) -> list[str]:
+        """Is een automatisch gestarte toets definitief (scores, feedback en leerdoelen klaar), dan maakt de Oefentool
+        er één oefenplan voor: per groep leerlingen met dezelfde zwakke leerdoelen. Dat is één Claude-vraag (telt mee
+        in het budget). De opgaven zelf maakt de Oefentool pas als jij het plan bekeken hebt en op Genereer klikt."""
+        sessie, pipeline, _, _, _ = _te()
+        opdracht = sys.modules.get("oefentool.opdracht")
+        if opdracht is None:
+            return []
+        gemaakt = []
+        for kort in sessie.alle():
+            toets_id = kort["toets_id"]
+            if kort["status"] != "gepubliceerd" or pipeline.loopt(toets_id):
+                continue
+            s = sessie.lees(toets_id)
+            if not s or not s.get("automatisch") or s.get("oefenplan") or s.get("oefenplan_fout"):
+                continue
+            try:
+                from .kern import budget
+                budget.tel()
+                oid = opdracht.maak("", [toets_id], "groep", [], [], [], {
+                    "vormen": ["papier", "digitaal"], "minuten": 40, "oefenexamen": True, "groepen": 3,
+                    "max_leerdoelen": 10, "examenminuten": 30}, naam=f"Gericht oefenen {toets_id}")
+                with sessie.bewerk(toets_id) as s2:
+                    s2["oefenplan"] = oid
+                scans.log_scan(s.get("bron_scan") or toets_id, "oefenplan", toets_id, s.get("project", ""),
+                               f"oefenplan {oid} gemaakt; wacht op jouw akkoord")
+                gemaakt.append(oid)
+            except Exception as fout:  # noqa: BLE001  (bijv. iedereen beheerst alles: niets te oefenen)
+                with sessie.bewerk(toets_id) as s2:
+                    s2["oefenplan_fout"] = str(fout)[:300]
+                scans.log_scan(s.get("bron_scan") or toets_id, "geen oefenplan", toets_id, s.get("project", ""), str(fout)[:300])
+        return gemaakt
+
+    def oefenplannen_klaar(self) -> list[dict]:
+        """Oefenplannen die op jouw akkoord wachten (status plan_klaar in de Oefentool)."""
+        opdracht = sys.modules.get("oefentool.opdracht")
+        if opdracht is None:
+            return []
+        uit = []
+        for kort in _te()[0].alle():
+            s = _te()[0].lees(kort["toets_id"]) if kort["status"] == "gepubliceerd" else None
+            o = opdracht.lees(s["oefenplan"]) if s and s.get("oefenplan") else None
+            if o and o.get("status") in ("plan_klaar", "plan_fout"):
+                uit.append({"toets_id": kort["toets_id"], "oid": o["id"], "status": o["status"], "fout": o.get("fout", "")})
+        return uit
+
     def wacht_op_docent(self) -> list[dict]:
         """Automatisch gestarte analyses die op een beslissing van de docent wachten."""
         sessie, pipeline, scores, _, _ = _te()
@@ -203,6 +250,7 @@ class Scanwacht:
             finally:
                 self.staat["bezig"] = ""
         self.publiceer_klaar()
+        self.oefenplannen()
         self.staat["laatste"] = time.strftime("%H:%M:%S")
 
     def start(self) -> None:
