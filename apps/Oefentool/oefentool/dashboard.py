@@ -123,6 +123,7 @@ def klas(vak: str, sector: str, klas_: str = "") -> dict:
 
     # -- signalen uit opdrachten
     open_werk = signalen_opdrachten(vak, sector, set(prof))
+    eff = effect(vak, sector, set(prof))
     return {
         "vak": vak, "sector": sector, "klas": klas_, "codes": codes, "reg": reg, "rijen": rijen,
         "kern": {"leerlingen": len(rijen), "leerdoelen": len(codes), "toetsen": len(toetsen),
@@ -134,7 +135,8 @@ def klas(vak: str, sector: str, klas_: str = "") -> dict:
         "signalen": {"teruggevallen": teruggevallen, "zorg": zorg, **open_werk},
         "onderhoud": sorted(({"code": c, "leerlingen": l, "omschrijving": reg.get(c, {}).get("omschrijving", c)}
                              for c, l in onderhoud.items()), key=lambda x: -len(x["leerlingen"])),
-        "eindtermen": et, "effect": effect(vak, sector, set(prof)),
+        "eindtermen": et, "effect": eff,
+        "wat_werkt": wat_werkt(eff),
     }
 
 
@@ -230,9 +232,65 @@ def effect(vak: str, sector: str, leerlingen: set[str]) -> list[dict]:
         if not alle_n:
             continue
         uit.append({"id": o["id"], "naam": o["naam"], "voor": gem(alle_v), "na": gem(alle_n), "n": len(alle_n),
-                    "codes": codes, "groepen": {k: {"voor": gem(v["voor"]), "na": gem(v["na"]), "n": len(v["na"])}
+                    "codes": codes, "vormen": vormen_van(o), "groepen": {k: {"voor": gem(v["voor"]), "na": gem(v["na"]), "n": len(v["na"])}
                                                 for k, v in groepen.items() if v["na"]}})
     return uit
+
+
+def vormen_van(o: dict) -> dict[str, dict]:
+    """Per leerdoel welke oefenvorm het plan gebruikte: soorten opgaven, leergaten waarop geoefend is, stappen."""
+    uit = {}
+    for ond in (o.get("plan") or {}).get("onderdelen", []):
+        st = ond.get("stappen") or []
+        uit[ond["leerdoel_code"]] = {"soorten": sorted({x for s in st for x in s.get("soorten", [])}),
+                                     "leergaten": sorted({x for s in st for x in s.get("leergat_focus", [])}),
+                                     "stappen": sorted({s["stap"] for s in st if "stap" in s})}
+    return uit
+
+
+MIN_METINGEN = 10     # minder metingen: nog geen oordeel over een oefenvorm
+
+
+def wat_werkt(effecten: list[dict]) -> dict[str, list[dict]]:
+    """Gemiddelde winst (ná min vóór, in procentpunten) per soort opgave, per leergat waarop geoefend is en per
+    aantal stappen, over alle opdrachten met een ingescande oefentoets. Gewogen naar het aantal metingen."""
+    bakken = {"soort": defaultdict(lambda: [0.0, 0]), "leergat": defaultdict(lambda: [0.0, 0]),
+              "stappen": defaultdict(lambda: [0.0, 0])}
+    for e in effecten:
+        for c in e["codes"]:
+            v = (e.get("vormen") or {}).get(c["code"])
+            if not v or c["voor"] is None or c["na"] is None or not c["n"]:
+                continue
+            winst = (c["na"] - c["voor"]) * c["n"]
+            sleutels = {"soort": v["soorten"], "leergat": v["leergaten"],
+                        "stappen": ["stap " + "+".join(map(str, v["stappen"]))] if v["stappen"] else []}
+            for soort, namen in sleutels.items():
+                for naam in namen:
+                    b = bakken[soort][naam]
+                    b[0] += winst
+                    b[1] += c["n"]
+    uit = {}
+    for soort, per in bakken.items():
+        rijen = [{"naam": k, "winst": round(100 * w / n, 1), "n": n, "oordeel": n >= MIN_METINGEN}
+                 for k, (w, n) in per.items() if n]
+        uit[soort] = sorted(rijen, key=lambda r: (-r["oordeel"], -r["winst"]))
+    return uit
+
+
+def ervaring_tekst(vak: str, sector: str) -> str:
+    """Korte regels voor het oefenplan: welke oefenvormen eerder het meest opleverden. Leeg zonder genoeg gegevens."""
+    try:
+        ww = wat_werkt(effect(vak, sector, set()))
+    except Exception:  # noqa: BLE001  (een plan mag hier nooit op vastlopen)
+        return ""
+    regels = []
+    namen = {"soort": "soort opgave", "leergat": "geoefend leergat", "stappen": "opbouw"}
+    for soort, rijen in ww.items():
+        goed = [r for r in rijen if r["oordeel"]]
+        if len(goed) >= 2:
+            regels.append(f"- {namen[soort]}: " + ", ".join(f"{r['naam']} {r['winst']:+.0f} procentpunt ({r['n']} metingen)"
+                                                           for r in goed[:5]))
+    return "\n".join(regels)
 
 
 # ---------------------------------------------------------------------------- leerlingprofiel

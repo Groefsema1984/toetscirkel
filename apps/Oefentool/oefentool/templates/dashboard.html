@@ -139,6 +139,19 @@
   <table class="klein"><tbody>{% for c in e.codes %}<tr><td><span class="code">{{ c.code }}</span></td><td class="r">{{ c.voor | pct }}</td><td>→</td><td class="r">{{ c.na | pct }}</td><td class="bij">{{ c.n }}</td></tr>{% endfor %}</tbody></table>
 </section>
 {% endfor %}
+{% set ww = d.wat_werkt %}
+{% if ww and (ww.soort or ww.leergat) %}
+<h3>Welke oefenvorm helpt</h3>
+<p class="bij">Gemiddelde winst van vóór de opdracht naar de oefentoets, over alle opdrachten. Vanaf 10 metingen geeft
+  dit een oordeel; die gaan ook mee in het volgende oefenplan, zodat de app vaker kiest wat werkt.</p>
+<table class="klein"><tbody>
+{% for soort, kop in [('soort', 'Soort opgave'), ('leergat', 'Geoefend leergat'), ('stappen', 'Opbouw')] %}
+  {% for r in ww[soort] %}<tr><td class="bij">{{ kop if loop.first }}</td><td>{{ r.naam }}</td>
+    <td class="r {{ 'plus' if r.winst > 0 else 'min' }}">{{ '+' if r.winst >= 0 }}{{ r.winst | round | int }} punt</td>
+    <td class="bij">{{ r.n }} metingen{{ '' if r.oordeel else ', nog te weinig' }}</td></tr>{% endfor %}
+{% endfor %}
+</tbody></table>
+{% endif %}
 {% else %}
 <p class="bij">Nog geen opdracht met een ingescande oefentoets. Zodra je een oefentoets inscant, zie je hier of het oefenen heeft geholpen.</p>
 {% endif %}

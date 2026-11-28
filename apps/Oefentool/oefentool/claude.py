@@ -512,7 +512,7 @@ decimaalteken) en de uitkomst. De app rekent ze na; een fout getal = opgave afge
 - Geen leerlingnamen uit de werkelijkheid, geen verwijzing naar 'de vorige toets'."""
 
 
-def plan_tekst(opdracht: dict, doelen: list[dict], beschikbaar: dict[str, dict]) -> str:
+def plan_tekst(opdracht: dict, doelen: list[dict], beschikbaar: dict[str, dict], ervaring: str = "") -> str:
     regels = []
     for d in doelen:
         b = beschikbaar.get(d["code"], {})
@@ -538,7 +538,8 @@ Leerdoelen van de doelgroep (code | leerdoel | eindtermen | stand | leergaten in
 
 Opmerkingen van de docent bij een eerder plan:
 {fb}
-
+{("" + chr(10) + "Wat eerder werkte (gemiddelde winst van vóór naar de oefentoets; kies vaker wat meer oplevert, "
+  "maar blijf afstemmen op de leergaten):" + chr(10) + ervaring + chr(10)) if ervaring else ""}
 Maak een plan per leerdoel. Kies per leerdoel welke stappen nodig zijn (1 basis, 2 oefenen, 3 examenniveau) en \
 hoeveel opgaven per stap (samen 2 tot 4 per leerdoel; 4 alleen als veel leerlingen het nog niet beheersen; liever één goede opgave per stap dan meerdere). Stem soort \
 en aanpak af op de leergaten. Aanpak per leergat:
