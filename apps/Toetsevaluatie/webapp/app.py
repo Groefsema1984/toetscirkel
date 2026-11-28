@@ -908,6 +908,22 @@ def leerdoelen_pagina():
         aantal_vragen=len(alle), register_leeg=not register.register(vak, sector))
 
 
+@app.get("/vraagkwaliteit")
+def vraagkwaliteit():
+    """Alle vragen met een kwaliteitssignaal (P-waarde, Rir), per toets."""
+    import kwaliteit
+    stats = []
+    for t in database.toetsen():
+        if t["aantal"]:
+            stat = rapport.statistiek_voor(t["toets_id"])
+            if stat:
+                stats.append((t, stat))
+    if not stats:
+        return render_template("leeg.html", titel="Vraagkwaliteit",
+                               tekst="Er staan nog geen definitieve scores in de database.")
+    return render_template("vraagkwaliteit.html", o=kwaliteit.overzicht(stats), k=kwaliteit)
+
+
 @app.post("/api/register/bijwerken")
 def api_register_bijwerken():
     d = request.get_json(silent=True) or {}

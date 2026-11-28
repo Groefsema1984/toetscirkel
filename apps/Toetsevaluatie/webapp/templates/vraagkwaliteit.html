@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block titel %}Vraagkwaliteit - Toetsevaluatie{% endblock %}
+{% block inhoud %}
+<h1>Vraagkwaliteit</h1>
+<p class="intro">{{ o.met_signaal }} van de {{ o.totaal }} vragen hebben een signaal.
+  Te moeilijk: P onder {{ k.TE_MOEILIJK }}. Te makkelijk: P boven {{ k.TE_MAKKELIJK }}.
+  Onderscheidt slecht: Rir onder {{ k.RIR_ZWAK }}. Dit zijn signalen: jij beslist of een vraag blijft.</p>
+{% for t in o.toetsen %}
+<h2><a href="{{ url_for('klassenrapportage', toets=t.toets_id) }}">{{ t.toets_id | replace('_', ' ') }}</a>
+  <span class="klein">{{ t.datum }}, {{ t.n }} leerlingen, {{ t.vragen | length }} van {{ t.aantal }} vragen met signaal</span></h2>
+{% if t.vragen %}
+<div class="tabelvak"><table>
+  <tr><th>Vraag</th><th>Leerdoel / onderwerp</th><th>P</th><th>Rir</th><th>Signaal</th></tr>
+  {% for v in t.vragen %}
+  <tr><td>{{ v.nr }}</td><td>{{ v.leerdoel or v.onderwerp or v.domein }}</td>
+    <td>{{ v.p if v.p is not none else '-' }}</td><td>{{ v.rir if v.rir is not none else '-' }}</td>
+    <td>{{ v.oordeel | join('; ') }}</td></tr>
+  {% endfor %}
+</table></div>
+{% endif %}
+{% endfor %}
+{% endblock %}
