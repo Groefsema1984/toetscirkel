@@ -1,0 +1,19 @@
+# PTO economie havo/vwo leerjaar 4 — PTO_Economie_4e_havo_vwo.docx
+(bron: PTO_Economie_4e_havo_vwo.docx; tekst automatisch uitgelezen)
+
+Schooljaar | :2026-2027
+Leerjaar | :4e klas
+Leerweg | :Havo / Vwo
+
+Vak | :Economie
+Methode | :Economie Integraal
+Periode | Titel | Toetsstof 
+Wat moet je kennen / kunnen? | Toetsvorm | Tijdsduur | Weging | Hulpmiddelen
+1 | T1 | Schaarste & Ruil H1 | 50 min | 1 | Rekenmachine
+1 | T2 | Consumenten Gedrag H2 | PW | 50 min | 2 | Rekenmachine
+2 | T3 | Producentgedrag & Volledige mededinging H3+H4 | 50 min | 3 | Rekenmachine
+2 | AT4.11 | Schaarste & Welvaart, Consumentengedrag, Producentengedrag, Volledige mededinging. H1 t/m H4 | 100 min | 4 | Rekenmachine
+3 | T4 | Economische macht & Overheidsingrijpen H5 + H6 | 50 min | 3 | Rekenmachine
+3 | T5 | Samenwerken & Onderhandelen H7 & H8 | 50 min | 3 | Rekenmachine
+4 | T6 | Risico en Informatie H9 | 50 min | 3 | Rekenmachine
+4 | AT4.21 | Volledige mededinging, economische macht, de overheid grijpt in, samenwerken, onderhandelen, risico en verzekeren H5 t/m H9 | 50 min | 4 | Rekenmachine

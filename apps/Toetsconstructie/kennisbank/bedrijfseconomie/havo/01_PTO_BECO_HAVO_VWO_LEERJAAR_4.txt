@@ -1,0 +1,32 @@
+# PTO bedrijfseconomie havo/vwo leerjaar 4 — PTO_Bedrijfseconomie_4e_havo_vwo.docx
+(bron: PTO_Bedrijfseconomie_4e_havo_vwo.docx; tekst automatisch uitgelezen)
+
+Schooljaar | :2026-2027
+Leerjaar | :4e
+Leerweg | :Havo + Vwo
+
+Vak | :Bedrijfseconomie
+Methode | :Bedrijfseconomie in balans
+Periode | Titel | Toetsstof 
+Wat moet je kennen / kunnen? | Toetsvorm | Tijdsduur | Weging | Hulpmiddelen
+1 | T1: | H1: Basisrekenvaardigheden
+H2: Balans, winst-en-verliesrekening en liquiditeit | 50 min | 1 | 
+1 | T2: | H3: Verzekeren, studeren en lenen,
+H4: Sparen en Beleggen
+H5: Enkelvoudige & Samengestelde interest | 50 min | 3 | 
+2 | T3: | H6: Woning
+H7: Familie
+H8: Organisatie en Maatschappij | 50 min | 3 | 
+2 | T4: | H9: Eigen onderneming
+H10: Keuze Rechtsvorm | 50 min | 2 | 
+2 | AT4.11 | Domein A: Basisvaardigheden
+Domein B: Van Persoon naar rechtspersoon | 100 min | 4 | 
+3 | T5 | H11: Organisatie & Management
+H12: Communicatieproces
+H13: Arbeidsrecht
+H14: Personeelsbeleid | 50 min | 3 | 
+3 | AT4:21 | PO: Beleggen |  | 3 | 
+4 | T6 | H16: Vermogen
+H17: Investeringsanalyse |  | 3 | 
+4 | AT4.12 | Domein C: Interne organisatie & personeelsbeleid
+Domein D: Investeren & Financieren |  | 4 | 

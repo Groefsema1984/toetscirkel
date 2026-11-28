@@ -1,0 +1,20 @@
+# PTO economie mavo leerjaar 3 — PTO_Economie_3e_mavo.docx
+(bron: PTO_Economie_3e_mavo.docx; tekst automatisch uitgelezen)
+
+Schooljaar | :2026-2027
+Leerjaar | :3e
+Leerweg | :Mavo
+
+Vak | :Economie
+Methode | :Pincode
+Periode | Titel | Toetsstof 
+Wat moet je kennen / kunnen? | Toetsvorm | Tijdsduur | Weging | Hulpmiddelen
+1 | Rekentoets | Economische Rekenvaardigheden | 50 min | 1 | 
+1 | AT3.11 | H1: Hoe Welvarend ben Jij | 50 min | 2 | 
+1 | AT3.12 | PO: Wonen & Verzekeren |  | 2 | 
+2 | AT3.13 | H3: De bank en jouw geld | 50 min | 2 | 
+3 | AT3:21 | H5: Is er voor jouw werk? H6: Productie en markt | 50 min | 3 | 
+4 | AT3.22: | H7: Nederland en het buitenland
+H8: Ontwikkelingslanden
+H8: Over de grens | 100 min | 3 | 
+4 | 
