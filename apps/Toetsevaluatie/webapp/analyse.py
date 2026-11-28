@@ -190,8 +190,10 @@ def statistiek(rijen: list[dict], niveau: str, duur: int | None,
                 and tijd["eind_ng"] >= 2 * (tijd["rest_ng"] or 0):
             tijd["signaal"] = True
 
+    alfa = cronbach_alfa([[per_ll[lid][nr]["score"] if nr in per_ll[lid] else 0.0 for nr in nrs] for lid in lids])
+
     return {
-        "n": n, "klein": n < 8,
+        "n": n, "klein": n < 8, "alfa": alfa, "betrouwbaarheid": betrouwbaarheid(alfa),
         "gem_cijfer": round(statistics.mean(cijfers), 2) if cijfers else None,
         "sd_cijfer": round(statistics.stdev(cijfers), 2) if len(cijfers) >= 2 else None,
         "gem_pct": round(statistics.mean(l["pct"] for l in leerlingen), 1),
@@ -200,6 +202,32 @@ def statistiek(rijen: list[dict], niveau: str, duur: int | None,
         "leerlingen": leerlingen, "vragen": vragen, "bloom": bloom, "domein": domein,
         "tweefasen": tweefasen, "leergaten": leergaten, "verdeling": verdeling, "tijd": tijd,
     }
+
+
+def cronbach_alfa(matrix: list[list[float]]) -> float | None:
+    """Cronbach's alfa: hoe goed de vragen samen hetzelfde meten. matrix: per leerling de scores per vraag.
+    Pas zinvol vanaf 5 leerlingen en 2 vragen."""
+    if len(matrix) < 5 or not matrix or len(matrix[0]) < 2:
+        return None
+    k = len(matrix[0])
+    var_vragen = sum(statistics.pvariance([rij[i] for rij in matrix]) for i in range(k))
+    var_totaal = statistics.pvariance([sum(rij) for rij in matrix])
+    if var_totaal == 0:
+        return None
+    return round(k / (k - 1) * (1 - var_vragen / var_totaal), 2)
+
+
+def betrouwbaarheid(alfa: float | None) -> str:
+    """Gangbare grenzen (COTAN) voor een toets waarop beslissingen over leerlingen vallen."""
+    if alfa is None:
+        return "niet te berekenen"
+    if alfa >= 0.80:
+        return "goed"
+    if alfa >= 0.70:
+        return "voldoende"
+    if alfa >= 0.60:
+        return "matig"
+    return "laag"
 
 
 def trend(toetsen_met_rijen: list[tuple[dict, list[dict], float]]) -> list[dict]:

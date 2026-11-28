@@ -30,6 +30,13 @@ def _status(pct: float) -> str:
     return "beheerst" if pct >= BEHEERST - 1e-9 else ("bijna" if pct >= BIJNA - 1e-9 else "nog_niet")
 
 
+MIN_VRAGEN, MIN_PUNTEN = 3, 4      # minder dan dit: de meting van een leerdoel is te klein om op te bouwen
+
+
+def _onzeker(vragen: int, punten: float) -> bool:
+    return vragen < MIN_VRAGEN or punten < MIN_PUNTEN
+
+
 def rijen(toets_ids: list[str]) -> list[dict]:
     if not toets_ids:
         return []
@@ -75,7 +82,7 @@ def profielen(rij_lijst: list[dict], codes: set[str] | None = None) -> dict[str,
                 metingen.append({"toets_id": toets_id, "datum": datum, "soort": soort_van(toets_id),
                                  "vragen": [v["vraagnummer"] for v in vragen],
                                  "behaald": behaald, "max": maximaal, "pct": round(pct, 3),
-                                 "status": _status(pct)})
+                                 "status": _status(pct), "onzeker": _onzeker(len(vragen), maximaal)})
                 for v in vragen:
                     if v["score"] < v["max_score"]:
                         leergaten.append({"toets_id": toets_id, "vraag": v["vraagnummer"],
@@ -98,10 +105,12 @@ def profielen(rij_lijst: list[dict], codes: set[str] | None = None) -> dict[str,
                 "wisselend": laatste["status"] == "beheerst" and any(e != "beheerst" for e in eerder),
                 "teruggevallen": laatste["status"] != "beheerst" and "beheerst" in eerder,
                 "aantal_metingen": len(metingen), "metingen": metingen, "leergaten": leergaten,
+                "onzeker": laatste["onzeker"],
             })
-        for d in doelen:   # prioriteit: hoe ver van beheerst, vaker getoetst = belangrijker
-            d["prioriteit"] = round((1 - d["laatste_pct"]) * (1 + 0.25 * (d["aantal_metingen"] - 1))
-                                    + (0.3 if d["wisselend"] or d["teruggevallen"] else 0), 3) \
+        for d in doelen:   # prioriteit: hoe ver van beheerst, vaker getoetst = belangrijker, te kleine meting = minder
+            d["prioriteit"] = round(((1 - d["laatste_pct"]) * (1 + 0.25 * (d["aantal_metingen"] - 1))
+                                     + (0.3 if d["wisselend"] or d["teruggevallen"] else 0))
+                                    * (0.5 if d["onzeker"] else 1), 3) \
                 if d["status"] != "beheerst" or d["wisselend"] else 0.0
         doelen.sort(key=lambda d: (-d["prioriteit"], d["code"]))
         tel = defaultdict(int)
