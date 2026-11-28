@@ -46,5 +46,5 @@ const perDoel = {}; R.forEach((m) => { if (m.leerdoel_code) { const d = perDoel[
 Object.entries(perDoel).forEach(([c, d]) => { if (d.n < 3 || d.p < 4) w(`leerdoel ${c}: ${d.n} ${d.n === 1 ? "vraag" : "vragen"}, ${d.p} punten. In de analyse is dit leerdoel 'onzeker' (minder dan 3 vragen of 4 punten)`); });
 const P = qs.reduce((a, q) => a + q.p, 0), min = (C.meta && C.meta.minuten) || 100;
 if (min / P < 2.4) w(`tempo ${(min / P).toFixed(1)} minuut per punt is krap (examen: 3,1 à 3,2)`);
-console.log(JSON.stringify({ akkoord: !fouten.length, punten: P, vragen: qs.length, per_opgave: (C.opgaven || []).map((o) => o.items.filter((i) => i.t === "q").reduce((a, q) => a + q.p, 0)), fouten, let_op }, null, 1));
+console.log(JSON.stringify({ akkoord: !fouten.length, punten: P, vragen: qs.length, per_opgave: (C.opgaven || []).map((o) => o.items.filter((i) => i.t === "q").reduce((a, q) => a + q.p, 0)), fouten, let_op: [...new Set(let_op)] }, null, 1));
 process.exit(fouten.length ? 1 : 0);
