@@ -1,0 +1,41 @@
+{% extends "base.html" %}
+{% block titel %}Leerlingen - Toetsevaluatie{% endblock %}
+{% block inhoud %}
+{% set woord = {'beheerst': 'beheerst', 'bijna': 'bijna', 'nog_niet': 'nog niet'} %}
+<form method="get" class="rij niet-print" style="max-width: 34rem; margin-bottom: 1.2rem">
+  <div><label for="klas">Klas</label>
+    <select id="klas" name="klas" onchange="this.form.submit()">
+      {% for k in klassen %}<option value="{{ k }}" {{ 'selected' if k == klas }}>{{ k }}</option>{% endfor %}
+    </select></div>
+</form>
+<h1>Leerdoelen per leerling{% if klas %}: {{ klas }}{% endif %}</h1>
+<p class="intro">Over alle definitieve toetsen heen. Per leerdoel telt de laatste meting:
+  beheerst vanaf 80% van de punten, bijna vanaf 50%.</p>
+
+{% if gekozen %}
+<h2>{{ gekozen.naam }} <span class="klein">({{ gekozen.leerling_id }}, {{ gekozen.klas }})</span></h2>
+<p>{{ gekozen.samenvatting.beheerst }} beheerst, {{ gekozen.samenvatting.bijna }} bijna,
+  {{ gekozen.samenvatting.nog_niet }} nog niet{% if gekozen.samenvatting.teruggevallen %},
+  {{ gekozen.samenvatting.teruggevallen }} teruggevallen{% endif %}.
+  <a class="niet-print" href="{{ url_for('leerlingen_pagina', klas=klas) }}">Terug naar de klas</a></p>
+<div class="tabelvak"><table>
+  <tr><th>Leerdoel</th><th>Status</th><th>Laatste</th><th>Metingen</th></tr>
+  {% for d in gekozen.leerdoelen %}
+  <tr><td>{% if d.gekoppeld %}<b>{{ d.code }}</b> {% endif %}{{ d.leerling_zin or d.omschrijving }}</td>
+    <td>{{ woord[d.status] }}{% if d.teruggevallen %} (teruggevallen){% elif d.wisselend %} (wisselend){% endif %}</td>
+    <td>{{ (d.laatste_pct * 100) | round | int }}%</td>
+    <td>{% for m in d.metingen %}{{ m.toets_id.split('_')[0] }} {{ (m.pct * 100) | round | int }}%{% if not loop.last %}, {% endif %}{% endfor %}</td></tr>
+  {% endfor %}
+</table></div>
+{% endif %}
+
+<h2>Klas</h2>
+<div class="tabelvak"><table>
+  <tr><th>Leerling</th><th>Beheerst</th><th>Bijna</th><th>Nog niet</th><th>Eerst oefenen</th></tr>
+  {% for p in lijst %}
+  <tr><td><a href="{{ url_for('leerlingen_pagina', klas=klas, leerling=p.leerling_id) }}">{{ p.naam }}</a></td>
+    <td>{{ p.samenvatting.beheerst }}</td><td>{{ p.samenvatting.bijna }}</td><td>{{ p.samenvatting.nog_niet }}</td>
+    <td>{{ p.prioriteit | map('replace', 'ONGEKOPPELD:', 'los: ') | join(', ') }}</td></tr>
+  {% endfor %}
+</table></div>
+{% endblock %}
