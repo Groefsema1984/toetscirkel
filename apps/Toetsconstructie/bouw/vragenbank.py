@@ -3,7 +3,8 @@
 Gebruik (vanuit de map Toetsconstructie):
   python3 bouw/vragenbank.py toevoegen toetsen/<id>          vragen van een gebouwde toets opnemen of bijwerken
   python3 bouw/vragenbank.py statistiek toetsen/<id>         p, rit en leergaten uit itemanalyse_<versie>.json koppelen
-  python3 bouw/vragenbank.py zoek [--vak V] [--niveau N] [--tekst woord] [--zwak]
+  python3 bouw/vragenbank.py zoek [--vak V] [--niveau N] [--tekst woord] [--zwak] [--keurmerk]
+     (vragen met KEURMERK eerst; HERSCHRIJVEN geeft de reden)
   python3 bouw/vragenbank.py themas [--vak V] [--niveau N]    gebruikte thema's en contexten (niet opnieuw gebruiken)
   python3 bouw/vragenbank.py kalibratie                      vergelijkt verwachte en werkelijke p-waarden
 """
@@ -93,14 +94,41 @@ def laatste(v):
     return (v.get("afnames") or [None])[-1]
 
 
+MIN_N = 10                      # minder leerlingen: geen oordeel
+
+
+def oordeel(v):
+    """('keurmerk' | 'herschrijven' | '', reden) op grond van de laatste afname.
+    Keurmerk: p tussen 0,35 en 0,85 en rit vanaf 0,30, bij minstens 10 leerlingen. Zo'n vraag mag eerst hergebruikt worden."""
+    a = laatste(v)
+    if not a or (a.get("n") or 0) < MIN_N or a.get("p") is None:
+        return "", ""
+    p, rit = a["p"], a.get("rit")
+    redenen = []
+    if rit is not None and rit < 0:
+        redenen.append("negatieve rit: sterke leerlingen scoren lager; controleer het correctievoorschrift en andere juiste antwoorden")
+    elif rit is not None and rit < 0.15:
+        redenen.append("onderscheidt slecht: maak de vraag eenduidiger of het correctievoorschrift scherper")
+    if p < 0.3:
+        redenen.append("te moeilijk: geef een tussenstap, meer gegevens of een lager Bloom-niveau")
+    elif p > 0.9:
+        redenen.append("te makkelijk: haal de hint weg of vraag een hoger Bloom-niveau")
+    if redenen:
+        return "herschrijven", "; ".join(redenen)
+    if 0.35 <= p <= 0.85 and rit is not None and rit >= 0.30:
+        return "keurmerk", f"p {p}, rit {rit}, n {a['n']}"
+    return "", ""
+
+
 def regel(v):
     a = laatste(v)
     stat = f"p {a['p']} rit {a['rit']} (n {a['n']})" if a else "nog niet afgenomen"
-    zwak = " ZWAK" if a and ((a.get("rit") is not None and a["rit"] < 0.15) or (a.get("p") is not None and (a["p"] < 0.3 or a["p"] > 0.9))) else ""
+    o, reden = oordeel(v)
+    zwak = " KEURMERK" if o == "keurmerk" else f" HERSCHRIJVEN: {reden}" if o else ""
     return f"[{v['id']}] {v.get('at') or ''} {v.get('klas') or v.get('niveau') or ''} | {v.get('punten')}p {v.get('bloom') or ''} | {v.get('leerdoel') or ''} | anker: {v.get('koppeling') or '-'} | thema: {v.get('thema') or ''} | verwacht p {v.get('p_verwacht')} | {stat}{zwak}"
 
 
-def filter_bank(vak=None, niveau=None, tekst=None, zwak=False):
+def filter_bank(vak=None, niveau=None, tekst=None, zwak=False, keurmerk=False):
     uit = []
     for v in laad():
         if vak and (v.get("vak") or "").lower() != vak.lower():
@@ -110,10 +138,13 @@ def filter_bank(vak=None, niveau=None, tekst=None, zwak=False):
         if tekst and tekst.lower() not in json.dumps(v, ensure_ascii=False).lower():
             continue
         a = laatste(v)
-        if zwak and not (a and a.get("signalen")):
+        if zwak and not (a and a.get("signalen")) and oordeel(v)[0] != "herschrijven":
+            continue
+        if keurmerk and oordeel(v)[0] != "keurmerk":
             continue
         uit.append(v)
-    return uit
+    volgorde = {"keurmerk": 0, "": 1, "herschrijven": 2}
+    return sorted(uit, key=lambda v: volgorde[oordeel(v)[0]])
 
 
 def kalibratie():
@@ -141,14 +172,14 @@ if __name__ == "__main__":
     a = argparse.ArgumentParser()
     a.add_argument("actie", choices=["toevoegen", "statistiek", "zoek", "themas", "kalibratie"])
     a.add_argument("map", nargs="?")
-    a.add_argument("--vak"); a.add_argument("--niveau"); a.add_argument("--tekst"); a.add_argument("--zwak", action="store_true")
+    a.add_argument("--vak"); a.add_argument("--niveau"); a.add_argument("--tekst"); a.add_argument("--zwak", action="store_true"); a.add_argument("--keurmerk", action="store_true")
     x = a.parse_args()
     if x.actie == "toevoegen":
         print(f"{toevoegen(x.map)} nieuwe vragen opgenomen in de vragenbank.")
     elif x.actie == "statistiek":
         print(f"{statistiek(x.map)} vragen gekoppeld aan afnamegegevens.")
     elif x.actie == "zoek":
-        r = filter_bank(x.vak, x.niveau, x.tekst, x.zwak)
+        r = filter_bank(x.vak, x.niveau, x.tekst, x.zwak, x.keurmerk)
         print("\n".join(regel(v) for v in r) or "Geen vragen gevonden.")
     elif x.actie == "themas":
         gezien = {}
