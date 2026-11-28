@@ -112,12 +112,14 @@ function tekenTab() {
 function tekenSelectie(alleenLijst) {
   const f = S.filter.sel, sel = new Set(S.data.project.selectie);
   if (!alleenLijst) $("selFilter").innerHTML = filterBalk("sel", f, "tekenSelectie") + `<label><input type="checkbox" ${f.alleen ? "checked" : ""} onchange="S.filter.sel.alleen=this.checked;tekenSelectie()"> alleen gekozen</label><span class="sub" id="selTel"></span><button class="licht" onclick="kiesAlles(true)">Kies alles in deze lijst</button><button class="licht" onclick="kiesAlles(false)">Wis deze lijst</button>`;
-  const std = new Set(S.data.standaard || []);
-  const lijst = S.bronnen.filter((b) => past(b, f) && (!f.alleen || sel.has(b.pad)) && (f.std || !std.has(b.pad)));
+  const std = new Set(S.data.standaard || []), ex = new Set(S.data.examens || []);
+  // standaard verborgen: de hele kennisbank (wat past gaat vanzelf mee) en de eindexamens (naslag voor Claude); alleen de lesstof blijft over
+  const vast = (b) => b.map === "kennisbank" || std.has(b.pad) || ex.has(b.pad) || b.soort === "examen";
+  const lijst = S.bronnen.filter((b) => past(b, f) && (!f.alleen || sel.has(b.pad)) && (f.std || !vast(b) || sel.has(b.pad) && !std.has(b.pad)));
   const mist = [...std].filter((p) => !sel.has(p)).length;
-  $("selLijst").innerHTML = `<div class="std"><b>Standaardpakket ${esc(S.data.project.vak || "")} ${esc(S.data.project.niveau || "")}${S.data.project.klas ? " (" + esc(S.data.project.klas) + ")" : ""}:</b> ${std.size} vaste bestanden (eindtermen, PTA/PTO, kerndoelen, richtlijnen, lay-out, rekenregels, examenanalyses). Die gaan vanzelf mee. Vink hieronder alleen de lesstof voor deze toets aan.
+  $("selLijst").innerHTML = `<div class="std"><b>Standaardpakket ${esc(S.data.project.vak || "")} ${esc(S.data.project.niveau || "")}${S.data.project.klas ? " (" + esc(S.data.project.klas) + ")" : ""}:</b> ${std.size} vaste bestanden (eindtermen, PTA/PTO, kerndoelen, richtlijnen, lay-out, rekenregels, examenanalyses, CV-eisen) gaan vanzelf mee${ex.size ? `, en de ${ex.size} eindexamens van dit vak en niveau liggen klaar als naslag` : ""}. Die staan daarom niet in de lijst. Vink hieronder alleen de lesstof voor deze toets aan.
     ${mist ? `<button class="licht" onclick="zetStandaard()">Zet het standaardpakket aan (${mist} ontbreken)</button>` : ""}
-    <label><input type="checkbox" ${f.std ? "checked" : ""} onchange="S.filter.sel.std=this.checked;tekenSelectie()"> toon het standaardpakket in de lijst</label></div>` + rijen(lijst, true); const kb = S.bronnen.filter((b) => sel.has(b.pad)).reduce((a, b) => a + b.kb, 0);
+    <label><input type="checkbox" ${f.std ? "checked" : ""} onchange="S.filter.sel.std=this.checked;tekenSelectie()"> toon ook de kennisbank en de eindexamens</label></div>` + rijen(lijst, true); const kb = S.bronnen.filter((b) => sel.has(b.pad)).reduce((a, b) => a + b.kb, 0);
   $("selTel").textContent = `${sel.size} gekozen (${Math.round(kb / 102.4) / 10} MB)`;
 }
 async function bewaarSelectie(sel) { S.data.project.selectie = [...sel]; await api("/api/toetsen/" + S.pid, { method: "PUT", body: { selectie: S.data.project.selectie } }); tekenSelectie(true); }
