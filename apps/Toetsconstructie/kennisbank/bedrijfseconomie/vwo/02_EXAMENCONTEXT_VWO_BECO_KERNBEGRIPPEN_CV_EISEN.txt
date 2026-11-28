@@ -1,0 +1,99 @@
+CV-EISEN PER KERNBEGRIP - BEDRIJFSECONOMIE VWO (12 centrale examens, 2021-2026)
+Automatisch geteld uit de correctievoorschriften (tekstcache op de Mac): per begrip in hoeveel examens het in een CV-antwoord voorkomt,
+met letterlijke voorbeeldzinnen uit het CV en vraagverwijzingen. Telling met trefwoorden: controleer twijfelgevallen in het CV zelf.
+Examens: 2021-1, 2021-2, 2021-3, 2022-1, 2023-1, 2023-2, 2024-1, 2024-2, 2025-1, 2025-2, 2026-1, 2026-2
+
+ZEER VAAK (in meer dan de helft van de examens)
+- Dividend / aandelen / emissie: 12/12 examens, 43 vragen. Bijv. 2026-2 v14, 2026-2 v13, 2026-1 v16, 2026-1 v15
+    CV: "winst- en verliesrekening (in €) over eerste kwartaal 2021 liquiditeitsoverzicht (in €) in eerste kwartaal 2021 verdeling resultaat vennootschapsbelasting: 500.000 – 390.000 + cash dividend: 390.000 5 x 2 x 0,5 (2021-1 v21)"
+    CV: "• Een aandeel moet een lage volatiliteit hebben 1 (2021-1 v23)"
+- Personeel (loonkosten, arbeidsovereenkomst): 12/12 examens, 31 vragen. Bijv. 2026-2 v3, 2026-2 v2, 2026-2 v1, 2026-1 v19
+    CV: "Verwachte constante kosten over 2021 ruimte voor berekeningen constante personeelskosten (2021-1 v11)"
+    CV: "164.640 x 0,25 variabele personeelskosten (2021-1 v12)"
+- Constante en variabele kosten: 11/12 examens, 26 vragen. Bijv. 2026-2 v19, 2026-2 v18, 2026-2 v7, 2026-2 v5
+    CV: "Verwachte constante kosten over 2021 ruimte voor berekeningen constante personeelskosten (2021-1 v11)"
+    CV: "• variabele kosten = 0,21 + 5 19,00x 20 = 0,21 + 0,19 = 0,40 1 (2021-2 v13)"
+- Eigen vermogen / vreemd vermogen: 11/12 examens, 26 vragen. Bijv. 2026-2 v23, 2026-1 v22, 2026-1 v4, 2025-2 v20
+    CV: "Pand 340.000 Eigen vermogen 184.000 (2021-1 v8)"
+    CV: "• Een converteerbare obligatielening is vreemd vermogen, 1 (2021-2 v8)"
+- Interest / rente: 11/12 examens, 34 vragen. Bijv. 2026-2 v29, 2026-2 v27, 2026-2 v25, 2026-1 v25
+    CV: "• benodigd vreemd vermogen: 0,6 x (544.500 + 36.300) = 348.480 interestkosten eerste halfjaar: 0,04 x 0,5 x 348.480 = 6.969,60 2 (2021-3 v13)"
+    CV: "• verwachte toename interestkosten en afschrijvingskosten in 2021: 13.590,72 (vraag 13) + 36.750 (vraag 14) = 50.340,72 435.040 > 50.340,72 1 (2021-3 v15)"
+- Balans (activa, passiva): 10/12 examens, 14 vragen. Bijv. 2026-2 v23, 2026-1 v22, 2026-1 v4, 2026-1 v2
+    CV: "Mutaties balans TMB als gevolg van de financiële feiten op 30 december 2020 debet +/- mutaties balans TMB +/- credit (2021-1 v16)"
+    CV: " De teller blijft gelijk én  het kort vreemd vermogen / de noemer blijft gelijk. c geen  De liquide middelen nemen net zoveel toe als de vlottende activa afnemen, dus de teller blijft gelijk én  het kort vreemd vermogen / de noemer blijft gelijk. (2021-3 v27)"
+- Sparen en beleggen / risico: 10/12 examens, 20 vragen. Bijv. 2026-2 v25, 2026-1 v16, 2026-1 v6, 2025-2 v29
+    CV: "• Minder risico voor de bank 1 (2021-1 v10)"
+    CV: "• Bij het kopen van alleen 100 aandelen Jacobsen wordt een hoger risico gelopen 1 (2021-1 v27)"
+- Liquiditeit (current ratio, quick ratio): 9/12 examens, 14 vragen. Bijv. 2026-2 v23, 2026-1 v3, 2025-2 v29, 2025-2 v17
+    CV: "(in €) over eerste kwartaal 2021 liquiditeitsoverzicht (2021-1 v20)"
+    CV: "(in €) over eerste kwartaal 2021 liquiditeitsoverzicht (2021-1 v21)"
+- Afschrijving: 8/12 examens, 10 vragen. Bijv. 2026-1 v25, 2025-1 v12, 2024-2 v6, 2023-2 v7
+    CV: "EBITDA 85.425,34 afschrijvingskosten 1.850,00 (zie vraag 11) (2021-1 v12)"
+    CV: "• verwachte toename interestkosten en afschrijvingskosten in 2021: 13.590,72 (vraag 13) + 36.750 (vraag 14) = 50.340,72 435.040 > 50.340,72 1 (2021-3 v15)"
+- Rechtsvorm (bv, nv, vof, eenmanszaak): 8/12 examens, 17 vragen. Bijv. 2026-2 v14, 2026-2 v13, 2025-1 v5, 2024-1 v16
+    CV: "• In geval van faillissement kan de bank bij een eenmanszaak aanspraak doen op het privévermogen van Lucy en bij een besloten vennootschap niet: alleen op het vermogen van de bv zelf 1 (2021-1 v10)"
+    CV: "voorwaarde onderwerp voldaan ja/nee ruimte voor uitleg / berekening 1, 2 en 5 beloning Lucy is mogelijk ja (83.575,34 – 7.516,19) > 57.360 3 rechtsvorm ja ‘Jucy stemt in’ 4 rentedekking ja 11,1 > 7,0 (2021-1 v13)"
+- Brutowinst / omzet: 8/12 examens, 19 vragen. Bijv. 2026-2 v19, 2026-2 v18, 2026-1 v25, 2026-1 v12
+    CV: "De verwachte EBIT van Juicy Lucy over 2021 ruimte voor berekeningen omzet 164.640,00 343 x 60 x 8 inkoopwaarde van de omzet (2021-1 v12)"
+    CV: "marktaandeel op basis van omzet van Apeldoorn = 5.000 x 40 120.000 x 41 x 100% = 4,07%. Dit is < 5,00% van Emmen. (2021-2 v5)"
+- Solvabiliteit: 7/12 examens, 13 vragen. Bijv. 2026-2 v26, 2026-2 v25, 2026-1 v27, 2025-2 v17
+    CV: "Bij beschikbaar stellen van (maximaal) cashdividend daalt het eigen vermogen en neemt het kort vreemd vermogen toe (en verslechtert de solvabiliteit). (2023-2 v16)"
+    CV: "• Een gezonde solvabiliteitspositie kan leiden tot een lager interestpercentage / Als gevolg van een gezondere vermogenspositie kan er tegen een lagere interestvergoeding geleend worden 1 (2023-2 v17)"
+- Btw: 7/12 examens, 9 vragen. Bijv. 2026-1 v22, 2025-1 v6, 2024-2 v19, 2024-2 v5
+    CV: "• resultaat per product 1,00 verkoopprijs exclusief btw 2,00 btw 0,18 verkoopprijs inclusief btw € 2,18 1 (2021-2 v13)"
+    CV: "25,00 kostprijs 110,00 winstopslag 25% van 110,00 27,50 verhuurprijs exclusief btw 137,50 btw 28,88 verhuurprijs inclusief btw 166,38 (2023-1 v9)"
+
+REGELMATIG
+- Kostprijs (vaste en variabele kosten): 6/12 examens, 7 vragen. Bijv. 2026-2 v5, 2024-2 v14, 2024-2 v7, 2023-2 v26
+    CV: "• constante kosten = 2155.000.000 = 0,60 standaardkostprijs 1,00 1 (2021-2 v13)"
+    CV: "bedrag constante kosten in kostprijs 75% van 5 16.575 2 x 5 85,00 bedrag variabele kosten in kostprijs (2023-1 v9)"
+- Kasstroom / ontvangsten en uitgaven: 6/12 examens, 8 vragen. Bijv. 2026-2 v29, 2026-1 v14, 2025-2 v29, 2025-2 v6
+    CV: "berekeningen: uitgaven mogelijkheid a mogelijkheid b totale interest over de lening voor 2 jaar 505.000 x 0,04 = 20.200 479.750 x 0,04 = 19.190 39.390 (2023-2 v15)"
+    CV: "De liquide middelen nemen in het eerste jaar minder af, omdat de uitgaven aan lease in het eerste jaar lager zijn dan de uitgaven van de totale investering. (2024-2 v13)"
+- Voorraad: 6/12 examens, 8 vragen. Bijv. 2026-2 v23, 2026-1 v6, 2025-1 v14, 2024-2 v20
+    CV: "Voorraad 6.000 Rekening- courantkrediet (2021-1 v8)"
+    CV: "debet mutatiebalans 1 juni 2023 getal x € 1 credit balanspost +/- bedrag balanspost +/- bedrag voorraad -/- 3.500 eigen vermogen / resultaat + + 1.400 debiteuren + 5.929 te betalen btw + + 1.029 totaal + 2.429 totaal + + 2.429 (2024-2 v5)"
+- Annuïteit / lening: 5/12 examens, 9 vragen. Bijv. 2026-2 v29, 2026-2 v28, 2026-1 v24, 2026-1 v20
+    CV: "• Het risico voor oom Zuiker is dat hij geen interest en aflossing ontvangt. De cas hflow geeft (bij benadering) de geldstroom weer, waaruit de interest en aflossing betaald worden (2023-2 v12)"
+    CV: "18.614,20 totale aflossing over 2 jaar 25.250 x 2 = 50.500 11.717,49 uitgekeerd dividend aan HUP 2.000 x 10,27 x 2 = 41.080,00 totale uitgaven € 89.890 € 71.411,69 (2023-2 v15)"
+- Marketing (marketingmix, 4 P's, doelgroep): 5/12 examens, 8 vragen. Bijv. 2026-1 v25, 2025-1 v28, 2025-1 v7, 2024-2 v31
+    CV: "• Er worden meerdere doelgroepen onderscheiden met een verschillende invulling van de marketingmix: 1 (2022-1 v5)"
+    CV: "• opdelen van de afzetmarkt in verschillende doelgroepen, (waarbij iedere doelgroep een aantal gemeenschappelijke kenmerken heeft) 1 (2023-1 v3)"
+- Winst- en verliesrekening / resultaat: 4/12 examens, 5 vragen. Bijv. 2026-2 v6, 2024-2 v8, 2021-2 v14, 2021-1 v21
+    CV: "(in €) in eerste kwartaal 2021 verkopen 330.578,51 389.500 onderhoud 3.000 20.000 ruimte voor berekening en: winst- en verliesrekening (2021-1 v20)"
+    CV: "(20.000 – 25.000) x 0,60 = 3.000 nadelig voorcalculatorisch bedrijfsresultaat = € 17.000 voordelig 1 (2021-2 v14)"
+- Obligaties: 4/12 examens, 8 vragen. Bijv. 2025-1 v26, 2025-1 v25, 2025-1 v23, 2022-1 v13
+    CV: "Bedrijfspand + 2.000.000 Agio op obligaties + 242.500 (2021-1 v16)"
+    CV: "• Een converteerbare obligatielening is vreemd vermogen, 1 (2021-2 v8)"
+- Vennootschapsbelasting: 4/12 examens, 4 vragen. Bijv. 2025-1 v1, 2022-1 v12, 2021-3 v24, 2021-1 v21
+    CV: "winst- en verliesrekening (in €) over eerste kwartaal 2021 liquiditeitsoverzicht (in €) in eerste kwartaal 2021 verdeling resultaat vennootschapsbelasting: 500.000 – 390.000 + cash dividend: 390.000 5 x 2 x 0,5 (2021-1 v21)"
+    CV: "• De vennootschapsbelasting in België is hoger dan in Zwitserland 1 (2021-3 v24)"
+- Rentabiliteit totaal vermogen (RTV): 3/12 examens, 4 vragen. Bijv. 2024-2 v24, 2024-2 v16, 2022-1 v28, 2021-2 v18
+    CV: "x RTV = 13,6% omzet = € 200.000 (2021-2 v18)"
+    CV: "• RTV = 400 + 293.700 x 100% = 11,6% (2022-1 v28)"
+- Contante waarde / eindwaarde: 3/12 examens, 3 vragen. Bijv. 2026-2 v10, 2025-2 v8, 2025-1 v19
+    CV: "• eindwaarde spaarsaldo op 31 december 2033 bij geen opnames: 128.441,92 x 1,001 105 = 142.654,32 1 (2025-1 v19)"
+    CV: "• contante waarde: 250.000 x 1,005 -6 = € 242.630 1 (2025-2 v8)"
+
+SOMS
+- Break-evenafzet / -omzet: 2/12 examens, 2 vragen. Bijv. 2025-2 v23, 2022-1 v23
+    CV: "• Break-evenomzet 2025: 1.017.900 0,40 = € 2.544.750 (2025-2 v23)"
+- Hypotheek: 2/12 examens, 2 vragen. Bijv. 2026-1 v21, 2025-1 v8
+    CV: "Voorbeelden van juiste antwoorden zijn:  notariskosten  taxatiekosten  (hypotheek)adviseurskosten / bemiddelingskosten  makelaarskosten (2025-1 v8)"
+    CV: "Hypotheekrecht kan alleen gegeven worden bij leningen voor onroerende goederen (en fitnessapparaten zijn roerende goederen). (2026-1 v21)"
+- Rentabiliteit eigen vermogen (REV): 1/12 examens, 1 vragen. Bijv. 2026-2 v26
+    CV: "• REV = 37.753.000237.837.500 x 100% = 15,9% 1 (2026-2 v26)"
+- Liquiditeitsbegroting: 1/12 examens, 1 vragen. Bijv. 2024-2 v19
+    CV: "liquiditeitsbegroting maart 2024 (getallen x €) berekening bedrag contante ontvangsten (2024-2 v19)"
+- Inkomstenbelasting / box: 1/12 examens, 1 vragen. Bijv. 2022-1 v26
+    CV: "• echter door een stijging van het resultaat voor belasting, zal de te betalen winstbelasting / inkomstenbelasting stijgen. (2022-1 v26)"
+- Organisatiestructuur: 1/12 examens, 1 vragen. Bijv. 2026-2 v17
+    CV: "In de oude structuur werd slechts eenmaal gebruikgemaakt van het lage belastingtarief (, terwijl hier in de nieuwe organisatiestructuur driemaal van gebruikgemaakt wordt). (2026-2 v17)"
+- Inflatie / koopkracht: 1/12 examens, 1 vragen. Bijv. 2023-2 v18
+    CV: "• Conflict: behoud koopkracht versus winstgevendheid / dividend. (2023-2 v18)"
+
+TERUGKERENDE CV-REGELS (aantal vragen waarin dit in het CV staat)
+- Uitleg/berekening ontbreekt: 0 punten: 15 vragen
+- Conclusie vereist: 6 vragen
+- Eenheid / afronding: 1 vragen
