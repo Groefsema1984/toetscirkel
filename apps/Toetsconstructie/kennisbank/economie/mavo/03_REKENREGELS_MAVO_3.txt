@@ -1,0 +1,117 @@
+CHANGELOG
+5 oktober 2026 - eerste versie. Opgesteld door de AI na de bouw van H1 Hoe welvarend ben jij? en H2 Geld genoeg voor MAVO 3.
+* De regels van hoofdstuk 1 stonden eerst in 03_REKENREGELS_MAVO_4 (tiende versie). Dat was fout: hoofdstuk 1 en 2 zijn stof van klas 3. Ze zijn hierheen verplaatst.
+* NIEUW: DEEL 2G, 3G en 4G voor hoofdstuk 2 (Geld genoeg).
+* STATUS: CONCEPT. De docent stelt de regels vast; pas daarna gelden ze als norm.
+
+BRONBESTAND: 03_REKENREGELS_MAVO_3
+DOELGROEP: MAVO 3 (VMBO-GT, ERK B1) | methode Pincode, hoofdstuk 1 (Hoe welvarend ben jij?) en hoofdstuk 2 (Geld genoeg)
+FUNCTIE: de exacte rekenregels, notatie en afronding voor lessen, werkbladen en toetsen bij hoofdstuk 1 en 2 van mavo 3.
+INTEGRATIE: gebruik samen met 00_CONSTRUCTIE_EISEN_HTML (breuknotatie, vervagende voorbeelden) en 04_DIDACTIEK_MASTER (kijkwijzer, Saboteur).
+AFBAKENING: de lessen van klas 3 volgen alleen het kader van de methode. Begrippen en rekenregels uit de examensyllabus van klas 4 komen er niet bij, tenzij de docent erom vraagt.
+
+[DEEL 1: ALGEMENE REGELS]
+De nummers zijn gelijk aan die in 03_REKENREGELS_MAVO_4, zodat een leerling in klas 4 dezelfde regels terugziet. Regels die in klas 3 niet voorkomen, zijn weggelaten.
+1. Geen algebra. Geen x, geen vergelijkingen. Elke som is een rij rekenstappen met getallen.
+2. Het 3-stappenmodel bij elke rekenvraag: FORMULE in woorden -> BEREKENING met getallen -> ANTWOORD met eenheid.
+3. Geldbedragen: euroteken, spatie, twee decimalen, punt bij duizendtallen. Voorbeeld: € 1.582,40.
+4. Percentages: een decimaal, ook als die nul is. Voorbeeld: 5,0%.
+6. Rond pas af in het eindantwoord, niet tussendoor. UITZONDERING in hoofdstuk 2: bij samengestelde rente rond je elk jaar af op hele centen, omdat de bank dat ook doet (DEEL 2G, regel 3).
+7. Notatie van delen: op het bord altijd een verticale breuk (teller boven, noemer onder). Op papier mag het deelteken ( : ). Nooit een schuine streep.
+8. Een percentage nemen zonder algebra: getal : 100 x percentage. Voorbeeld: 3% van € 3.200,00 = € 3.200,00 : 100 x 3 = € 96,00.
+9. Alleen een antwoord zonder berekening = 0 punten. Een vergeten euroteken kost 1 punt.
+10. Fout-door-fout: wie na een fout met de juiste methode doorrekent, houdt de punten van de latere stappen.
+12. Drie soorten procentsommen uit elkaar houden: DEEL NEMEN (bedrag : 100 x percentage), GROEI ((nieuw - oud) : oud x 100%) en AANDEEL (deel : geheel x 100%). Lees eerst welke van de drie gevraagd wordt.
+18. Tussenstappen: schrijf een getal in een tussenstap precies zoals het in de opgave staat. 2,5% blijft 2,5 en wordt geen 3.
+19. Een indexcijfer is een kaal getal: geen euroteken en geen procentteken, met een decimaal. Voorbeeld: 107,5. Het basisjaar is altijd 100.
+20. Van week naar maand (en terug) reken je altijd via het jaar: een jaar heeft 52 weken en 12 maanden. Nooit keer vier of gedeeld door vier.
+21. (nieuw) Een saldo krijgt altijd een woord erbij: overschot of tekort bij een budgetplan, creditsaldo of debetsaldo bij een bankrekening. Een bedrag onder nul schrijf je met het minteken vóór het euroteken: - € 24,67.
+22. (nieuw) Een rentepercentage geldt per jaar, tenzij de opgave iets anders zegt.
+
+[DEEL 2F: FORMULES BIJ HOOFDSTUK 1] (overgenomen uit 03_REKENREGELS_MAVO_4, 5 oktober 2026)
+De zeven rekenregels van hoofdstuk 1, plus het saldo. De voorbeelden komen uit de lessen; Yara en haar bedragen zijn verzonnen.
+1. Percentage van een bedrag (§ 1.1) = bedrag : 100 x percentage. Reken eerst 1% uit. Voorbeeld: 8% van € 250,00 = € 250,00 : 100 = € 2,50; € 2,50 x 8 = € 20,00.
+   Korting: wat je betaalt = bedrag - korting. Voorbeeld: € 85,00 met 20% korting: € 17,00 korting, je betaalt € 68,00. Lees of de vraag om de korting of om de prijs vraagt.
+2. Deel van het geheel (§ 1.2) = deel : geheel x 100%. Het geheel staat onder de streep. Voorbeeld: € 35,00 korting op € 250,00 = 14,0%.
+3. Procentuele verandering (§ 1.4) = (nieuw - oud) : oud x 100%. Je deelt altijd door oud. Voorbeeld: van € 12,00 naar € 13,80 = € 1,80 : € 12,00 x 100% = 15,0%. Een daling geeft een uitkomst onder nul: schrijf erbij "een daling".
+4. Van week naar maand (§ 1.3) = weekbedrag x 52 : 12. Voorbeeld: € 40,00 x 52 = € 2.080,00 per jaar; € 2.080,00 : 12 = € 173,33 per maand.
+   Van maand naar week = maandbedrag x 12 : 52. Voorbeeld: € 26,00 x 12 = € 312,00; € 312,00 : 52 = € 6,00 per week.
+5. Reserveren (§ 1.3) = bedrag : aantal maanden. Voorbeeld: € 360,00 : 12 = € 30,00 per maand.
+6. Koopkracht (§ 1.4) = loonstijging - inflatie. Voorbeeld: 2,5% - 4,0% = -1,5%: de koopkracht daalt. Schrijf altijd de conclusie erbij: stijgt, daalt of blijft gelijk.
+   Dit is de eenvoudige regel van het kader. De methode met indexcijfers (reëel inkomen = nominaal : prijsindex x 100) is stof van klas 4 en komt in mavo 3 niet voor.
+7. Indexcijfer (§ 1.4) = waarde verslagjaar : waarde basisjaar x 100. Voorbeeld: € 2,70 : € 2,50 x 100 = 108,0.
+   Aflezen: indexcijfer - 100 = de verandering in procenten sinds het basisjaar. 108,0 is 8,0% hoger; 92,0 is 8,0% lager.
+   Tussen twee jaren die geen basisjaar zijn, geldt regel 3: van 110 naar 121 is (121 - 110) : 110 x 100% = 10,0%, niet 11%.
+8. Saldo van een begroting (§ 1.3) = inkomsten - uitgaven. Boven nul is een overschot, onder nul een tekort. Schrijf het woord erbij. Voorbeeld: € 214,33 - € 239,00 = - € 24,67: een tekort.
+9. Terugrekenen (alleen route 3, Verdieping): is een percentage en het bijbehorende bedrag gegeven, reken dan eerst 1% uit en daarna 100%. Voorbeeld: 20% is € 14,00; 1% is € 0,70; 100% is € 70,00.
+
+[DEEL 3F: SIGNAALWOORDEN HOOFDSTUK 1] (overgenomen uit 03_REKENREGELS_MAVO_4, 5 oktober 2026)
+Stap 1 van het 3-stappenmodel is in hoofdstuk 1 het SIGNAALWOORD: de leerling wijst eerst het woord aan dat de regel kiest.
+* "bereken ...% van", "korting van ...%": het percentage is GEGEVEN. Regel 1.
+* "hoeveel procent van", "welk deel": er is een deel en een geheel. Regel 2.
+* "gestegen", "gedaald", "ten opzichte van", "hoeveel meer of minder": er is een oud en een nieuw bedrag. Regel 3.
+* "per week" en "per maand" in dezelfde som: regel 4.
+* "over ... maanden", "opzij zetten", "sparen voor": regel 5.
+* "koopkracht": regel 6.
+* "indexcijfer", "basisjaar": regel 7.
+Vanaf les 3 staan de sommen op het werkblad door elkaar. Elk thuisblad sluit af met twee standaardsommen: regel 2 en regel 3, met de formule in een hulpvak.
+
+[DEEL 4F: VALKUILENLIJST HOOFDSTUK 1] (overgenomen uit 03_REKENREGELS_MAVO_4, 5 oktober 2026)
+* 1.1 Delen door het percentage in plaats van door honderd (€ 60,00 : 5). Signaal: de korting is groter dan logisch.
+* 1.1 De korting geven als de vraag om de prijs vraagt, of andersom.
+* 1.1 Een telefoon een primaire behoefte noemen. Of: schaarste uitleggen als "bijna op".
+* 1.2 Deel en geheel omdraaien (€ 200,00 : € 50,00). Signaal: een uitkomst boven de 100%.
+* 1.2 Sociale en commerciële invloed verwisselen. Of: een spot van de overheid commercieel noemen.
+* 1.2 Bij "welke P?" kiezen voor het product waar het advies over gaat, terwijl het om personeel gaat.
+* 1.3 Keer vier doen van week naar maand (€ 40,00 x 4 = € 160,00).
+* 1.3 Zakgeld of kinderbijslag inkomen uit arbeid noemen. Het is overdrachtsinkomen.
+* 1.3 Bij reserveren het aantal maanden als percentage gebruiken (€ 480,00 : 100 x 8).
+* 1.3 Bij een tekort "overschot" schrijven, of de bedragen optellen in plaats van aftrekken.
+* 1.4 Delen door nieuw in plaats van door oud. Signaal: 7,4% waar 8,0% hoort.
+* 1.4 Bij koopkracht alleen naar het loon kijken en de inflatie vergeten.
+* 1.4 Verslagjaar en basisjaar omdraaien. Signaal: de prijs steeg, maar het indexcijfer is lager dan 100.
+* 1.4 Een euroteken of procentteken achter een indexcijfer zetten.
+* 1.4 Een indexcijfer van 92 lezen als "92% duurder" of als "€ 92,00".
+* 1.4 Denken dat bij inflatie ALLE prijzen stijgen. Inflatie is een gemiddelde.
+* Toetsvorm: bij een rekenvraag alleen het antwoord opschrijven. Of: bij "noteer de nummers" maar één van de twee woorden goed (dan 0 punten).
+
+[DEEL 2G: FORMULES BIJ HOOFDSTUK 2] (nieuw, 5 oktober 2026)
+De rekenregels van hoofdstuk 2 (Geld genoeg). De voorbeelden komen uit de lessen; Yara, Sem en hun bedragen zijn verzonnen.
+1. Reserveren met restwaarde (§ 2.1) = (aanschafprijs - restwaarde) : aantal maanden. Voorbeeld: € 700,00 - € 100,00 = € 600,00; € 600,00 : 50 = € 12,00 per maand. Is er geen restwaarde, dan geldt hoofdstuk 1, regel 5.
+2. Enkelvoudige rente (§ 2.2) = spaarbedrag : 100 x percentage x aantal jaren. Reken eerst de rente van één jaar uit. Voorbeeld: € 500,00 tegen 3%, 2 jaar: € 500,00 : 100 x 3 = € 15,00 per jaar; € 15,00 x 2 = € 30,00.
+3. Samengestelde rente (§ 2.2): groeifactor = 1 + percentage : 100. Elk jaar: tegoed x groeifactor. Reken jaar voor jaar en rond elk jaar af op centen. Voorbeeld: € 500,00 tegen 3%: jaar 1 € 500,00 x 1,03 = € 515,00; jaar 2 € 515,00 x 1,03 = € 530,45.
+   Geen machten: mavo 3 schrijft elk jaar op een eigen regel. Hoogstens drie jaar in een som.
+4. Reële rente (§ 2.2) = nominale rente - inflatie. Voorbeeld: 1,3% - 3,4% = -2,1%: de koopkracht van het spaargeld daalt. Schrijf altijd de conclusie erbij.
+5. Kredietkosten (§ 2.3) = termijnbedrag x aantal termijnen - krediet. Voorbeeld: 12 termijnen van € 54,00 voor € 600,00: € 648,00 - € 600,00 = € 48,00.
+6. Nieuw saldo van een bankrekening (§ 2.4) = oud saldo + ontvangsten - betalingen. Onder nul is een debetsaldo (je staat rood), boven nul een creditsaldo.
+7. Wat de bank verdient (§ 2.4) = rente die de bank ontvangt op leningen - rente die de bank betaalt op spaargeld. Voorbeeld bij € 10.000,00: 7,0% ontvangen is € 700,00; 1,3% betaald is € 130,00; verschil € 570,00.
+8. Saldo van een budgetplan (§ 2.1) = inkomsten - uitgaven. Dezelfde regel als hoofdstuk 1, regel 8.
+9. Terugrekenen (alleen route 3, Verdieping): het aantal maanden = bedrag dat je nog nodig hebt : wat je per maand kunt reserveren. Het rentepercentage = rente van één jaar : spaarbedrag x 100%.
+
+[DEEL 3G: SIGNAALWOORDEN HOOFDSTUK 2] (nieuw, 5 oktober 2026)
+* "reserveren", "restwaarde", "de oude levert nog ... op": regel 1.
+* "enkelvoudige rente", "staat vast", "deposito": regel 2.
+* "samengestelde rente", "rente op rente", "hoeveel staat er na ... jaar": regel 3.
+* "reële rente", "koopkracht van het spaargeld", rente en inflatie in dezelfde som: regel 4.
+* "kredietkosten", "termijnen", "hoeveel betaal je extra": regel 5.
+* "saldo", "debet", "credit", "rood staan": regel 6.
+Vanaf les 2 staan de sommen op het werkblad door elkaar, met op elk blad één som uit hoofdstuk 1.
+
+[DEEL 4G: VALKUILENLIJST HOOFDSTUK 2] (nieuw, 5 oktober 2026)
+* 2.1 De restwaarde vergeten (€ 800,00 : 30 in plaats van € 600,00 : 30).
+* 2.2 Bij enkelvoudige rente het aantal jaren vergeten: alleen de rente van één jaar geven.
+* 2.2 De groeifactor verkeerd schrijven: 1,5 bij 5% in plaats van 1,05. Of 1,3 bij 3%.
+* 2.2 Bij samengestelde rente elk jaar opnieuw met het beginbedrag rekenen. Signaal: de uitkomst is gelijk aan die van enkelvoudige rente.
+* 2.2 Bij reële rente het minteken vergeten, of rente en inflatie optellen.
+* 2.2 Denken dat beleggen altijd meer oplevert dan sparen.
+* 2.3 Het krediet niet aftrekken: het totaal van de termijnen als kredietkosten geven (€ 648,00).
+* 2.3 De lening met het laagste termijnbedrag de goedkoopste noemen. Een langere looptijd kost vaak meer.
+* 2.3 Een hypotheek consumptief krediet noemen.
+* 2.4 Debet en credit verwisselen. Of: alle bedragen optellen.
+* 2.4 Betalen met de telefoon chartaal geld noemen. Het is giraal geld.
+* 2.4 Prijzen vergelijken "ruilmiddel" noemen. Het is de functie rekenmiddel.
+* Toetsvorm: bij een rekenvraag alleen het antwoord opschrijven. Of: bij "noteer de nummers" maar één van de twee woorden goed (dan 0 punten).
+
+[DEEL 5: CONTROLE DOOR DE AI]
+Elke uitkomst in een les, werkblad of toets wordt voor oplevering automatisch nagerekend. Alle gegevens in sommen (namen, lonen, rentes, prijzen) zijn fictief en worden zo gelabeld, behalve actualiteit met bron en datum.
+Open punten voor de docent: (1) mag mavo 3 bij samengestelde rente elk jaar op centen afronden, zoals nu? (2) blijft het bij hoogstens drie jaar samengestelde rente? (3) hoort terugrekenen (regel 9) alleen in de verdieping?

@@ -1,0 +1,252 @@
+CHANGELOG
+5 oktober 2026 - elfde versie: CORRECTIE. Hoofdstuk 1 (Hoe welvarend ben jij?) is stof van MAVO 3, niet van mavo 4. DEEL 2F, 3F en 4F zijn verplaatst naar het nieuwe bestand 03_REKENREGELS_MAVO_3; hier staat alleen nog een verwijzing. Dit bestand geldt weer voor hoofdstuk 4 tot en met 8. STATUS blijft CONCEPT.
+5 oktober 2026 - tiende versie: DEEL 2F (formules hoofdstuk 1), DEEL 3F (signaalwoorden hoofdstuk 1) en DEEL 4F (valkuilen hoofdstuk 1) toegevoegd; algemene regel 19 en 20 toegevoegd. Het bestand geldt nu ook voor hoofdstuk 1 (EC/K/4A). STATUS blijft CONCEPT.
+4 oktober 2026 - negende versie: H4 aangevuld na de ombouw naar zeven lessen (obligatierente, manjaren, vacatures terugrekenen; vier valkuilen erbij). STATUS blijft CONCEPT.
+3 oktober 2026 - achtste versie: algemene regel 18 toegevoegd (tussenstappen niet afronden).
+3 oktober 2026 - zevende versie: DEEL 2E (formules hoofdstuk 8) en DEEL 4E (valkuilen hoofdstuk 8) toegevoegd; algemene regel 17 toegevoegd. STATUS blijft CONCEPT.
+3 oktober 2026 - zesde versie: bestand hernoemd naar 03_REKENREGELS_MAVO_4 (een naam zonder hoofdstuknummers, die niet veroudert). Regel 16 aangescherpt voor het pond. STATUS blijft CONCEPT tot de docent de regels vaststelt.
+3 oktober 2026 - vijfde versie: DEEL 2D (formules hoofdstuk 7), DEEL 3D (leerkoersen hoofdstuk 7) en DEEL 4D (valkuilen hoofdstuk 7) toegevoegd; algemene regel 16 toegevoegd. Het bestand geldt nu ook voor hoofdstuk 7; de naam is nog niet aangepast. STATUS blijft CONCEPT.
+3 oktober 2026 - vierde versie: bestand hernoemd naar 03_REKENREGELS_MAVO_4_H4_H5_H6, omdat het voor drie hoofdstukken geldt. De oude naam 03_REKENREGELS_H4_ARBEID_EN_PRODUCTIE vervalt. Inhoud ongewijzigd. STATUS blijft CONCEPT tot de docent de regels vaststelt.
+3 oktober 2026 - derde versie: DEEL 2C (formules hoofdstuk 6), DEEL 3C (leertarieven hoofdstuk 6) en DEEL 4C (valkuilen hoofdstuk 6) toegevoegd; algemene regel 13 tot en met 15 toegevoegd. Het bestand geldt nu voor hoofdstuk 4, 5 en 6. STATUS blijft CONCEPT.
+3 oktober 2026 - tweede versie: DEEL 2B (formules hoofdstuk 5) en DEEL 4B (valkuilen hoofdstuk 5) toegevoegd; algemene regel 11 en 12 toegevoegd. De bestandsnaam is gelijk gebleven; het bestand geldt nu voor hoofdstuk 4 en 5.
+3 oktober 2026 - eerste versie. Opgesteld door de AI tijdens de bouw van de lessenreeks H4, omdat dit bestand
+nog ontbrak. STATUS: CONCEPT. De docent stelt de regels vast; pas daarna gelden ze als norm.
+
+BRONBESTAND: 03_REKENREGELS_MAVO_4
+DOELGROEP: MAVO 4 (VMBO-GT, ERK B1) | EXAMENDOMEIN EC/K/5A EN VERDER (hoofdstuk 4 tot en met 8)
+FUNCTIE: de exacte rekenregels, notatie en afronding voor lessen, werkbladen en toetsen bij hoofdstuk 4 tot en met 8 van mavo 4. Voor mavo 3 (hoofdstuk 1 en 2): zie 03_REKENREGELS_MAVO_3.
+INTEGRATIE: gebruik samen met 00_CONSTRUCTIE_EISEN_HTML (breuknotatie, vervagende voorbeelden) en
+04_DIDACTIEK_MASTER (kijkwijzer, Saboteur).
+
+[DEEL 1: ALGEMENE REGELS]
+1. Geen algebra. Geen x, geen vergelijkingen. Elke som is een rij rekenstappen met getallen.
+2. Het 3-stappenmodel bij elke rekenvraag: FORMULE in woorden -> BEREKENING met getallen -> ANTWOORD met eenheid.
+3. Geldbedragen: euroteken, spatie, twee decimalen, punt bij duizendtallen. Voorbeeld: € 1.582,40.
+4. Percentages: een decimaal, ook als die nul is. Voorbeeld: 5,0%.
+5. Aantallen personen en banen: hele getallen met de eenheid erbij. Voorbeeld: 42.300 personen.
+6. Rond pas af in het eindantwoord, niet tussendoor.
+7. Notatie van delen: op het bord altijd een verticale breuk (teller boven, noemer onder). Op papier mag het deelteken ( : ). Nooit een schuine streep.
+8. Een percentage nemen zonder algebra: getal : 100 x percentage. Voorbeeld: 3% van € 3.200,00 = € 3.200,00 : 100 x 3 = € 96,00.
+9. Alleen een antwoord zonder berekening = 0 punten. Een vergeten euroteken kost 1 punt.
+10. Fout-door-fout: wie na een fout met de juiste methode doorrekent, houdt de punten van de latere stappen.
+
+11. Miljarden en miljoenen: schrijf het woord 'miljard' of 'miljoen' altijd bij het getal; dat is de eenheid. Bedragen in miljarden krijgen een decimaal (€ 35,6 miljard).
+12. Drie soorten procentsommen uit elkaar houden: DEEL NEMEN (bedrag : 100 x percentage), GROEI ((nieuw - oud) : oud x 100%) en AANDEEL (deel : geheel x 100%). Lees eerst welke van de drie gevraagd wordt.
+13. Leertarieven: als echte tarieven lastig rekenen, gebruikt de les afgeronde LEERTARIEVEN. De echte tarieven staan dan als feit met bron en datum op de dia; alle sommen (les, werkblad, toets) gebruiken dezelfde leertarieven. Zet het leertarief altijd bij de opgave.
+14. Een verhouding is een getal zonder euroteken, afgerond op twee decimalen (3 of 2,5 of 3,73).
+15. Een belasting wordt nooit lager dan € 0,00. Zijn de kortingen hoger dan de belasting, schrijf dan: 'minder dan nul, dus € 0,00'.
+16. Vreemde valuta: zet altijd het goede teken voor het bedrag ($, £) of schrijf de munt voluit (kronen). Twee decimalen, net als bij euro's. Naar euro's deel je ALTIJD door de koers, vanuit euro's doe je keer de koers; dat geldt voor elke munt. Gebruik NIET de vuistregel 'het getal wordt kleiner': die klopt bij de dollar en de kroon, maar niet bij het pond (1 euro = £ 0,85).
+17. Internationale cijfers (Wereldbank) staan in dollars: schrijf dan $ voor het bedrag en reken niet om naar euro's. Staat het ene getal in miljard en het andere in miljoen, reken dan eerst om (regel 11).
+18. Tussenstappen: schrijf een getal in een tussenstap precies zoals het in de opgave staat. 2,5% blijft 2,5 en wordt geen 3. Alleen het eindantwoord wordt afgerond.
+
+[DEEL 2: FORMULES BIJ HOOFDSTUK 4]
+Paragraaf 4.1
+* Brutoloon = uren x uurloon
+* Nettoloon = brutoloon - loonheffing
+* Loonheffing als percentage: brutoloon : 100 x percentage
+* Loon na een loonsverhoging: oud loon + (oud loon : 100 x percentage). Twee verhogingen na elkaar: de tweede reken je over het NIEUWE loon.
+* Minimumloon: een wettelijk uurloon. Bedragen per 1 juli 2026 (controleer bij elke nieuwe les): 21 jaar en ouder € 14,99 | 20 jaar € 11,99 | 19 jaar € 8,99 | 18 jaar € 7,50 | 17 jaar € 5,92 | 16 jaar € 5,17 | 15 jaar € 4,50.
+
+Paragraaf 4.2
+* Dividend = aantal aandelen x dividend per aandeel
+* Inleg = aantal aandelen x koers bij aankoop
+* Dividend in procenten = dividend : inleg x 100%
+* Koerswinst = aantal aandelen x (nieuwe koers - oude koers)
+* Totale opbrengst = koerswinst + dividend
+* Rente op een obligatie = bedrag : 100 x rentepercentage (toegevoegd 4 oktober 2026; uitleg met een voorbeeldregel, geen eigen les)
+* Schuld bij eenmanszaak of VOF: wat het bedrijfsvermogen niet dekt, betaalt de eigenaar uit privévermogen. Bij BV of NV: privé € 0, de aandeelhouder verliest hooguit zijn inleg.
+
+Paragraaf 4.3
+* Aanbod van arbeid = beroepsbevolking = werkenden + werklozen
+* Vraag naar arbeid = werkgelegenheid = bezette arbeidsplaatsen + vacatures
+* Terugrekenen: vacatures = vraag naar arbeid - bezette arbeidsplaatsen (toegevoegd 4 oktober 2026)
+* Manjaren = hele banen x 1 + halve banen x 0,5. Het antwoord is in manjaren, niet in personen. (toegevoegd 4 oktober 2026)
+* Werkloosheidspercentage = werklozen : beroepsbevolking x 100%
+* Terugrekenen: aantal werklozen = beroepsbevolking : 100 x werkloosheidspercentage
+* Deel van de banen dat verdwijnt = verdwenen banen : alle banen x 100%
+
+Paragraaf 4.4
+* Kosten van de uitkeringen = aantal werklozen x uitkering per persoon
+* Extra werklozen bij een stijging in procentpunten = beroepsbevolking : 100 x (nieuw percentage - oud percentage)
+
+[DEEL 2B: FORMULES BIJ HOOFDSTUK 5] (toegevoegd 3 oktober 2026)
+Paragraaf 5.1
+* Subsidie = prijs : 100 x percentage | Je betaalt = prijs - subsidie
+* Prijs met accijns = prijs zonder accijns + accijns per stuk (accijns is een vast bedrag, geen percentage)
+* Opbrengst accijns voor de overheid = aantal x accijns per stuk
+
+Paragraaf 5.2
+* Groei van het bbp = nieuw bbp - oud bbp
+* Groei in procenten = groei : OUDE bbp x 100% (een negatieve uitkomst is krimp)
+* Bbp na een groei = oud bbp + (oud bbp : 100 x groeipercentage)
+
+Paragraaf 5.3
+* Uitkering = laatste loon : 100 x percentage | Inkomensdaling = loon - uitkering
+* Kosten per werkende = uitkering : aantal werkenden per uitkering
+
+Paragraaf 5.4a
+* Van miljard naar miljoen: x 1.000 | Van miljoen naar miljard: : 1.000
+* Saldo = inkomsten - uitgaven. Negatief = begrotingstekort, positief = begrotingsoverschot. Noem het woord in het antwoord.
+* Schuld als percentage van het bbp = staatsschuld : bbp x 100%
+
+Paragraaf 5.4b
+* Nettoloon op het loonstrookje = brutoloon - loonheffing - pensioenpremie (loonheffing = loonbelasting + premie volksverzekeringen)
+* Aandeel accijns = accijns : prijs x 100%
+* Btw-bedrag uit een prijs inclusief 21% btw = prijs : 121 x 21
+
+Paragraaf 5.4c
+* OZB = WOZ-waarde : 100 x tarief (het tarief is een klein percentage, bijvoorbeeld 0,1)
+* Aanslag van de gemeente = OZB + rioolheffing + afvalstoffenheffing
+* Motorrijtuigenbelasting: aflezen bij gewicht (rij) en brandstof (kolom). Per jaar = 4 x het bedrag per kwartaal.
+
+Herhaling uit hoofdstuk 3 (voor de Grid Quiz)
+* Omzet = afzet x verkoopprijs (zonder btw)
+* Brutowinst = omzet - inkoopwaarde van de omzet | Nettowinst = brutowinst - bedrijfskosten
+* Van exclusief naar inclusief 21% btw: bedrag : 100 x 121 | Van inclusief naar exclusief: bedrag : 121 x 100
+
+[DEEL 3: UITGEWERKT VOORBEELD PER TREDE (VERVAGENDE VOORBEELDEN)]
+Trede 1 (I do, alles ingevuld):
+  Formule: werkloosheidspercentage = werklozen : beroepsbevolking x 100%
+  Eerst: beroepsbevolking = 38.200 + 1.800 = 40.000
+  Berekening: 1.800 : 40.000 x 100% = 4,5%
+Trede 2 (We do, de laatste stap is leeg):
+  Eerst: beroepsbevolking = 23.500 + 1.500 = 25.000
+  Berekening: ______ : ______ x 100% = ______ (antwoord: 6,0%)
+Trede 3 (They do): de blanco opgave op het werkblad, gemixt met andere regels.
+
+[DEEL 4: VALKUILENLIJST VOOR DE SABOTEUR]
+* 4.1 De loonheffing opschrijven als nettoloon. Signaal: een uurloon van nog geen € 2.
+* 4.1 De loonheffing optellen in plaats van aftrekken. Signaal: netto hoger dan bruto.
+* 4.2 Denken dat de eigenaren van een VOF alleen met het bedrijfsvermogen betalen. Signaal: een schuld die 'verdwijnt'.
+* 4.2 Rekenen met de koers in plaats van met het dividend per aandeel. Signaal: je krijgt je hele inleg elk jaar terug.
+* 4.2 Bij een BV of NV toch een bedrag uit het privévermogen laten betalen. (toegevoegd 4 oktober 2026)
+* 4.2 Een fusie en een overname door elkaar halen; een kartel 'samenwerking' noemen zonder te zeggen dat het verboden is. (toegevoegd 4 oktober 2026)
+* 4.3 Delen door alle inwoners in plaats van door de beroepsbevolking. Signaal: de berekening past niet bij de eigen formule.
+* 4.3 Vraag naar arbeid en aanbod van arbeid omdraaien ('de bakker biedt een baan aan').
+* 4.3 Vacatures meetellen bij het aanbod van arbeid.
+* 4.3 Werklozen meetellen bij de vraag naar arbeid. Signaal: de berekening past niet bij de eigen formule. (toegevoegd 4 oktober 2026)
+* 4.3 Bij manjaren de personen tellen: tien mensen is niet altijd tien manjaren. (toegevoegd 4 oktober 2026)
+* 4.4 Structurele werkloosheid bestrijden met meer bestedingen. Signaal: het oude product komt daardoor niet terug.
+* 4.4 Elke ontslagronde conjunctureel noemen.
+
+[DEEL 4B: VALKUILENLIJST HOOFDSTUK 5] (toegevoegd 3 oktober 2026)
+* 5.1 Privatiseren en nationaliseren verwisselen. Signaal: het bedrijf gaat naar een particulier, maar zou bij de collectieve sector horen.
+* 5.1 Accijns als percentage behandelen in plaats van als vast bedrag per stuk.
+* 5.2 De groei delen door het NIEUWE bbp. Signaal: de berekening past niet bij de eigen formule.
+* 5.2 Bij een recessie de belasting verhogen of bezuinigen als 'stimuleren' noemen.
+* 5.3 De bijstand een sociale verzekering noemen (betaald uit premies). Signaal: iemand die nooit premie betaalde krijgt toch een uitkering.
+* 5.3 De WW of WIA een volksverzekering noemen.
+* 5.4a Van miljard naar miljoen delen in plaats van vermenigvuldigen. Signaal: het getal wordt kleiner terwijl de eenheid kleiner wordt.
+* 5.4a Een negatief saldo een overschot noemen.
+* 5.4b Teller en noemer omdraaien bij een aandeel. Signaal: een aandeel boven de 100%.
+* 5.4b De btw een directe belasting noemen.
+* 5.4c Bij de OZB het tarief vergeten, of niet door 100 delen. Signaal: de OZB is veel hoger dan de rest van de aanslag.
+* 5.4c Het kwartaalbedrag van de motorrijtuigenbelasting als jaarbedrag opschrijven.
+
+[DEEL 2C: FORMULES BIJ HOOFDSTUK 6] (toegevoegd 3 oktober 2026)
+Paragraaf 6.1
+* Terug of bijbetalen = ingehouden loonheffing - verschuldigde belasting. Hoger dan nul: geld terug. Lager dan nul: bijbetalen.
+* Belastbaar inkomen box 1 = inkomsten uit werk + eigenwoningforfait - aftrekposten
+Paragraaf 6.2
+* Belasting box 1: eerst het inkomen VERDELEN over de schijven, dan PER SCHIJF rekenen (deel : 100 x percentage), dan OPTELLEN.
+* Vermogen = spaargeld + beleggingen - schulden
+* Belasting box 3 in drie stappen: (1) vermogen - heffingsvrij vermogen; (2) uitkomst : 100 x fictief rendement; (3) rendement : 100 x tarief.
+* Verschuldigde belasting = belasting box 1 + belasting box 3 - heffingskortingen (nooit lager dan € 0,00)
+* De bedragen van de heffingskortingen zijn altijd GEGEVEN. Leerlingen rekenen ze niet zelf uit.
+Paragraaf 6.3
+* Inkomensverhouding = hoog inkomen : laag inkomen. Bereken haar voor en na de maatregel. Kleiner getal = nivellering, groter getal = denivellering, gelijk = geen van beide.
+* Tweede bewijs: de stijging in procenten van beide inkomens vergelijken ((nieuw - oud) : oud x 100%).
+Paragraaf 6.4
+* Motorrijtuigenbelasting per jaar = 4 x het bedrag per kwartaal uit de tabel (rij = gewicht, kolom = brandstof).
+* Belasting in het eerste jaar van een nieuwe auto = motorrijtuigenbelasting per jaar + BPM (een keer, kolom = CO2-uitstoot).
+
+[DEEL 3C: LEERTARIEVEN HOOFDSTUK 6] (toegevoegd 3 oktober 2026)
+* Box 1: 36% tot € 40.000 - 38% tot € 80.000 - 50% daarboven. (Echt in 2026: 35,75% tot € 38.883; 37,56% tot € 78.426; 49,50% daarboven. Bron: Belastingdienst, bekeken 3 oktober 2026.)
+* Box 3: heffingsvrij vermogen € 60.000 - fictief rendement 6% - tarief 36%. (Echt in 2026: € 59.357; 6,00% op overige bezittingen; 36%. Het rendement op spaargeld is voorlopig. Tweede bron.)
+* Vaste ankerpersonen (verzonnen): Karin (belastbaar inkomen € 50.000, vermogen € 110.000, bijbetalen € 480,00), Sam (bijbaan, loon € 3.600, € 180,00 terug) en Bram (belastbaar inkomen € 34.000, € 460,00 terug).
+* De tabellen motorrijtuigenbelasting en BPM zijn fictief en staan op het tabelblad bij les 7.
+* Les 9 (zelf aangifte doen): teruggaaf vanaf € 19; aangifte van 1 maart tot 1 mei; tot 5 jaar terug. Deze drie gegevens elk jaar controleren.
+
+[DEEL 4C: VALKUILENLIJST HOOFDSTUK 6] (toegevoegd 3 oktober 2026)
+* 6.1a Denken dat de aangifte altijd bijbetalen betekent. Of: het loon invullen waar de ingehouden loonheffing hoort. Signaal: je 'krijgt' meer terug dan er is ingehouden.
+* 6.1b Het eigenwoningforfait aftrekken in plaats van optellen.
+* 6.2a Het hoogste tarief over het HELE inkomen nemen. Signaal: een klein beetje extra loon geeft een enorme sprong in belasting.
+* 6.2b Het heffingsvrij vermogen vergeten (6% van het hele vermogen). Of: stoppen bij het fictief rendement.
+* 6.2c Een heffingskorting van het INKOMEN afhalen in plaats van van de belasting. Signaal: het woord zegt het al, korting op de heffing.
+* 6.2c Een belasting onder nul laten uitkomen.
+* 6.3 Kijken naar het verschil in euro's in plaats van naar de verhouding. Signaal: 'het verschil is groter, dus denivellering' bij een gelijke procentuele stijging.
+* 6.3 De verhouding omdraaien (laag : hoog). Afspraak: altijd hoog : laag.
+* 6.4 Het kwartaalbedrag van de motorrijtuigenbelasting als jaarbedrag opschrijven. Of: de BPM ook keer vier doen.
+* 6.4 Ontduiken en ontwijken verwisselen. Draagkracht en profijt verwisselen.
+* Hele hoofdstuk: 'drie keer aftrekken op drie plekken' door elkaar halen: aftrekpost (van het inkomen), heffingsvrij vermogen (van het vermogen), heffingskorting (van de belasting).
+
+[DEEL 2D: FORMULES BIJ HOOFDSTUK 7] (toegevoegd 3 oktober 2026)
+Paragraaf 7.1
+* Invoerwaarde (uitvoerwaarde) = hoeveelheid x prijs per eenheid
+* Exportquote = exportwaarde : nationaal inkomen x 100%. Importquote = importwaarde : nationaal inkomen x 100%.
+* Saldo betalingsbalans = ontvangsten uit het buitenland - uitgaven aan het buitenland. Hoger dan nul: overschot. Lager dan nul: tekort.
+* Dekkingsgraad = exportwaarde : importwaarde x 100%. Mag boven de 100% uitkomen.
+* Van vreemd geld naar euro: bedrag : koers. Van euro naar vreemd geld: bedrag x koers. (De koers is altijd genoteerd als: 1 euro = ... vreemd geld.)
+Paragraaf 7.2
+* Btw = prijs zonder btw : 100 x percentage. Prijsverschil tussen twee landen = het verschil tussen de twee btw-bedragen.
+* De ECB-keten is een redenering, geen som: inflatie te hoog -> rente omhoog -> lenen duurder -> minder bestedingen -> inflatie daalt.
+Paragraaf 7.3
+* Invoerrecht = prijs : 100 x percentage. Prijs met invoerrecht = prijs + invoerrecht.
+* Pakketje van buiten de EU (tot 150 euro, tijdelijke regel sinds 1 juli 2026): aantal productsoorten x € 3,00.
+Paragraaf 7.4
+* Ruilvoordeel (twee landen, twee producten, twee dagen): totaal met specialisatie - totaal zonder ruil. Zonder ruil maakt elk land een dag per product. Met specialisatie maakt elk land twee dagen het product waar het het beste in is. GEEN EXAMENSTOF als som.
+
+[DEEL 3D: LEERKOERSEN HOOFDSTUK 7] (toegevoegd 3 oktober 2026)
+* 1 euro = $ 1,10 - 1 euro = £ 0,85 - 1 euro = 11 Noorse kronen. (Echt op 2 oktober 2026: $ 1,1225; £ 0,8503; 10,8315 kronen. Bron: ECB.)
+* Ankerbedrijf (verzonnen): Vishandel Kade 7 uit IJmuiden. Koopt kabeljauw in Noorwegen (kronen, buiten de EU), verkoopt aan Italie (euro), Engeland (pond) en New York (dollar).
+* Verzonnen landen in sommen: Visland (quotes), Noordland en Zuidland, Oostland en Westland, Bergland en Dalland (specialisatie).
+* Btw in sommen: Nederland 21%, Duitsland 19% (echt); Noordland 25%, Zuidland 20% (verzonnen).
+
+[DEEL 4D: VALKUILENLIJST HOOFDSTUK 7] (toegevoegd 3 oktober 2026)
+* 7.1a De importwaarde invullen bij de exportquote (of andersom). Signaal: de berekening past niet bij de eigen formule.
+* 7.1a Wederuitvoer verwarren met gewone export van eigen producten.
+* 7.1b Vermenigvuldigen met de koers bij het omrekenen NAAR euro's. Signaal: meer euro's dan dollars, terwijl de euro meer waard is.
+* 7.1b (docentvalkuil) De vuistregel 'naar euro's wordt het getal kleiner' aanleren. Bij het pond wordt het getal groter.
+* 7.1b 'Euro stijgt' en 'export wordt goedkoper' aan elkaar koppelen. Vast beeld: de wip (euro omhoog = onze export duurder, import goedkoper).
+* 7.2a Denken dat elk EU-land de euro heeft. Of: 'geen invoerrecht' als voordeel van de euro noemen (dat is de interne markt).
+* 7.2b Bij te hoge inflatie de rente VERLAGEN. Of: de ECB belasting laten verhogen.
+* 7.3 Het percentage van een invoerrecht als euro's bij de prijs optellen (15% wordt € 15,00).
+* 7.3 Contingentering en invoerrecht verwisselen.
+* 7.4 Bij specialisatie beide landen hetzelfde product laten maken.
+* Hele hoofdstuk: de vier delingen door elkaar halen: quote (door het nationaal inkomen), dekkingsgraad (door de import), invoerrecht (door honderd), omrekenen naar euro (door de koers).
+
+[DEEL 2E: FORMULES BIJ HOOFDSTUK 8] (toegevoegd 3 oktober 2026)
+Paragraaf 8.1
+* Inkomen per hoofd = nationaal inkomen : aantal inwoners. Eerst miljard omrekenen naar miljoen (keer duizend).
+* Landen vergelijken: hoog : laag = '... keer zo hoog' (een decimaal).
+* Lorenzkromme: tel de aandelen van de vijf groepen op, van arm naar rijk (cumulatief). De laatste uitkomst is altijd 100%. Een punt lees je af als: 'de armste ...% heeft samen ...% van het inkomen'.
+* Twee krommen vergelijken: de kromme die het verst van de rechte lijn buigt, hoort bij de ongelijkste verdeling.
+Paragraaf 8.2
+* Ruilvoet: GEEN berekening (syllabus). Regel: exportprijzen dalen of importprijzen stijgen = de ruilvoet verslechtert.
+Paragraaf 8.3
+* Rente = lening : 100 x percentage. Terugbetalen = lening + rente. Wat overblijft = extra opbrengst - terugbetaald bedrag.
+Paragraaf 8.4
+* Inkomen van een boer = oogst x prijs per kilo. Verschil door fairtrade = inkomen met - inkomen zonder.
+* Een maatregel beoordelen is geen som: kijk naar werkgelegenheid, inkomen en bestedingen, in het ontwikkelingsland EN in Nederland.
+
+[DEEL 4E: VALKUILENLIJST HOOFDSTUK 8] (toegevoegd 3 oktober 2026)
+* 8.1a Miljard niet omrekenen naar miljoen. Signaal: een inkomen per hoofd van een paar dollar per jaar.
+* 8.1a Denken dat een hoog inkomen per hoofd betekent dat niemand arm is.
+* 8.1b Het losse aandeel van een groep aflezen in plaats van het opgetelde getal. Signaal: de 'kromme' daalt of maakt een vreemde sprong.
+* 8.1b De lorenzkromme boven de rechte lijn tekenen (niet van arm naar rijk gesorteerd).
+* 8.2 Bij dalende exportprijzen zeggen dat de ruilvoet verbetert.
+* 8.2 Kenmerk, oorzaak en gevolg door elkaar halen.
+* 8.3 Delen door het percentage in plaats van door honderd (€ 300 : 12).
+* 8.3 Denken dat noodhulp de vicieuze cirkel doorbreekt. Of: een microkrediet een gift noemen.
+* 8.4 WHO (gezondheid) en WTO (handel) verwisselen. Let op: de syllabus zelf schrijft 'Wereld Handels Organisatie (WHO)'; dat is een verschrijving.
+* 8.4 Bij beoordelen alleen naar het ontwikkelingsland kijken en Nederland vergeten.
+
+[DEEL 1, AANVULLING] (toegevoegd 5 oktober 2026)
+19. Een indexcijfer is een kaal getal: geen euroteken en geen procentteken, met een decimaal. Voorbeeld: 107,5. Het basisjaar is altijd 100.
+20. Van week naar maand (en terug) reken je altijd via het jaar: een jaar heeft 52 weken en 12 maanden. Nooit keer vier of gedeeld door vier.
+
+[DEEL 2F, 3F EN 4F: VERPLAATST] (5 oktober 2026)
+De formules, signaalwoorden en valkuilen van hoofdstuk 1 (Hoe welvarend ben jij?) staan sinds de elfde versie in 03_REKENREGELS_MAVO_3. Dat hoofdstuk is stof van klas 3. Algemene regel 19 en 20 hierboven blijven ook in mavo 4 gelden.
+
+[DEEL 5: CONTROLE DOOR DE AI]
+Elke uitkomst in een les, werkblad of toets wordt voor oplevering automatisch nagerekend. Alle gegevens in sommen (namen, lonen, loonheffingen, gemeenten) zijn fictief en worden zo gelabeld, behalve wettelijke bedragen en actualiteit met bron en datum.
