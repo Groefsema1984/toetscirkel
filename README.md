@@ -93,6 +93,7 @@ De losse startbestanden van de drie apps werken nog, maar zijn niet meer nodig.
 - Code: `cirkel/kern/database.py` en `cirkel/kern/itembank.py`. In de apps is alleen `Oefentool/oefentool/instellingen.py`
   aangepast (welke database).
 - De back-up neemt van de kennisbank alleen json, txt en md mee; de examen-pdf's kostten per back-up zo'n 60 MB.
+- Zolang ToetsCirkel draait, maakt het zelf elke week een back-up in `ToetsCirkel_data/backups` (de nieuwste 30 blijven staan). Uitzetten: `TOETSCIRKEL_GEEN_BACKUP=1`.
 
 ## Fase 1 (één app)
 

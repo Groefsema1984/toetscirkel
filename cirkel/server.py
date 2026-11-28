@@ -210,6 +210,9 @@ def main() -> None:
     from werkzeug.serving import run_simple
     for basis, s in status.items():
         print(f"  {basis:<14} {'klaar' if s['ok'] else 'NIET GESTART: ' + s['fout'][:200]}")
+    if os.environ.get("TOETSCIRKEL_GEEN_BACKUP") != "1":
+        from cirkel import weekbackup
+        weekbackup.start()
     print(f"\nToetsCirkel draait op http://127.0.0.1:{POORT}  (stoppen: Ctrl+C)\n")
     run_simple("127.0.0.1", POORT, wsgi, threaded=True, use_reloader=False, use_debugger=False)
 
