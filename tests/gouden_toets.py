@@ -34,6 +34,7 @@ import paden  # noqa: E402
 
 BEHEERST, BIJNA = 0.8, 0.5          # zelfde grenzen als Toetsevaluatie/webapp/leerprofiel.py
 TOLERANTIE = 1e-6
+TIJDSTEMPELS = ("gemaakt", "datum", "tijd", "bron", "geimporteerd")   # veranderen bij elke berekening
 
 
 def _db() -> sqlite3.Connection:
@@ -105,7 +106,7 @@ def momentopname(toets_id: str) -> dict:
         [[r["leerling_id"], r["nr"], float(r["score"] or 0), r["leergat"] or ""] for r in rijen]).encode()).hexdigest()
 
     ia = _itemanalyse_module().uit_db(paden.DATABASES["toetsevaluatie.db"], toets_id)
-    ia_kort = {k: v for k, v in ia.items() if k not in ("gemaakt", "datum", "tijd", "bron")}
+    ia_kort = {k: v for k, v in ia.items() if k not in TIJDSTEMPELS}
 
     return {
         "toets_id": toets_id,
@@ -125,6 +126,8 @@ def verschillen(oud, nieuw, pad="") -> list[str]:
     if isinstance(oud, dict) and isinstance(nieuw, dict):
         uit = []
         for k in sorted(set(oud) | set(nieuw), key=str):
+            if k in TIJDSTEMPELS:
+                continue
             if k not in nieuw:
                 uit.append(f"{pad}/{k}: verdwenen")
             elif k not in oud:
