@@ -30,6 +30,20 @@ const tekst = JSON.stringify(C.opgaven || []), bron = (C.meta && C.meta.bronnaam
 const zoek = (x) => [path.dirname(p), __dirname].some((d) => fs.existsSync(path.join(d, x)));
 JSON.stringify(C, (k, v) => { if (k === "file" && typeof v === "string" && !zoek(v)) f("figuur ontbreekt: " + v); return v; });
 if (/undefined|NaN|\[object Object\]/.test(JSON.stringify(C))) f("de tekst bevat undefined, NaN of [object Object]");
+// ---- controle vóór afname (signalen, geen fouten): leeslast, verraden antwoorden, keuzes, leerdoeldekking
+const niveau = String((C.meta && C.meta.niveau) || "").toLowerCase(), MAXW = /mavo|vmbo/.test(niveau) ? 90 : /vwo/.test(niveau) ? 130 : 110;
+const vraagtekst = (q) => [q.text || "", ...((q.extra || []).filter((x) => typeof x === "string"))].join(" ");
+const woorden = (t) => (t.match(/[A-Za-zÀ-ÿ0-9€%]+/g) || []).length;
+qs.forEach((q) => { const n = woorden(vraagtekst(q)); if (n > MAXW) w(`vraag ${q.nr}: ${n} woorden in de vraag zelf (richtlijn ${niveau || "havo"}: hooguit ${MAXW}); zet context in de bron of de inleiding`); });
+const getal = (x) => x.replace(/[.\s]/g, "").replace(",", ".");
+cv.forEach((v) => { const b = (v.bullets || []).map((x) => String(x[0])).join(" "), uitk = [...b.matchAll(/=\s*(?:€\s*)?(\d[\d.,]*\d)/g)].map((m) => m[1]);
+  uitk.filter((u) => getal(u).replace(/\D/g, "").length >= 3).forEach((eind) =>
+    qs.filter((q) => q.nr > v.nr).forEach((q) => { const t = vraagtekst(q); if ((t.match(/\d[\d.,]*\d/g) || []).some((g) => getal(g) === getal(eind))) w(`vraag ${q.nr} noemt ${eind}, een uitkomst van vraag ${v.nr}: verraadt die het antwoord?`); })); });
+qs.forEach((q) => { const opties = (q.extra || []).filter((x) => typeof x === "string" && /^[A-F][).]?\s/.test(x)).map((x) => x.replace(/^[A-F][).]?\s+/, ""));
+  if (opties.length >= 3) { const l = opties.map((x) => x.length), kort = Math.min(...l), lang = Math.max(...l);
+    if (lang > 2 * kort && lang - kort > 25) w(`vraag ${q.nr}: de keuzes verschillen veel in lengte (${kort} tot ${lang} tekens); het juiste antwoord valt dan op`); } });
+const perDoel = {}; R.forEach((m) => { if (m.leerdoel_code) { const d = perDoel[m.leerdoel_code] || (perDoel[m.leerdoel_code] = { n: 0, p: 0 }); d.n++; d.p += m.punten || 0; } });
+Object.entries(perDoel).forEach(([c, d]) => { if (d.n < 3 || d.p < 4) w(`leerdoel ${c}: ${d.n} ${d.n === 1 ? "vraag" : "vragen"}, ${d.p} punten. In de analyse is dit leerdoel 'onzeker' (minder dan 3 vragen of 4 punten)`); });
 const P = qs.reduce((a, q) => a + q.p, 0), min = (C.meta && C.meta.minuten) || 100;
 if (min / P < 2.4) w(`tempo ${(min / P).toFixed(1)} minuut per punt is krap (examen: 3,1 à 3,2)`);
 console.log(JSON.stringify({ akkoord: !fouten.length, punten: P, vragen: qs.length, per_opgave: (C.opgaven || []).map((o) => o.items.filter((i) => i.t === "q").reduce((a, q) => a + q.p, 0)), fouten, let_op }, null, 1));

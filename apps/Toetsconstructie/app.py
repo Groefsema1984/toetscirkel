@@ -146,7 +146,15 @@ def project_map(pid):
 def bestanden_van(d):
     uit = d / "uit"
     return [{"naam": p.name, "kb": round(p.stat().st_size / 1024), "gewijzigd": datetime.datetime.fromtimestamp(p.stat().st_mtime).strftime("%H:%M")} for p in sorted(uit.glob("*.docx"))] if uit.exists() else []
-def bouwverslagen(d): return [lees_json(p) for p in sorted((d / "uit").glob("bouwverslag_*.json"))] if (d / "uit").exists() else []
+def bouwverslagen(d):
+    """Bouwverslag per versie, met de signalen uit de controle vóór afname (uit/controle_<versie>.json)."""
+    if not (d / "uit").exists(): return []
+    uit = []
+    for p in sorted((d / "uit").glob("bouwverslag_*.json")):
+        v = lees_json(p) or {}; c = d / "uit" / f"controle_{v.get('versie', '')}.json"
+        v["let_op"] = (lees_json(c) or {}).get("let_op", []) if c.exists() else []
+        uit.append(v)
+    return uit
 OPDRACHT = "toetsopdracht.md"
 def open_punten(tekst):
     """De punten onder het kopje 'Open punten' van de toetsopdracht. Leeg betekent: de opdracht is volledig."""
