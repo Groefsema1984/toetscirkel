@@ -60,7 +60,9 @@ class Scanwacht:
         with pipeline.PDF_SLOT, kern.fitz.open(str(pdf)) as d:
             beelden = [kern._render(d, 0, 1500, 70)] if d.page_count else []     # één pagina: zuinig
         inhoud = [kern._beeldblok(b) for b in beelden] + [{"type": "text", "text": "Wat staat er over de toets en welke leerlingnummers zie je?"}]
-        return abonnement.vraag_json(None, [{"type": "text", "text": SYSTEEM_KOP}], inhoud, SCHEMA_KOP, 2000)
+        from .kern import budget                      # telt mee, maar houdt niet tegen: jij zette de scan neer
+        return budget.begrensd(abonnement.vraag_json, blokkeer=False)(
+            None, [{"type": "text", "text": SYSTEEM_KOP}], inhoud, SCHEMA_KOP, 2000)
 
     def _klas_van(self):
         *_, kern = _te()

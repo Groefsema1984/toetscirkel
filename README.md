@@ -18,6 +18,16 @@ Dubbelklik `scripts/Start ToetsCirkel.command`. De browser opent op http://127.0
 
 De losse startbestanden van de drie apps werken nog, maar zijn niet meer nodig.
 
+## Zuinig met het abonnement en automatisch starten
+
+- `cirkel/kern/budget.py`: Claude-werk dat niet dringend is (leerdoelcodes koppelen) draait alleen 's nachts (1 tot 6 uur)
+  en hooguit 15 vragen per dag en 60 per week. Een scan herkennen telt mee maar wordt niet tegengehouden; het nakijken
+  zelf start alleen als jij een scan neerzet. Aanpassen in `ToetsCirkel_data/instellingen.json`
+  (`claude_per_dag`, `claude_per_week`, `nacht_van`, `nacht_tot`). De startpagina toont het gebruik.
+- `scripts/achtergrond.sh` + `~/Library/LaunchAgents/nl.toetscirkel.plist` (voorbeeld in `scripts/`): ToetsCirkel start
+  bij het inloggen zonder venster en herstart na een crash. Logboek: `ToetsCirkel_data/logs/toetscirkel.log`.
+  'Start ToetsCirkel.command' opent dan alleen de browser.
+
 ## Stand: fase 3 (automatisch vanaf een scan)
 
 - ToetsCirkel bewaakt de OneDrive-map **ToetsCirkel Scans** (`cirkel/scanwacht.py`, herkennen in `cirkel/kern/scans.py`).
