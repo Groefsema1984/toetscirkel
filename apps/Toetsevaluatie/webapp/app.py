@@ -911,7 +911,7 @@ def leerdoelen_pagina():
 @app.get("/vraagkwaliteit")
 def vraagkwaliteit():
     """Alle vragen met een kwaliteitssignaal (P-waarde, Rir), per toets."""
-    import kwaliteit
+    import itemkwaliteit as kwaliteit
     stats = []
     for t in database.toetsen():
         if t["aantal"]:

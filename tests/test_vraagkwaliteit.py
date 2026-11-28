@@ -20,7 +20,7 @@ def te(monkeypatch):
 
 
 def test_oordeel(te):
-    import kwaliteit
+    import itemkwaliteit as kwaliteit
     assert kwaliteit.oordeel({"p": 0.2, "rir": 0.4}) == ["te moeilijk"]
     assert kwaliteit.oordeel({"p": 0.95, "rir": 0.1}) == ["te makkelijk", "onderscheidt slecht"]
     assert kwaliteit.oordeel({"p": 0.6, "rir": -0.1})[0].startswith("negatieve Rir")
