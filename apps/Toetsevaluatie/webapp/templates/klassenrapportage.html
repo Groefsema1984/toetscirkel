@@ -11,6 +11,10 @@
 <h1>{{ toets_id | replace('_', ' ') }}</h1>
 <p class="intro">Afgenomen op {{ toets.datum }}, {{ stat.n }} leerlingen, {{ stat.tijd.punten }} punten.
   <a href="{{ url_for('feedback_alle', toets=toets_id) }}">Feedbackstroken afdrukken</a></p>
+<p class="niet-print">
+  <button class="knop" type="button" onclick="var t=document.title; document.title='Klasrapport {{ toets_id }}'; window.print(); document.title=t;">Klasrapport als PDF</button>
+  <a class="knop" href="{{ url_for('cijfers_csv', toets=toets_id) }}">Cijfers voor Magister/Somtoday (CSV)</a>
+  <span class="klein">PDF: kies in het afdrukvenster links onder "PDF" › "Bewaar als PDF".</span></p>
 {% if melding %}<p class="melding">{{ melding }}</p>{% endif %}
 {% with ts=sessie_s, terug=request.full_path %}{% include "_toestemming.html" %}{% endwith %}
 {% if stat.klein %}<p class="melding">Deze groep heeft {{ stat.n }} leerlingen. P- en Rit-waarden zeggen

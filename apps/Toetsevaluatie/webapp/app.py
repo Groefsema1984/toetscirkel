@@ -823,6 +823,31 @@ def klassenrapportage():
         mist_leerdoelen=bool(s.get("matrijs")) and not all(m.get("leerdoel") for m in s["matrijs"]))
 
 
+@app.get("/klassenrapportage/cijfers.csv")
+def cijfers_csv():
+    """Cijfers van één toets als CSV voor import in Magister of Somtoday (puntkomma, decimale komma).
+
+    Alleen definitieve scores, met de N-term die jij hebt vastgezet. Het bestand blijft op deze Mac."""
+    toets_id = request.args.get("toets", "")
+    stat = rapport.statistiek_voor(toets_id) if toets_id else None
+    if not stat:
+        abort(404)
+    tweefasen = any(l.get("havo_cijfer") is not None for l in stat["leerlingen"])
+    kop = ["Leerlingnummer", "Naam", "Klas", "Cijfer"] + (["Cijfer havo"] if tweefasen else [])
+    regels = [";".join(kop)]
+
+    def c(x):
+        return "" if x is None else f"{x:.1f}".replace(".", ",")
+    for l in sorted(stat["leerlingen"], key=lambda l: (l.get("klas") or "", l.get("naam") or "")):
+        rij = [l["leerling_id"], (l.get("naam") or "").replace(";", " "), l.get("klas") or "", c(l["cijfer"])]
+        if tweefasen:
+            rij.append(c(l.get("havo_cijfer")))
+        regels.append(";".join(str(x) for x in rij))
+    naam = re.sub(r"[^A-Za-z0-9_-]+", "_", toets_id) + "_cijfers.csv"
+    return app.response_class("\ufeff" + "\r\n".join(regels) + "\r\n", mimetype="text/csv",
+                              headers={"Content-Disposition": f'attachment; filename="{naam}"'})
+
+
 @app.post("/api/normering")
 def api_normering():
     """N-term van een toets opslaan (en eventueel een aparte N-term voor het havo-cijfer)."""
