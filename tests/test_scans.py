@@ -193,6 +193,17 @@ KETEN = textwrap.dedent(r'''
     with sessie.bewerk("AT5.21_SE_5H_Economie_vA") as s2:
         s2["leerlingen"]["900001"]["vragen"]["1"].update(besluit="docent", definitief=2.0)
     uit["publiceer_2"] = w.publiceer_klaar()
+    # fase 4: na definitief maakt de Oefentool één oefenplan per toets (nep: geen Claude)
+    import oefentool.opdracht as opd
+    plannen = []
+    opd.maak = lambda vak, toetsen, doel, *a, **k: plannen.append((toetsen, doel)) or "OPD1"
+    opd.lees = lambda oid: {"id": oid, "status": "plan_klaar"}
+    with sessie.bewerk("AT5.21_SE_5H_Economie_vA") as s2:
+        s2["status"] = "gepubliceerd"
+    uit["oefen_1"] = w.oefenplannen()
+    uit["oefen_2"] = w.oefenplannen()                              # niet nog een keer
+    uit["oefen_wacht"] = [p["oid"] for p in w.oefenplannen_klaar()]
+    uit["plannen"] = plannen
     from cirkel.kern import scans
     import fitz
     t = next(x for x in scans.gebouwde_toetsen(paden.TOETSCONSTRUCTIE / "toetsen") if x.versie == "B")
@@ -248,9 +259,11 @@ class Keten(unittest.TestCase):
         self.assertEqual(uit["wacht"], ["AT5.21_SE_5H_Economie_vA"])
         self.assertEqual(uit["publiceer_1"], [])                       # verschil docent/AI: eerst de docent
         self.assertEqual(uit["publiceer_2"], ["AT5.21_SE_5H_Economie_vA"])
+        self.assertEqual((uit["oefen_1"], uit["oefen_2"], uit["oefen_wacht"]), (["OPD1"], [], ["OPD1"]))
+        self.assertEqual(uit["plannen"], [[["AT5.21_SE_5H_Economie_vA"], "groep"]])
         self.assertEqual((uit["voorblad"], uit["paginas_zonder_voorblad"]), ("gestart", 2))
         self.assertEqual((uit["voorblad_keuze"], uit["voorblad_print"]), (200, True))
-        self.assertEqual([s for _, s in uit["log"]], ["gestart", "definitief", "twijfel", "gestart"])
+        self.assertEqual([s for _, s in uit["log"]], ["gestart", "oefenplan", "definitief", "twijfel", "gestart"])
 
 
 if __name__ == "__main__":
