@@ -13,13 +13,13 @@ import leerprofiel  # noqa: E402
 
 class Alfa(unittest.TestCase):
     def test_perfecte_samenhang_en_te_weinig_data(self):
-        self.assertEqual(analyse.cronbach_alfa([[i, i, i] for i in range(5)]), 1.0)
-        self.assertIsNone(analyse.cronbach_alfa([[1, 2]] * 4))                 # minder dan 5 leerlingen
-        self.assertIsNone(analyse.cronbach_alfa([[1]] * 6))                    # één vraag
-        self.assertIsNone(analyse.cronbach_alfa([[1, 1]] * 6))                 # geen spreiding
+        self.assertEqual(analyse.cronbach_alfa([[i, i, i] for i in range(8)]), 1.0)
+        self.assertIsNone(analyse.cronbach_alfa([[i, i] for i in range(7)]))     # minder dan 8 leerlingen
+        self.assertIsNone(analyse.cronbach_alfa([[1]] * 9))                    # één vraag
+        self.assertIsNone(analyse.cronbach_alfa([[1, 1]] * 9))                 # geen spreiding
 
     def test_bekend_voorbeeld(self):
-        m = [[1, 1, 1], [1, 1, 0], [1, 0, 0], [0, 0, 0], [1, 1, 1], [0, 1, 0]]
+        m = [[1, 1, 1], [1, 1, 0], [1, 0, 0], [0, 0, 0], [1, 1, 1], [0, 1, 0]] * 2
         # k/(k-1) * (1 - som var vragen / var totaal) met populatievarianties
         self.assertEqual(analyse.cronbach_alfa(m), 0.68)                     # 1,5 x (1 - 0,6667 / 1,4667)
         self.assertEqual([analyse.betrouwbaarheid(a) for a in (0.85, 0.7, 0.65, 0.3, None)],

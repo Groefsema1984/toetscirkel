@@ -206,8 +206,8 @@ def statistiek(rijen: list[dict], niveau: str, duur: int | None,
 
 def cronbach_alfa(matrix: list[list[float]]) -> float | None:
     """Cronbach's alfa: hoe goed de vragen samen hetzelfde meten. matrix: per leerling de scores per vraag.
-    Pas zinvol vanaf 5 leerlingen en 2 vragen."""
-    if len(matrix) < 5 or not matrix or len(matrix[0]) < 2:
+    Pas zinvol vanaf 8 leerlingen en 2 vragen; bij minder springt de uitkomst alle kanten op (zelfs onder 0)."""
+    if len(matrix) < 8 or not matrix or len(matrix[0]) < 2:
         return None
     k = len(matrix[0])
     var_vragen = sum(statistics.pvariance([rij[i] for rij in matrix]) for i in range(k))
