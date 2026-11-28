@@ -968,6 +968,20 @@ def vraagkwaliteit():
     return render_template("vraagkwaliteit.html", o=kwaliteit.overzicht(stats), k=kwaliteit)
 
 
+@app.get("/nakijkijking")
+def nakijkijking():
+    """Hoe vaak geeft de AI dezelfde score als de docent: per toets, Bloom-niveau en zekerheid."""
+    import ijking
+    sessies = [sessie.lees(x["toets_id"]) for x in sessie.alle()]
+    o = ijking.overzicht([x for x in sessies if x])
+    for r in o["bloom"]:
+        r["naam"] = analyse.bloom_naam(r["naam"]) if r["naam"] != "onbekend" else r["naam"]
+    if not o["totaal"]["n"]:
+        return render_template("leeg.html", titel="AI-nakijken",
+                               tekst="Er zijn nog geen nagekeken toetsen met jouw eigen scores erbij.")
+    return render_template("nakijkijking.html", o=o, k=ijking)
+
+
 @app.post("/api/register/bijwerken")
 def api_register_bijwerken():
     d = request.get_json(silent=True) or {}

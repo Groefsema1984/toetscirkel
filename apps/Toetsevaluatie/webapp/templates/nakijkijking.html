@@ -1,0 +1,46 @@
+{% extends "base.html" %}
+{% block titel %}AI-nakijken - Toetsevaluatie{% endblock %}
+{% macro tabel(rijen, kop) %}
+<div class="tabelvak"><table>
+  <tr><th>{{ kop }}</th><th>Vergeleken</th><th>Eens</th><th>Hooguit ½ punt verschil</th><th>AI hoger</th><th>AI lager</th><th>Gem. verschil</th><th>Oordeel</th></tr>
+  {% for r in rijen %}
+  <tr><td>{{ r.naam | replace('_', ' ') }}</td><td>{{ r.n }}</td><td>{{ r.eens_pct }}%</td><td>{{ r.dichtbij_pct }}%</td>
+    <td>{{ r.ai_hoger }}</td><td>{{ r.ai_lager }}</td><td>{{ r.gem_verschil | getal(2) }}</td><td>{{ r.oordeel }}</td></tr>
+  {% endfor %}
+</table></div>
+{% endmacro %}
+{% block inhoud %}
+<h1>AI-nakijken vergeleken met jouw nakijkwerk</h1>
+<p class="intro">Per vraag de score van de AI naast jouw score (of jouw besluit). Over {{ o.totaal.n }} vragen
+  geeft de AI in <b>{{ o.totaal.eens_pct }}%</b> precies dezelfde score en in {{ o.totaal.dichtbij_pct }}% hooguit
+  een halve punt anders. De AI gaf {{ o.totaal.ai_hoger }} keer meer en {{ o.totaal.ai_lager }} keer minder punten.
+  Oordeel: vanaf {{ (k.BETROUWBAAR * 100) | int }}% eens is de AI hier betrouwbaar; onder 75% kun je beter zelf
+  nakijken. Met minder dan {{ k.WEINIG }} vergelijkingen is er nog geen oordeel.
+  Jouw correcties met een reden gaan als leerregel mee in de volgende nakijkronde.</p>
+<p class="klein">Let op: de AI ziet jouw score op de scan. De overeenkomst is daardoor waarschijnlijk hoger dan
+  wanneer de AI helemaal alleen nakijkt. Wil je dat echt weten, laat de AI dan één toets nakijken vóórdat jij
+  je scores erop zet.</p>
+
+<h2>Hoe zeker was de AI?</h2>
+<p class="klein">Klopt de zekerheid van de AI, dan is 'hoog' vaker eens dan 'laag'.</p>
+{{ tabel(o.zekerheid, "Zekerheid AI") }}
+
+<h2>Per Bloom-niveau</h2>
+{{ tabel(o.bloom, "Bloom") }}
+
+<h2>Per vraaggrootte</h2>
+{{ tabel(o.max, "Maximumscore") }}
+
+{% if o.label %}<h2>Per tweefasenlabel</h2>
+{{ tabel(o.label, "Label") }}{% endif %}
+
+<h2>Per toets</h2>
+{{ tabel(o.toets, "Toets") }}
+
+{% if o.lastig %}
+<h2>Vragen waar jullie het vaak oneens zijn</h2>
+<p class="klein">Minder dan 60% eens, bij minstens 3 leerlingen. Kijk hier naar het correctievoorschrift
+  of geef de AI een leerregel met de reden.</p>
+{{ tabel(o.lastig, "Vraag") }}
+{% endif %}
+{% endblock %}
