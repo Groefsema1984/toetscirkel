@@ -1,0 +1,121 @@
+CHANGELOG
+6 oktober 2026, eerste versie (na de lessenreeks havo 5 bedrijfseconomie, De naamloze vennootschap)
+* Nieuw bestand. Gemaakt door de AI na het lezen van zes centrale examens bedrijfseconomie havo (2024, 2025 en 2026, beide tijdvakken): opgaven, bijlage, uitwerkbijlage en correctievoorschrift. De bestanden zijn door de docent aangeleverd in de map 04_COMPLETE_EINDEXAMENS.
+* De AI heeft de opgaven over de naamloze vennootschap, de jaarrekening en de kengetallen volledig gelezen, met het correctievoorschrift. Van de overige opgaven heeft zij het onderwerp en de punten vastgelegd, niet de inhoud.
+
+BRONBESTAND: 02_EXAMENCONTEXT_HAVO_BECO_EXAMENANALYSE_2024_2026
+FUNCTIE: het ijkpunt voor "examenniveau" bij bedrijfseconomie havo. Dit bestand zegt hoe het examen is opgebouwd, welke vraagsoorten het gebruikt, hoe het correctievoorschrift punten geeft, en welke echte opgaven over het thema De naamloze vennootschap gaan.
+INTEGRATIE: gebruik samen met 04_DIDACTIEK_MASTER versie 4.2, DEEL 15 (onderdeel H, I en J), 03_REKENREGELS_HAVO_BEDRIJFSECONOMIE_NV en 00_CONSTRUCTIE_EISEN_HTML (dertiende update, DEEL 4, punt 33 tot en met 35).
+LET OP: de examens zelf zijn de bron. Dit bestand is een leeswijzer. Komt er een nieuw examenjaar bij, dan leest de AI dat examen en vult zij dit bestand aan.
+
+[DEEL 1: DE OPBOUW VAN HET EXAMEN]
+examen | vragen | punten | 1p | 2p | 3p | 4p of meer | informatiebronnen | vragen met uitwerkbijlage | woorden opgaven + bijlage
+2024-I | 30 | 55 | 12 | 13 | 3 | 2 (4p, 4p) | 5 | 1 (vraag 19) | ongeveer 3.550
+2024-II | 30 | 57 | 10 | 15 | 2 | 2 (4p, 6p) | 6 | 2 (vraag 12 en 23) | ongeveer 3.650
+2025-I | 30 | 58 | 10 | 14 | 3 | 2 (4p, 5p) | 6 | 2 (vraag 10 en 27) | ongeveer 3.500
+2025-II | 29 | 58 | 7 | 14 | 6 | 1 (4p) | 6 | 3 (vraag 10, 12 en 18) | ongeveer 3.100
+2026-I | 30 | 59 | 8 | 18 | 3 | 1 (6p) | 4 | 1 (vraag 24) | ongeveer 3.200
+2026-II | 28 | 58 | 9 | 13 | 3 | 3 (4p, 4p, 6p) | 7 | 3 (vraag 8, 11 en 22) | ongeveer 3.400
+* Het aantal vragen en punten komt van het voorblad. De verdeling over 1p, 2p en 3p is door de AI geteld uit de tekst; bij 2024-II, 2025-I en 2025-II mist die telling één vraag.
+* Duur: 180 minuten (13.30 - 16.30 uur). Dat is ruim drie minuten per punt.
+* Elk examen heeft zes opgaven. Een opgave heeft 2 tot 9 vragen en 3 tot 19 punten.
+* Leeswerk: ongeveer 60 woorden per punt (54 tot 64), geteld met voorblad en paginavoeten.
+* Bij elk examen horen een bijlage (informatieboekje, 7 tot 9 pagina's) en een uitwerkbijlage (1 tot 3 pagina's).
+
+[DEEL 2: HET VOORBLAD (vaste tekst)]
+* "Bij dit examen horen een bijlage en een uitwerkbijlage."
+* "Dit examen bestaat uit ... vragen. Voor dit examen zijn maximaal ... punten te behalen."
+* Als bij een vraag een verklaring, uitleg of berekening gevraagd wordt, krijgt het antwoord meestal geen punten als die ontbreekt.
+* Geef niet meer antwoorden dan er worden gevraagd: bij twee gevraagde redenen tellen alleen de eerste twee.
+* De standaardformules staan er niet bij.
+
+[DEEL 3: DE VORM VAN EEN OPGAVE]
+1. Bovenaan staat welke informatiebronnen erbij horen en wat buiten beschouwing blijft ("In deze opgave blijft de btw buiten beschouwing.", "... blijft de dividendbelasting buiten beschouwing.", "... blijven de belastingen buiten beschouwing.", "De btw in deze opgave bedraagt 9%.").
+2. Een context van enkele alinea's over één onderneming of één persoon, met een naam, een plaats of een product. Vaak een echte onderneming (Coolblue, Aegon, Adidas) of een verzonnen kleine onderneming.
+3. Tekst en vragen wisselen elkaar af. Vóór elke vraag staat een of twee zinnen die de vraag inleiden.
+4. Tussenkopjes in grote opgaven: "Ontvangsten ...", "Balans", "Conclusie", "Liquiditeitsbegroting".
+5. Vóór elke vraag staan de punten en het vraagnummer: "2p 15".
+6. Verwijzing naar een bron tussen haakjes aan het eind van de zin: "(zie informatiebron 2)".
+7. Bij een uitwerkbijlage staat op een eigen regel: "Vul de uitwerkbijlage bij deze vraag in."
+8. Een kleine balans of een creditzijde staat in de tekst zelf; een grote balans of een begroting staat in de bijlage.
+
+[DEEL 4: DE INFORMATIEBRON]
+* Een bron heeft een nummer en een titel ("Informatiebron 3", "Inkopen bij KRING").
+* Vormen: een stuk tekst met opsommingen; een tabel; een balans; een begroting die deels is ingevuld; een functieprofiel of een vacature; een stuk uit een ondernemingsplan.
+* Een bron bevat MEER dan de leerling nodig heeft, en de gegevens voor één vraag staan soms in twee bronnen.
+* Lege plekken in een begroting krijgen een letter (a, b, c) of een verwijzing naar het vraagnummer ("contante inkopen (vraag 10)").
+
+[DEEL 5: DE UITWERKBIJLAGE]
+* Bovenaan: naam en kandidaatnummer. Onderaan: "VERGEET NIET DEZE UITWERKBIJLAGE IN TE LEVEREN".
+* Vormen die voorkwamen:
+ a. een tabel met de kolommen "berekening" en "bedrag" of "uitkomst" (2024-I vraag 19; 2025-II vraag 10 en 12);
+ b. een balans met de rubrieken voorgedrukt en één post ingevuld, met "Niet alle regels hoeven te worden ingevuld." (2026-II vraag 8);
+ c. een begroting waarin een deel al is ingevuld (2026-II vraag 11 en 22);
+ d. een mutatiebalans per financieel feit: balanspost, + of −, bedrag (2025-II vraag 18);
+ e. stippellijnen waarop de leerling de SOORT kosten invult (2024-I vraag 19).
+* Bij een toon-aan-vraag eindigt de uitwerkbijlage met een zin om af te maken: "Lisa heeft in maart 2025 wel / geen gebruik moeten maken van het rekening-courantkrediet ..., want ...".
+* Onder de tabel staat "ruimte voor berekeningen:".
+
+[DEEL 6: VRAAGSOORTEN]
+* Bereken ... (de meeste vragen; 1 tot 6 punten). Soms met een eis: "Rond af op hele euro's."
+* Toon met een berekening aan dat / of ... (berekening en conclusie).
+* Leg uit dat / waarom ... (1 of 2 punten). Vaak met een eis: "Betrek in het antwoord zowel de teller als de noemer.", "Betrek zowel de rechtsvorm als de onderhandse lening in het antwoord.", "Betrek daarbij het verschil tussen ...".
+* Leg met behulp van een berekening uit of ... (berekening, uitkomst en conclusie; 3 punten).
+* Noem ... / Geef twee redenen ... / Noem de drie balansposten die veranderen ...
+* Meerkeuze met A, B en C (welke toezichthouder; welke huwelijksvorm).
+* Kies uit: ... / ... (een woord invullen bij een letter).
+* Bepaal ... (aflezen, zonder berekening).
+
+[DEEL 7: HET CORRECTIEVOORSCHRIFT]
+* Vakspecifieke regel: voor rekenfouten worden geen scorepunten afgetrokken. Heeft de kandidaat kennelijk niet door schatting gecontroleerd of het antwoord kan kloppen, dan gaat er één punt af, tot hoogstens twee punten per opgave.
+* Stelt de vraag geen eis aan de afronding, dan is elke juiste afronding goed.
+* Per vraag: "maximumscore", daarna regels met een bolletje en een deelscore.
+* Bij een uitlegvraag van 2 punten: twee schakels, elk 1 punt. Soms: "Het tweede scorepunt alleen toekennen als het eerste scorepunt is behaald."
+* Bij een opsomming: "indien drie juist 2 · indien twee juist 1 · indien één of geen juist 0", of "Per juist antwoord 1 scorepunt toekennen."
+* Bij een berekening in stappen: "Voor elke fout 1 scorepunt in mindering brengen." Soms een punt voor een bekend half antwoord.
+* "Voorbeelden van een juist antwoord zijn:" met alternatieven gescheiden door een schuine streep of het woord "of".
+* Een uitkomst van een eerdere vraag staat erbij tussen haakjes: "245.000 (vraag 8)".
+
+[DEEL 8: DE OPGAVEN OVER DE NAAMLOZE VENNOOTSCHAP, DE JAARREKENING EN DE KENGETALLEN]
+examen, opgave | context | punten | wat er gevraagd wordt | bron of uitwerkbijlage
+2024-I, opgave 2 | energiebedrijf (bv) met vaste en variabele contracten | 18 | toezichthouder (ACM, meerkeuze); te lage current ratio uitleggen; ontvangsten en uitgaven berekenen uit twee bronnen; liquide middelen; current ratio en de eis toetsen; vaste contracten en liquiditeit uitleggen; drie stakeholders bij een faillissement | bron 1 tot en met 3
+2024-I, opgave 4 | bv waar een investering en een banklening niet zijn geboekt | 7 | het resultaat corrigeren (afschrijving per maand en interest); balansposten inventaris en banklening (annuïteit); nog een balanspost noemen (te vorderen btw) | uitwerkbijlage bij vraag 19
+2024-II, opgave 1 | bv die een openbare emissie wil doen | 9 | rechtsvorm noemen (nv); emissiekoers hoger dan de intrinsieke waarde uitleggen; agio berekenen; resultaat per aandeel; twee redenen om te reserveren | creditzijde in de tekst
+2024-II, opgave 5 (vraag 25 tot en met 27) | eenmanszaak die montagepartner wil worden | 5 | belang van een gezonde financiële positie; quick ratio tegenover current ratio uitleggen; met berekeningen aantonen dat aan beide eisen is voldaan | bron 6 (balans)
+2025-I, opgave 3 | belegger kiest tussen aandelen en obligaties van een verzekeraar | 8 | quick en current ratio bij een verzekeraar; REV met twee balansdata; opbrengst van aandelen tegenover obligaties; solvabiliteit (EV/VV of VV/TV); risico voor de obligatiehouder | balans met twee kolommen in de tekst
+2025-II, opgave 2 (vraag 10 tot en met 12) | voedselbank (vereniging) | 8 | een solvabiliteits- en een liquiditeitskengetal; afschrijvingskosten bij vervanging van een auto in de loop van het jaar; eigen vermogen aan het eind toetsen aan een eis | bron 2 en 3; uitwerkbijlage bij vraag 10 en 12
+2026-I, opgave 3 | bv die een beursgang overweegt | 8 | aanpassing van de rechtsvorm; emissie en solvabiliteit (teller en noemer); concurrent en beurskoers; drie balansposten bij inkoop op rekening | geen
+2026-I, opgave 4 | nv met een balans na belasting | 7 | REV na belasting; current ratio na het uitbetalen van dividend; gevolgen van een slechtere liquiditeit voor aandeelhouders | balans in de tekst
+2026-II, opgave 6 | nv met een creditzijde vóór belasting | 6 | orgaan dat de winstverdeling goedkeurt; reservering berekenen (belasting in schijven, dividend per aandeel); solvabiliteit na verdeling maar vóór betaling; andere manier om het eigen vermogen te vergroten | creditzijde in de tekst
+* Samen: 76 punten in zes examens, gemiddeld bijna 13 van de 57 punten per examen.
+* Verwante opgaven die de AI NIET heeft afgeleid, maar die bij § 5.2 passen: 2026-I opgave 2 (exploitatie- en liquiditeitsbegroting van een bv, 18 punten); 2026-II opgave 2 (openingsbalans en liquiditeitsbegroting, 18 punten, twee uitwerkbijlagen); 2025-II opgave 4 (overlopende posten, mutatiebalans).
+
+[DEEL 9: WAT OPVALT BIJ DEZE STOF]
+1. Het MOMENT staat in de vraag: "na het beschikbaar stellen en uitbetalen van het dividend", "na verdeling van het resultaat, maar voordat het dividend en de vennootschapsbelasting zijn betaald". Vóór betaling tellen dividend en belasting bij het vreemd vermogen.
+2. Het resultaat op de balans is soms vóór en soms na belasting. Het staat in de naam van de post.
+3. De REV wordt berekend met het gemiddelde van het eigen vermogen aan het begin en aan het eind; het eigen vermogen aan het eind is met het resultaat.
+4. De solvabiliteit mag als EV/VV of als VV/TV, tenzij de opgave een schrijfwijze noemt. Uitkomst als getal (0,74) of als percentage.
+5. De tarieven van de vennootschapsbelasting staan in de opgave (2026-II: 19% tot en met € 200.000 en 25,8% over het meerdere).
+6. De dividendbelasting blijft in de nv-opgaven van 2026 buiten beschouwing.
+7. In 2024-II kwamen maatschappelijk en geplaatst aandelenkapitaal, aandelen in portefeuille, nominale waarde, agio en intrinsieke waarde voor. De conceptsyllabus 2027 laat agio vervallen.
+8. In drie jaar is bij havo wel de REV gevraagd, niet de IVV of de RTV.
+9. Toezichthouders komen als meerkeuzevraag (ACM, AFM, DNB).
+10. Het examen gebruikt het woord "winstinhouding" voor het reserveren van winst.
+
+[DEEL 10: DE EXAMENBUNDEL DIE HIERVAN IS AFGELEID]
+bundel | titel (verzonnen) | punten | naar | les
+1 | Kettingkast | 8 | 2026-I, opgave 3 | les 2
+2 | Bergpad | 9 | 2024-II, opgave 1 (de agiovraag is vervangen) | les 3
+3 | Letterzet | 7 | 2024-I, opgave 4 | les 8
+4 | Bonenpost | 16 | 2024-I, opgave 2 (zonder vraag 5; de toezichthouder ziet hier toe op de concurrentie) | les 9
+5 | Laadplein | 6 | 2026-II, opgave 6 | les 10
+6 | Stroomopwaarts | 5 | 2024-II, opgave 5, vraag 25 tot en met 27 | les 10
+7 | Polderborg | 8 | 2025-I, opgave 3 | les 11
+8 | Laurier | 7 | 2026-I, opgave 4 | les 12
+9 | De Ark | 8 | 2025-II, opgave 2, vraag 10 tot en met 12 | les 13
+* De echte opgaven zijn niet aan leerlingen gegeven en blijven bruikbaar voor de examentraining aan het eind van het jaar.
+
+[DEEL 11: OPEN PUNTEN]
+1. De AI heeft de opgaven over andere domeinen (personeel, marketing, persoonlijke financiën, break-even) niet geanalyseerd. Voor een ander thema leest zij die opgaven opnieuw.
+2. De omzettingstabellen (N-termen) zitten in de map, maar zijn niet gelezen.
+3. De telling van woorden is gedaan op de tekst uit de pdf en bevat het voorblad en de paginavoeten. Het getal is een maat om mee te vergelijken, geen precieze telling.  

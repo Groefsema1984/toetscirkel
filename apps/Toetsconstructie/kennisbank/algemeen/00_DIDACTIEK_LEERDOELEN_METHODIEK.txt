@@ -1,0 +1,117 @@
+CHANGELOG
+3 oktober 2026, tweede update (na de lessenreeks mavo 4, H6)
+* Principe 7 toegevoegd: de volledige formule is geen leestekst voor leerlingen; zo is het conflict met de regel van 15 woorden opgelost.
+* Principe 8 toegevoegd: doelen zonder rekenwerk of keten krijgen geen kwaliteitsclausule en blijven binnen 15 woorden.
+
+3 oktober 2026
+* Titel gelijkgetrokken met de bestandsnaam (was intern "05_LEERDOELEN_METHODIEK").
+* Principe 5 toegevoegd: korte doelzin op het bord, volledige formule op het werkblad.
+* Principe 6 toegevoegd: maximaal vier doelen per les, elk met een bewijsvraag en een terugspringdia.
+* Onderdeel 5: de plaats in de HTML-les is dia 2b; "dia 3" geldt alleen voor PowerPoint.
+* Onderdeel 7 toegevoegd: modelvoorbeeld mavo 4 (ERK B1), paragraaf 4.3.
+* Vakdomein aangevuld met EC/K/5A (vmbo). Er is niets geschrapt.
+
+TITEL: 04_DIDACTIEK_LEERDOELEN_METHODIEK - ECONOMIE
+STATUS: DEFINITIEF REFERENTIEKADER VOOR HET FORMULEREN VAN LEERDOELEN
+DOELGROEPEN & TAALNIVEAUS: MAVO (ERK B1) | HAVO (ERK B2) | VWO (ERK B2/C1)
+VAK / EXAMENDOMEIN: ECONOMIE - DOMEIN D (MARKT) EN BREDE EXAMENPROGRAMMA | VMBO: EC/K/5A (ARBEID EN PRODUCTIE)
+1. ALGEMENE ONTWERPPRINCIPES (DOELTAAL IN DE METHODIEK)
+Bij het ontwerpen van leerdoelen voor lespresentaties (dia 3 in PowerPoint, dia 2b in de HTML-les), studiewijzers en toetsmatrijzen gelden zes vaste methodische uitgangspunten:
+1. Activerende Doeltaal:
+Leerdoelen beschrijven wat de leerling concreet doet of oplevert. Vermijd passieve containerbegrippen ("kennis hebben van", "iets weten over", "begrip hebben voor"). Start altijd met een observeerbaar handelingswerkwoord (berekenen, toelichten, beredeneren, arceren).
+2. Begrijpelijkheid voor de Leerling:
+Het leerdoel beantwoordt direct de vraag: "Wat kan ik straks concreet doen of uitrekenen wat ik aan het begin van de les nog niet kon?"
+3. Flexibele Toepassing van Bloom:
+Een les hoeft niet geforceerd alle categorieën te bevatten. Een les mag gerust meerdere doelen uit dezelfde categorie bevatten (bijvoorbeeld twee doelen op Toepassen bij een rekenles), mits het denkniveau expliciet is gemarkeerd.
+4. Taalniveau op Maat (ERK):
+De formulering sluit exact aan bij de doelgroep (Mavo B1, Havo B2, Vwo B2/C1), zodat de doelen helder en zonder onnodig moeilijke tangconstructies leesbaar zijn.
+5. Korte doelzin op het bord (nieuw, 3 oktober 2026):
+Een leerdoel met kwaliteitsclausule telt al snel 23 tot 28 woorden. Dat botst met het redundantie-principe en met ERK B1 (zinnen van maximaal 12 tot 15 woorden). Schrijf daarom elk doel in twee versies: de VOLLEDIGE formule (voor het werkblad, de studiewijzer en de toetsmatrijs) en een KORTE doelzin van maximaal 12 woorden zonder clausule (voor het bord en de leerdoelencheck). Voorbeeld: volledig "Je kunt het werkloosheidspercentage berekenen volgens het 3-stappenmodel (formule, berekening en juiste eenheid)." | kort "Het werkloosheidspercentage berekenen in drie stappen."
+6. Maximaal vier doelen per les, elk controleerbaar (nieuw, 3 oktober 2026):
+Elk doel krijgt een bewijsvraag met antwoord (een regel) en het nummer van de instructiedia waar de leerling naar terug kan springen. Een doel zonder bewijsvraag is geen doel.7. De volledige formule is geen leestekst (nieuw, 3 oktober 2026, tweede update):
+De volledige doelformule met Cito-kwaliteitsclausule is vaak langer dan 15 woorden. Dat botst met ERK B1. Oplossing: op de dia staat ALLEEN de korte doelzin (principe 5). De volledige formule staat alleen in de stoplichttabel op het werkblad, als afspraak tussen docent en toets. Leerlingen hoeven haar niet te lezen om de opdracht te kunnen maken. De zinnenscan slaat de twee vaste clausules over ("volgens het 3-stappenmodel ..." en "in een sluitende causale keten ..."); alle andere doelzinnen blijven binnen 15 woorden.
+8. Geen clausule zonder reden (nieuw, 3 oktober 2026, tweede update):
+Alleen rekendoelen (Toepassen) en ketendoelen (Analyseren) krijgen een kwaliteitsclausule. Doelen op Onthouden, Begrijpen en Evalueren zijn één zin van hoogstens 15 woorden.
+
+2. DE BASISFORMULE MET CITO-KWALITEITSCLAUSULE
+Elk leerdoel volgt een vaste grammaticale structuur en sluit af met een specifieke kwaliteitseis conform Cito-exameneisen:
+[Bloom-Niveau]: "Je kunt + [Actief Handelingswerkwoord] + [Economisch Begrip / Functie] + [Cito-Kwaliteitsclausule]."
+Vaste Cito-kwaliteitsclausules per type doel:
+ * Bij Rekenvaardigheid [Toepassen]: altijd afsluiten met:
+"...volgens het 3-stappenmodel (formule, berekening en juiste eenheid)."
+
+ * Bij Redeneervaardigheid [Analyseren]: altijd afsluiten met:
+"...in een sluitende causale keten van oorzaak naar gevolg (zonder tussenstappen over te slaan)."
+
+ * Bij Marktsituaties & Elasticiteiten [Begrijpen / Analyseren]: altijd afsluiten met:
+"...onder de ceteris paribus-voorwaarde."
+
+3. CATALOGUS MET HANDELINGSWERKWOORDEN PER NIVEAU (BLOOM)
+ * 1. Onthouden (Basisbegrippen en formules ophalen):
+Vaste werkwoorden: noemen, opschrijven, herkennen, definiëren, reproduceren.
+
+Doel: Parate vaktermen, formules en kenmerken foutloos uit het langetermijngeheugen noteren.
+ * 2. Begrijpen (Verklaren in eigen woorden):
+Vaste werkwoorden: uitleggen, toelichten, beschrijven, onderscheiden, interpreteren, samenvatten.
+Doel: In eigen woorden verwoorden hoe een economisch mechanisme werkt of wat een grafieklijn betekent.
+ * 3. Toepassen (Reken- en tekenvaardigheden):
+Vaste werkwoorden: berekenen, construeren, tekenen, arceren, aflezen, oplossen.
+
+Doel: Wiskundige stappenplannen, formules en grafische technieken toepassen in een marktsituatie.
+ * 4. Analyseren (Causale verbanden en redeneerketens):
+Vaste werkwoorden: beredeneren, verklaren (oorzaak-gevolg), vergelijken, ontleden, afleiden.
+Doel: Aantonen hoe een economische verandering (prijsverandering, belasting, subsidie) stap voor stap doorwerkt op de markt.
+ * 5. Inzicht / Evalueren (Welvaart en oordeelsvorming):
+Vaste werkwoorden: beoordelen, evalueren, afwegen, relateren aan, een standpunt onderbouwen.
+Doel: Het grotere economische geheel overzien en de gevolgen voor de welvaart en doelmatigheid kritisch afwegen.
+4. TAALNIVEAU-RICHTLIJNEN PER OPLEIDINGSNIVEAU
+ * Mavo (ERK B1):
+ * Korte, actieve hoofdzinnen; geen ingewikkelde tangconstructies.
+ * Herkenbare voorbeelden uit de belevingswereld van de leerling.
+ * Voorbeeld: [Toepassen]: Je kunt met een berekening laten zien hoeveel euro voordeel een koper heeft als de winkelprijs lager is dan zijn maximale prijs.
+ * Havo (ERK B2):
+ * Zakelijk, doelgericht, analytisch en examengericht.
+ * Vaktermen worden onversimpeld gebruikt in een heldere zinsbouw.
+ * Voorbeeld: [Toepassen]: Je kunt via de formule $0{,}5 \times \text{basis} \times \text{hoogte}$ het consumentensurplus berekenen volgens het 3-stappenmodel (formule, berekening en juiste eenheid in euro's).
+ * Vwo (ERK B2 / C1):
+ * Academisch voorbereidend, formeel en hoog abstractieniveau.
+ * Focus op wiskundige modellen, elasticiteiten en theoretische evenwichten.
+ * Voorbeeld: [Analyseren]: Je kunt in een causale redeneerketen verklaren onder welke marktcondities prijsdiscriminatie leidt tot het volledig afromen van het consumentensurplus ten gunste van de producent.
+5. VASTE STRUCTUUR VOOR PRESENTATIES (DIA 3 IN POWERPOINT, DIA 2B IN DE HTML-LES)
+Op deze dia van elke lespresentatie worden de lesdoelen weergegeven voorafgegaan door de centrale lesvraag:
+
+
+
+
+
+
+Plaintext
+┌──────────────────────────────────────────────────────────────────────────────────┐
+│ LESVRAAG: [Centrale onderzoeksvraag van de les] │
+├──────────────────────────────────────────────────────────────────────────────────┤
+│ LESDOELEN: │
+│ • [BLOOM-NIVEAU]: Je kunt [werkwoord] [begrip] [kwaliteitsclausule]. │
+│ • [BLOOM-NIVEAU]: Je kunt [werkwoord] [begrip] [kwaliteitsclausule]. │
+│ • [BLOOM-NIVEAU]: Je kunt [werkwoord] [begrip] [kwaliteitsclausule]. │
+│ • [BLOOM-NIVEAU]: Je kunt [werkwoord] [begrip] [kwaliteitsclausule]. │
+└──────────────────────────────────────────────────────────────────────────────────┘
+
+6. MODELVOORBEELD: PARAGRAAF 2.1 (4 HAVO - ERK B2)
+ * Centrale lesvraag:
+Wat heb jij écht over voor een product en hoe bepaalt de marktprijs jouw uiteindelijke voordeel?
+
+ * De geformuleerde lesdoelen:
+ 1. [Onthouden]: Je kunt de definities van betalingsbereidheid en consumentensurplus foutloos opschrijven.
+ 2. [Begrijpen]: Je kunt in eigen woorden toelichten door welke vier factoren de betalingsbereidheid tussen consumenten verschilt.
+ 3. [Begrijpen]: Je kunt uitleggen waarom de collectieve vraaglijn een dalend verloop heeft ($Q_v = aP + b$, met $a \< 0$) onder de ceteris paribus-voorwaarde.
+ 4. [Toepassen]: Je kunt in een marktgrafiek het consumentensurplus exact arceren als een rechthoekige driehoek.
+ 5. [Toepassen]: Je kunt het consumentensurplus berekenen uit een gegeven vraagfunctie volgens het 3-stappenmodel (formule, berekening en eenheid in euro's).
+ 6. [Analyseren]: Je kunt in een sluitende causale keten van oorzaak naar gevolg verklaren waarom een prijsdaling leidt tot een toename van het collectieve consumentensurplus.
+7. MODELVOORBEELD: PARAGRAAF 4.3 (MAVO 4 - ERK B1) - nieuw, 3 oktober 2026
+ * Centrale lesvraag:
+Wanneer tel jij mee als werkloos?
+ * De geformuleerde lesdoelen (volledig | kort | bewijsvraag):
+ 1. [Begrijpen]: Je kunt uitleggen wie arbeid vraagt en wie arbeid aanbiedt. | Uitleggen wie arbeid vraagt en wie arbeid aanbiedt. | Een bakker zoekt personeel: vraag of aanbod?
+ 2. [Begrijpen]: Je kunt het verschil toelichten tussen een krappe en een ruime arbeidsmarkt. | Het verschil tussen krap en ruim toelichten. | Veel vacatures, weinig werklozen: krap of ruim?
+ 3. [Toepassen]: Je kunt het werkloosheidspercentage berekenen volgens het 3-stappenmodel (formule, berekening en juiste eenheid). | Het werkloosheidspercentage berekenen in drie stappen. | 500 werklozen, beroepsbevolking 10.000: welk percentage?
+ 4. [Analyseren]: Je kunt beredeneren hoe hogere lonen de werkgelegenheid veranderen, in een sluitende causale keten van oorzaak naar gevolg (zonder tussenstappen over te slaan). | Beredeneren hoe hogere lonen de werkgelegenheid veranderen. | Lonen stijgen: welke tussenstap leidt tot minder werk?  

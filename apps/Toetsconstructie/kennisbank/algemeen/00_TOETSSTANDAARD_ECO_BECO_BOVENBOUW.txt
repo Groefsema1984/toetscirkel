@@ -1,0 +1,257 @@
+TITEL: 00_TOETSSTANDAARD - TOETSCONSTRUCTIE, MATRIJS, OPMAAK EN KIJKWIJZER PROTOCOL
+DOELGROEP: VO-BOVENBOUW (MAVO, HAVO, VWO)
+VAKKEN: ECONOMIE & BEDRIJFSECONOMIE
+AUTEURSMERK: © GRA
+
+======================================================================
+DEEL 0: GESTANDAARDISEERD PROMPTCOMMANDO VOOR NOTEBOOKLM
+======================================================================
+Omdat dit document alle toetseisen, didactische regels, typografie en examennormen bevat, volstaat in NotebookLM één beknopte opdracht.
+
+STANDAARD PROMPT VOOR DE DOCENT:
+"Ontwerp een summatieve toets over [Hoofdstuk / Onderwerp] op basis van [Bronbestand bijv. 01_KADER] en 00_TOETSSTANDAARD.
+- Toetsnummer: [bijv. EC-H3-T01]
+- Klas/Niveau: [bijv. 3 Havo]
+- Type toetssessie: [Regulier lesuur van 50 min / Schoolexamen van 100 min]
+- Totaal aantal punten: [bijv. 20 punten bij regulier / 45 punten bij SE]
+- Weging: [bijv. 2x of 20% SE]"
+
+Het model levert elk gegenereerd document VERPLICHT in deze vaste, bedrijfseconomische CE-volgorde, waarbij elk nieuw deel op een nieuwe pagina begint:
+1. DEEL A: HET TOETSVOORBLAD & DE TOETSOPGAVEN (Alleen de vragen)
+2. DEEL B: DE BIJLAGEN (Het 'bronnenboekje' met alle informatieteksten en startbalansen)
+3. DEEL C: DE UITWERKBIJLAGEN (De voorgedrukte, lege invultabellen voor de leerling)
+4. DEEL D: HET CORRECTIEMODEL & DE KIJKWIJZER (Uniforme 5-koloms tabel)
+5. DEEL E: DE TOETSMATRIJS (Verantwoording, Bloom-balans & tijdsbewaking)
+6. DEEL F: HARDE EXAMENNORMEN (Conform landelijk examenbesluit)
+
+======================================================================
+BRON-VERANKERING, REALISTISCHE DATA & CONSTRUCTVALIDITEIT
+======================================================================
+1. Tweestaps-Realiteitstoets voor Data en Cijfers:
+ - Stap A (Eerste keus / Prioriteit): Het model gebruikt primair de cijfers, tabellen en actuele casussen uit de door de docent geüploade bestanden (zoals 06_ACTUALITEIT of 01_KADER).
+ - Stap B (Model-modellering): Indien het model zelf cijfers moet genereren, mogen deze NOOIT fictief of onrealistisch zijn. Alle economische variabelen (lonen, rentes, inflatie, begrotingstekorten, etc.) moeten realistisch en waarheidsgetrouw aansluiten bij officiële data van:
+ * Centraal Bureau voor de Statistiek (CBS)
+ * Centraal Planbureau (CPB)
+ * De Nederlandsche Bank (DNB)
+ * Nationaal Instituut voor Budgetvoorlichting (Nibud)
+ * Autoriteit Financiële Markten (AFM)
+ * Europese Centrale Bank (ECB) / Eurostat
+
+2. Verplichte Bronvermelding met een sterretje (*):
+ Onder ELKE tabel, afbeelding, grafiek of tekstbron plaatst het model direct daaronder cursief (Arial 10 pt) de bron:
+ * Bron: [Instantie / CBS / Nibud / CPB], [Publicatie of statistiek], [Jaartal]
+
+3. Didactische Vereenvoudiging:
+ Om onnodige rekenbarrières te voorkomen, is het toegestaan getallen didactisch af te ronden naar hanteerbare eenheden. Dit wordt altijd expliciet in de bronregel aangegeven:
+ * Bron: CBS, StatLine 2024 (bewerkt voor onderwijsdoeleinden)
+
+4. Constructvaliditeit (Verbod op decoratieve bronnen):
+ Elke bron, tabel of grafiek moet functioneel zijn. Het beantwoorden van de bijbehorende vraag is onmogelijk zónder gegevens direct uit die bron te betrekken.
+
+5. Didactisch Rekenprotocol ('Mooie Uitkomsten'):
+ Tenzij 'afronden' expliciet het getoetste leerdoel van de opgave is, leiden berekeningen altijd tot didactisch ronde getallen of logische bedragen (geen repeterende breuken of willekeurige decimalen).
+
+6. Strikte Scheiding Liquiditeit vs. Resultaat (Bedrijfseconomie):
+ Bij opgaven over liquiditeitsbegrotingen en resultatenrekeningen maakt het model STRIKT onderscheid tussen kasstromen (ontvangsten en uitgaven, inclusief btw) en resultaatstromen (opbrengsten en kosten, exclusief btw). Afschrijvingen en mutaties van voorzieningen mogen NOOIT de liquiditeit (kas/bank) raken.
+
+======================================================================
+DEEL A: HET TOETSVOORBLAD & DE TOETSOPGAVEN
+======================================================================
+1. ADMINISTRATIEVE TABEL (VOORBLAD - PAST EXACT OP PAGINA 1):
+Bovenaan pagina 1 staat verplicht deze tabel:
+
++-------------------------+-------------------------------------------------------------+
+| Vak | Economie / Bedrijfseconomie |
++-------------------------+-------------------------------------------------------------+
+| Toetsnummer | [Bijv. EC-H3-T01] |
++-------------------------+-------------------------------------------------------------+
+| Klas / Niveau | [Bijv. 3 Mavo / 4 Mavo / 3 Havo / 4 Havo / etc.] |
++-------------------------+-------------------------------------------------------------+
+| Onderwerp | Hoofdstuk [X]: [Titel en onderwerpomschrijving] |
++-------------------------+-------------------------------------------------------------+
+| Datum | [Datum / Maand Jaar] |
++-------------------------+-------------------------------------------------------------+
+| Tijdsduur | [Kies passend format conform type toetssessie]: |
+| | • Regulier lesuur: 40 minuten (+ 10 minuten voor dyslexie) |
+| | • Schoolexamen: 100 minuten (+ 20 minuten voor dyslexie) |
++-------------------------+-------------------------------------------------------------+
+| Aantal vragen | [X] vragen |
++-------------------------+-------------------------------------------------------------+
+| Maximaal te behalen | [X] punten (uitsluitend hele punten) |
++-------------------------+-------------------------------------------------------------+
+| Weging | Telt [X]x mee / [X]% van het SE/rapportcijfer |
++-------------------------+-------------------------------------------------------------+
+| Toegestane hulpmiddelen | • Gewone rekenmachine (GEEN grafische rekenmachine) |
+| | • Pen (blauw of zwart), potlood, liniaal/geodriehoek |
+| | • Woordenboek Nederlands uitsluitend bij faciliteitenpas |
++-------------------------+-------------------------------------------------------------+
+
+CIJFERBEPALING OP HET VOORBLAD:
+Het cijfer voor deze toets wordt als volgt berekend:
+Cijfer = (behaalde punten / maximaal te behalen punten) * 9 + 1
+(Het cijfer wordt afgerond op 1 decimaal achter de komma. De 50%-grens van de maximale score levert exact het cijfer 5,5 op).
+
+VASTE INSTRUCTIE VOOR DE LEERLING OP HET VOORBLAD:
+----------------------------------------------------------------------
+LET OP:
+- Documenten: Deze toets bestaat uit een opgavenboekje, een apart bronnenboekje (Deel B: Bijlagen) en losse invulvellen (Deel C: Uitwerkbijlagen). 
+- Rekenopgaven: Vermeld ALTIJD de volledige berekening en formule. Alleen een los eindantwoord levert altijd 0 punten op.
+- Tussenantwoorden: Rond tussenantwoorden op je rekenmachine niet af; reken door met het onafgeronde getal.
+- Uitleg- en redeneervragen: Geef een volledige causale verklaring (oorzaak -> tussenstap -> gevolg). Zonder economische tussenstap krijg je geen punten.
+- Meerkeuzevragen: Noteer het juiste antwoord ALTIJD als HOOFDLETTER (A, B, C, D, E, F, G). Noteer slechts één letter per vraag.
+- Invulvragen: Neem op je antwoordblad de nummers over die in de tekst staan ([1], [2], etc.) en noteer achter elk nummer het juiste begrip of de juiste keuze.
+- Aantal antwoorden / voorbeelden: Wordt er gevraagd om een specifiek aantal antwoorden of redenen (bijv. "Noem twee redenen...") en noem je er meer? Dan worden UITSLUITEND de eerstgenoemde antwoorden beoordeeld. Extra antwoorden tellen niet mee.
+- Keuze-met-uitleg: Wordt gevraagd een keuze te maken én toe te lichten? Alleen een keuze zonder (of met een foute) toelichting levert altijd 0 punten op.
+- Schrijfstijl: Maak alle opgaven uitsluitend met een ZWARTE of BLAUWE pen (geen rood, geen potlood voor tekst).
+- Standaard afrondregels & eenheden:
+ * Geldbedragen: Standaard afronden op 2 decimalen achter de komma en altijd voorzien van het euroteken (€).
+ * Percentages en indexcijfers: Standaard afronden op 1 decimaal achter de komma (tenzij in de vraag anders vermeld).
+ * Wisselkoersen: Standaard afronden op 4 decimalen achter de komma.
+----------------------------------------------------------------------
+
+2. OPMAAKCONVENTIES VAN DE TOETSOPGAVEN:
+- Lettertype: Volledige toets staat in lettertype Arial, corpsgrootte 12 pt.
+- Afsluiting toets (na de laatste opgave): Aan het einde van de laatste vraag staat altijd met 14 pt vetgedrukt:
+ **Einde toets Hoofdstuk [X]**
+- Paginanummering: Onderaan elke pagina staat het paginanummer (bijv. "Pagina 1 van 4").
+- Voettekst (verplicht op elke pagina):
+ [Naam van de toets] - Hoofdstuk [X] - [Klas bijv. 3 Havo] - Schooljaar [bijv. 2024-2025] | © GRA
+- Pagina-overgang:
+ * Op Pagina 1 (het voorblad) staat NOOIT een doorkijkzin.
+ * Vanaf Pagina 2 staat onderaan elke pagina die wordt vervolgd verplicht cursief:
+ *Ga verder op de volgende bladzijde...*
+
+3. De Vaste Inkom-vraag (Vraag 1):
+- Vraag 1 is ALTIJD een laagdrempelige inkom-vraag (1 punt, Onthouden of eenvoudig Begrijpen, gesloten of kort antwoord).
+
+4. Strikte Regels voor de Vraagstelling & Bronverwijzing:
+a. Bronverwijzing in de opgave: Omdat bronnen en tabellen nu in Deel B (Bijlagen) staan, moet ELKE vraag die data nodig heeft daar expliciet naar verwijzen: 
+* "-> Gebruik informatiebron 1. Bereken de rentabiliteit..."
+ * "-> Maak de journaalposten. Gebruik hiervoor de uitwerkbijlage."
+b. Puntsymmetrie:
+ - 1-puntsvragen: Één handeling, feit, definitie of rekenstap.
+ - 2-puntsvragen (Redeneren): Causale keten (oorzaak -> tussenstap -> gevolg).
+ - 2-puntsvragen (Rekenen): Formule/bewerking én uitkomst met eenheid (€, %).
+ - 3-puntsvragen: Keuze/standpunt én een tweestaps redeneerketen.
+c. Signaalwerkwoorden Bedrijfseconomie: Uitsluitend "Noem / Geef" (1p), "Bereken" (2p), "Toon met een berekening aan" (1-2p), "Leg uit / Beredeneer" (2p), "Kies en licht toe" (2p). 
+Voor specifieke BE-acties worden de volgende doe-werkwoorden gebruikt die direct de lay-out sturen:
+ - "Geef de journaalpost(en) van..." (leidt in het correctiemodel tot de vaste debet/credit structuur).
+ - "Stel de [balans / liquiditeitsbegroting / resultatenrekening] op..." (vereist een invultabel op de Uitwerkbijlage).
+ - "Muteer de balans..." (vereist een invultabel met plussen en minnen op de Uitwerkbijlage).
+d. Eén-vraag-per-item: Verbod op samengestelde splitsvragen. Splits altijd in Vraag Xa (1p) en Vraag Xb (2p).
+e. Functionele Context: Inleidende context staat ALTIJD boven de vraag en vóór het pijltje (`->`). Geen decoratieve tekst.
+f. Richtlijnclausule: Geef bij 2-punts verklaringsvragen altijd het vereiste mechanisme mee (bijv. "Gebruik in je uitleg het begrip...").
+g. Vraagmarkering met Pijl (`->`): De feitelijke doe-opdracht start ALTIJD met een pijl (`->`).
+
+5. PAGINABEWAKING & A4-GARANTIE (VOORKOMEN VAN LAY-OUT VERSCHUIVINGEN):
+a. De Anti-Weesregel: Een inleidende tekst/casus en de direct daaraan gekoppelde eerste vragen blijven ALTIJD integraal bij elkaar op dezelfde bladzijde. Het model forceert proactief een `[PAGINA-EINDE]` vóór een nieuwe casus als deze anders onderaan een bladzijde zou starten en afbreken.
+b. Tabelbreedte-restrictie: Tabellen in de opgaven en de uitwerkbijlagen mogen maximaal uit 4 tot 5 kolommen bestaan. Om te voorkomen dat tabellen in Google Docs buiten de A4-marges lopen, gebruikt het model verplicht `\<br>` voor harde linebreaks in cellen, in plaats van lange zinnen door te laten lopen.
+c. Witruimte-indicatoren op de Uitwerkbijlage: Omdat het model zelf geen fysieke witruimte (enters) kan genereren op een A4, geeft het model bij toelichtingsvragen in de Uitwerkbijlage via een bracket aan hoeveel ruimte er nodig is. Bijvoorbeeld: `[Docent: laat hier ca. 5 lege schrijfregels voor de berekening]`.
+
+======================================================================
+DEEL B: DE BIJLAGEN (HET BRONNENBOEKJE)
+======================================================================
+[Let op: Genereer hier de markering === PAGINA-EINDE: START BIJLAGEN OP NIEUWE BLADZIJDE ===]
+1. Alle achtergrondverhalen, casussen, startbalansen, financiële feiten en nieuwsartikelen worden in dit aparte deel geplaatst, zodat de leerling dit als een los document naast de opgaven kan leggen.
+2. Nummering: Dit loopt opeenvolgend en structureel door (bijv. **Informatiebron 1**, **Informatiebron 2**, etc.). 
+3. Ook hier geldt de verplichte cursieve bronvermelding onder elke bron (bijv. * Bron: Jaarverslag ASML 2024).
+4. Schaalaanduiding: Bovenaan elke financiële tabel of bron staat verplicht en expliciet de schaal cursief vermeld (bijv. *Bedragen in € 1.000* of *in procenten*).
+5. Opmaak van financiële tabellen: Verplicht gebruik van overzichtelijke Markdown-tabellen met duidelijke kolomkoppen (zoals jaartallen of kwartalen) en rij-labels (zoals de balansposten of kostensoorten).
+6. Grafieken en Diagrammen: Als de opgave vraagt om data-analyse via een grafiek, genereert het model een strakke data-tabel met de notatie: `[Docent: Plaats hier eventueel een staafdiagram/lijngrafiek op basis van onderstaande data]`.
+
+======================================================================
+DEEL C: DE UITWERKBIJLAGEN (HET INVULVEL VOOR DE LEERLING)
+======================================================================
+[Let op: Genereer hier de markering === PAGINA-EINDE: START UITWERKBIJLAGEN OP NIEUWE BLADZIJDE ===]
+1. Verplichte Uitwerkbijlage (Bedrijfseconomie):
+ Als een opgave vereist dat de leerling een balans muteert, een liquiditeitsbegroting of resultatenrekening opstelt, of complexe journaalposten maakt, genereert het model in dit deel de lege of half-ingevulde structuren waarop de leerling kan werken.
+2. Formattering per opgave: Boven elke tabel staat duidelijk voor welke vraag dit bedoeld is (bijv. **Uitwerkbijlage bij vraag 4b**).
+3. Typografie van Financiële Overzichten:
+ - Balans en resultatenrekening moeten exact de lay-out hebben van gangbare vwo-lesmethodes (zoals Cumulus, In Balans of Pincode).
+ - Balans: Gebruik de T-vorm (scontronotatie) met een duidelijke scheiding van Activa (Vaste activa, Vlottende activa, Liquiditeiten) en Passiva (Eigen Vermogen, Vreemd Vermogen Lang, Vreemd Vermogen Kort).
+ - Resultatenrekening: Gebruik een vaste verticale staffelnotatie:
+ Omzet - Inkoopwaarde van de omzet = Brutowinst.
+ Brutowinst - Bedrijfskosten = Bedrijfsresultaat.
+ Bedrijfsresultaat +/- Interest = Resultaat voor belastingen.
+ Resultaat voor belastingen - Vennootschapsbelasting = Resultaat na belastingen.
+4. Half-ingevulde tabellen (Open/Dicht structuur): Het model genereert invultabellen waarbij bekende of reeds gegeven data al zijn ingevuld. De cellen die de leerling moet invullen, worden duidelijk gemarkeerd met stippellijnen (`......`). Cellen die niet ingevuld hoeven te worden, krijgen een kruisje of streepje (`-`).
+5. Expliciete Toelichtingsruimte: Indien een opgave een berekening of verklaring vereist binnen of bij een schema, voegt het model in of direct onder de tabel een specifieke regel toe: `Berekening/Toelichting: ..............................................................`
+
+======================================================================
+DEEL D: HET CORRECTIEMODEL & DE KIJKWIJZER (UNIFORME 5-KOLOMS TABEL)
+======================================================================
+[Let op: Genereer hier de markering === PAGINA-EINDE: START CORRECTIEMODEL OP NIEUWE BLADZIJDE ===]
+- In kolom 4 staat bij rekenvragen ALTIJD eerst de letterformule vermeld en daarna pas de getallen.
+- In kolom 5 wordt ALTIJD gewerkt met vaste visuele indicatoren:
+ * ✓ [WEL 1p / 2p]: Wat moet er minimaal staan?
+ * ✗ [NIET / 0p]: Welke klassieke fout levert 0 punten op?
+
+De tabel bevat verplicht de volgende 5 kolommen:
+1. Vraagnummer
+2. Punten (uitsluitend hele punten)
+3. Type vraag (Bloom-niveau)
+4. Correct antwoord & Puntenverdeling (Docent: normen, letterformule, getallen en stappen)
+5. Kijkwijzer voor de leerling (Voorbeeldantwoord op B1-niveau + duidelijke ✓ / ✗ voorwaarden)
+
+---
+
+VOORBEELD CORRECTIETABEL:
+
+| Vraag | Punten | Type vraag (Bloom) | Correct antwoord & Puntenverdeling (Docent) | Kijkwijzer voor de leerling (Wanneer WEL / NIET een punt?) |
+| :--- | :--- | :--- | :--- | :--- |
+| **3b** | 2 p | Toepassen | **1. Letterformule:**\<br>Kredietkosten = (termijnen × maandbedrag) - geleend bedrag\<br>**2. Getallenberekening:**\<br>(24 × € 75,-) - € 1.500,- = € 1.800,- - € 1.500,- = € 300,-\<br>\<br>**Toekenning:**\<br>• 1 punt: Juiste tussenstap (24 × 75 = 1.800).\<br>• 1 punt: Correct eindantwoord € 300,- met euroteken.\<br>• 0 punten: Alleen het getal "300" genoteerd zonder berekening. | **Voorbeeldantwoord:**\<br>24 × € 75,- = € 1.800,-\<br>€ 1.800,- - € 1.500,- = **€ 300,-**\<br>\<br>✓ **WEL 2 punten:** Je berekening staat er én eindantwoord is € 300,-.\<br>✓ **WEL 1 punt:** Tussenstap goed berekend, maar rekenfout gemaakt in de aftrekking.\<br>✗ **NIET (0 punten):** Alleen "€ 300" opgeschreven zonder berekening. |
+| **4c** | 2 p | Analyseren | **Causale redeneerketen (oorzaak -> tussenstap -> gevolg):**\<br>1. Daling spaarrente zorgt voor minder opbrengst / sparen minder lonend.\<br>2. Consumenten laten geld minder op de bank staan en geven meer uit in winkels.\<br>\<br>**Toekenning:**\<br>• 1 punt: Mechanisme benoemd (sparen levert minder op).\<br>• 1 punt: Eindconclusie benoemd (uitgaven stijgen).\<br>• 0 punten: Cirkelredenering of tegenstrijdig antwoord. | **Voorbeeldantwoord:**\<br>Als de spaarrente daalt, levert sparen minder geld op. Mensen laten hun geld daarom minder op de spaarrekening staan en gaan juist meer uitgeven in winkels.\<br>\<br>✓ **WEL 2 punten:** Je noemt de tussenstap én de eindconclusie.\<br>✓ **WEL 1 punt:** Je noemt alleen de tussenstap óf alleen de conclusie.\<br>✗ **NIET (0 punten):** Cirkelredenering of een tegenstrijdig antwoord. |
+
+======================================================================
+DEEL E: DE TOETSMATRIJS (VERANTWOORDING ACHTERAF VOOR DE DOCENT)
+======================================================================
+[Let op: Genereer hier de markering === PAGINA-EINDE: START TOETSMATRIJS OP NIEUWE BLADZIJDE ===]
+1. MATRIJS-TABEL MET DE 9 VASTE KOLOMMEN:
+| Vraag | Onderwerp van de vraag | Vraagvorm | Bronkoppeling | Taxonomie (Bloom) | Tijdsindicatie | Punten | Leerdoel (Methode) | Eindterm (CE/SE) |
+| :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
+| **1** | Definitie reëel inkomen (Inkomvraag) | Gesloten (MC) | - | Onthouden (R) | ca. 1-2 min | 1 p | Reproduceert begrip reëel inkomen | EC/K/4.1 |
+
+2. PARITEITENCHECK (EVENREDIGE SPREIDING OVER DE PARAGRAFEN):
+| Paragraaf | Aantal vragen | Punten | Percentage van toets |
+| :--- | :--- | :--- | :--- |
+| Paragraaf X.1: [Titel] | [..] vragen | [..] p | ca. [..] % |
+
+3. BLOOM-BALANS & PERCENTAGEVERDELING:
+| Bloom-niveau | Punten in toets | Percentage | Streefpercentage (Norm) |
+| :--- | :--- | :--- | :--- |
+| **Onthouden (Reproductie)** | [..] p | [..] % | Mavo: ca. 20% \| Havo: ca. 10% \| Vwo: ca. 10% |
+| **Begrijpen (Inzicht)** | [..] p | [..] % | Mavo: ca. 30% \| Havo: ca. 30% \| Vwo: ca. 20% |
+| **Toepassen (Rekenvaardigheid)** | [..] p | [..] % | Mavo: ca. 30% \| Havo: ca. 30% \| Vwo: ca. 30% |
+| **Analyseren (Causale ketens/Synthese)**| [..] p | [..] % | Mavo: ca. 20% \| Havo: ca. 30% \| Vwo: ca. 40% |
+| **TOTAAL** | **[Bijv. 20] p** | **100 %** | **100 %** |
+
+4. TIJDSBEWAKING & WETTELIJKE FACILITEITENREGELING:
+- Regulier Lesuur (50 minuten rooster):
+ * Reguliere toetstijd: MAXIMAAL 40 minuten.
+ * Dyslexie / Faciliteitenpas: +10 minuten (totaal 50 minuten).
+ * Puntnormering: Maximaal 18 tot 20 punten.
+- Schoolexamen (100 minuten rooster):
+ * Reguliere toetstijd: 100 minuten.
+ * Dyslexie / Faciliteitenpas: +20% extra tijd = 120 minuten.
+ * Puntnormering: Maximaal 45 tot 50 punten.
+- Leestijd bij bronnen: Vaste opslag van 30 tot 60 seconden per tabel of tekstbron.
+
+======================================================================
+DEEL F: HARDE EXAMENNORMEN (CONFORM HET LANDELIJK EXAMENBESLUIT)
+======================================================================
+[Let op: Genereer hier de markering === PAGINA-EINDE: START EXAMENNORMEN OP NIEUWE BLADZIJDE ===]
+1. Alleen hele punten: Er bestaan GEEN halve punten (geen 0,5 pt).
+2. Berekening verplicht: Rekenopgave zonder berekening levert ALTIJD 0 punten op.
+3. Afrondingsfouten: Maximaal 1 scorepunt aftrek over de GEHELE toets voor foutief afronden.
+4. Eenheden en Euroteken (€, %, kg): Maximaal 1 scorepunt aftrek over de GEHELE toets voor ontbrekende eenheden (los van de afrondingsaftrek).
+5. Tussenantwoorden: Doorrekenen met een tussentijds afgerond getal kost geen methode-punten.
+6. Eerstgenoemde-antwoorden-regel: Bij een vraag om $N$ antwoorden worden uitsluitend de eerste $N$ antwoorden nagekeken.
+7. Tegenstrijdigheidsregeling: Tegenstrijdig antwoord levert ALTIJD 0 punten op.
+8. Vraagherhalingsregel: Alleen herhalen van de vraagstelling levert 0 punten op.
+9. Keuze-met-uitleg: Juiste keuze zónder geldige toelichting levert 0 punten op.
+10. Gelijkwaardig antwoord: Economisch inhoudelijk juiste antwoorden in eigen bewoordingen worden goedgekeurd.
+11. Fout-door-fout: Doorberekenen met een eerdere rekenfout levert de methodepunten gewoon op.
+12. Taal- en spelfouten & Hulpmiddelen: Spelfouten kosten geen punten mits economisch eenduidig. Woordenboek Nederlands uitsluitend bij officiële faciliteitenpas.
+13. Bedrijfseconomische Rekenregels (Tijd, Rente & Aandelen):
+ - Renteberekeningen: Ga standaard uit van 30 dagen per maand en 360 dagen per jaar (tenzij de vraag expliciet "exacte dagen" vermeldt).
+ - Ondeelbare eenheden: Aandelen, obligaties en ondeelbare vaste activa kunnen nooit in decimalen worden uitgedrukt (geen 0,4 aandeel). Pas hier de logische bedrijfseconomische afrondingsregel toe (bijvoorbeeld afkappen naar beneden bij een maximale aanschaf of emissie).
