@@ -22,7 +22,7 @@ De losse startbestanden van de drie apps werken nog, maar zijn niet meer nodig.
 ### Onzichtbaar starten
 
 Voer één keer `scripts/autostart.sh` uit. Daarna start ToetsCirkel bij het inloggen op de achtergrond, zonder Terminal-venster of browser.
-Klik op het ToetsCirkel-icoon (in ~/Applications of het Dock) om de app te openen. De eerste keer vraagt macOS of ToetsCirkel bij Documenten mag: kies "Sta toe".
+Klik op het ToetsCirkel-icoon (in ~/Applications; sleep het gerust naar het Dock) om de app te openen. De eerste keer vraagt macOS of ToetsCirkel bij Documenten mag: kies "Sta toe". Het script bouwt daarvoor een echte Mac-app; een los script krijgt die vraag niet.
 Stoppen, bijvoorbeeld na een update: dubbelklik `scripts/Stop ToetsCirkel.command`. Het logboek staat in ~/Library/Logs/ToetsCirkel/server.log.
 
 ## Stand: fase 5 (hertoets)
