@@ -223,13 +223,18 @@ def start_plan(oid: str, feedback: str = "") -> None:
     _start(oid, _plan, "plan_fout")
 
 
+def _ervaring(o: dict) -> str:
+    from . import dashboard          # hier pas: dashboard gebruikt zelf deze module
+    return dashboard.ervaring_tekst(o["vak"], o["sector"])
+
+
 def _plan(oid: str) -> None:
     o = lees(oid)
     codes = [d["code"] for d in o["doelen"]]
     besch = bibliotheek.beschikbaar(codes, o["niveau"])
     rol = "Je bent vakdidacticus en maakt een oefenplan op basis van toetsresultaten. Kort en concreet."
     uit = claude.vraag_json(claude.maak_client(), claude.systeem(o["vak"], o["niveau"], rol, domeinen(o)),
-                            claude.plan_tekst(o, o["doelen"], besch), claude.SCHEMA_PLAN, max_tokens=12_000,
+                            claude.plan_tekst(o, o["doelen"], besch, _ervaring(o)), claude.SCHEMA_PLAN, max_tokens=12_000,
                             soort="plan")
     uit = _schoon_plan(uit, o, besch)
     with bewerk(oid) as o2:
