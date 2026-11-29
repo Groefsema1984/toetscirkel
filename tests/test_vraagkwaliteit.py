@@ -34,3 +34,15 @@ def test_pagina(te, monkeypatch):
     monkeypatch.setattr(te.rapport, "statistiek_voor", lambda t: stat)
     html = te.app.test_client().get("/vraagkwaliteit").get_data(as_text=True)
     assert "1 van de 2 vragen" in html and "te makkelijk" in html and "Elasticiteit" in html
+
+
+def test_nakijkijking_pagina(te, monkeypatch):
+    v = {"nr": 1, "ai": 2.0, "docent": 1.0, "besluit": None, "definitief": None, "zekerheid": "hoog",
+         "bloom": "T", "max": 2, "label": None}
+    s = {"toets_id": "PW1_SE_5H_Economie", "leerlingen": {str(i): {"vragen": {"1": v}} for i in range(4)}}
+    monkeypatch.setattr(te.sessie, "alle", lambda: [{"toets_id": "PW1_SE_5H_Economie"}])
+    monkeypatch.setattr(te.sessie, "lees", lambda t: s)
+    html = te.app.test_client().get("/nakijkijking").get_data(as_text=True)
+    assert "Over 4 vragen" in html and "Vragen waar jullie het vaak oneens zijn" in html
+    monkeypatch.setattr(te.sessie, "alle", lambda: [])
+    assert "nog geen nagekeken" in te.app.test_client().get("/nakijkijking").get_data(as_text=True)
