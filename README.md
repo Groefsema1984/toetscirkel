@@ -142,3 +142,8 @@ python3 -m unittest discover -s tests -v
 ## Belangrijk
 
 Er staan geen leerlinggegevens in deze repository en dat blijft zo. Zie `docs/AFSPRAKEN.md`.
+
+## Rechten
+
+© 2026 Sander Groefsema. Alle rechten voorbehouden. Zie [LICENSE](LICENSE).
+Onderaan elke pagina van de app staat dezelfde regel.
