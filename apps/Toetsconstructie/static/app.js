@@ -43,9 +43,14 @@ function toonBieb() {
   $("tekst").disabled = true; $("stuur").disabled = true; $("spreek").disabled = true; stopSpreek(); $("snel").innerHTML = ""; $("chatStatus").textContent = "";
   $("berichten").innerHTML = `<div class="leegchat">Kies of maak links een toets. Vertel daarna hier wat u wilt toetsen.</div>`; tekenBieb();
 }
+// Wat altijd meegaat (kennisbank, goedgekeurde voorbeelden) en de eindexamens staan standaard niet in de bibliotheek:
+// zo ziet u alleen uw eigen lesstof. Ze blijven gewoon staan en zijn met één vinkje (of via het mapfilter) zichtbaar.
+const vastBestand = (b) => b.map === "kennisbank" || b.map === "voorbeelden" || b.soort === "examen";
 function tekenBieb(alleenLijst) {
-  if (!alleenLijst) $("biebFilter").innerHTML = filterBalk("bieb", S.filter.bieb, "tekenBieb");
-  $("biebLijst").innerHTML = rijen(S.bronnen.filter((b) => past(b, S.filter.bieb)), false);
+  const f = S.filter.bieb, verborgen = S.bronnen.filter(vastBestand).length;
+  if (!alleenLijst) $("biebFilter").innerHTML = filterBalk("bieb", f, "tekenBieb") + `<label><input type="checkbox" ${f.std ? "checked" : ""} onchange="S.filter.bieb.std=this.checked;tekenBieb()"> toon ook de kennisbank en de eindexamens (${verborgen})</label>`;
+  const lijst = S.bronnen.filter((b) => past(b, f) && (f.std || f.map === "kennisbank" || f.map === "voorbeelden" || f.soort === "examen" || !vastBestand(b)));
+  $("biebLijst").innerHTML = rijen(lijst, false);
 }
 async function weg(pad) { pad = decodeURIComponent(pad); if (!confirm("Dit bestand naar de prullenbak van de app verplaatsen?\n" + pad)) return; await api("/api/bronnen/verwijder", { method: "POST", body: { pad } }); await laadBronnen(); tekenBieb(); }
 
