@@ -6,6 +6,7 @@
 <div class="niet-print strookbalk">
   <button class="knop hoofd" type="button" id="afdrukken" disabled>Stroken worden opgemaakt</button>
   {% if not alle %}<a class="knop" href="{{ url_for('feedback_alle', toets=toets_id) }}">Alle stroken van deze toets</a>{% endif %}
+  <a class="knop" href="{{ url_for('feedback_alle', toets=toets_id, kort=1) }}">Korte stroken (4 per A4)</a>
   <a class="knop" href="{{ url_for('klassenrapportage', toets=toets_id) }}">Klassenrapportage</a>
   <span class="bij" id="afdrukinfo">Druk dubbelzijdig af. Elke leerling krijgt een even aantal pagina's, dus elke strook begint op een nieuw vel.</span>
 </div>

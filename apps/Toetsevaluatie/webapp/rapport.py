@@ -217,6 +217,8 @@ def feedback(toets_id: str, lid: str) -> dict | None:
         "leerdoelen": leerdoelen, "heeft_leerdoelen": any(d["leerdoel"] for d in leerdoelen),
         "eindtermen": _hoofdeindtermen(rijen),
         "sterk": sterk, "actieplan": actieplan, "reflectie": reflectie,
+        "totaal_pct": round(100 * sum(r["score"] for r in rijen) / sum(r["max_score"] for r in rijen))
+        if sum(r["max_score"] for r in rijen) else 0,
         "persoonlijk": bool(ff),
         "verlies": [{"nr": r["vraagnummer"], "omschrijving": r["omschrijving"] or "",
                      "leergat": r["leergat"]} for r in rijen if r["score"] < r["max_score"]],
@@ -261,3 +263,19 @@ def klas_gegevens(toets_id: str) -> str:
         regels.append(f"{l['leerling_id']} | {l['naam'] or 'onbekend'} | {l['pct']}% | "
                       f"{profiel or 'geen puntenverlies'} | {zwak['naam']} ({zwak['pct']}%)")
     return "\n".join(regels)
+
+
+def kort(f: dict) -> dict:
+    """Korte strook uit de volledige feedback: twee dingen die goed gaan en één volgende stap.
+    Kort wordt gelezen; de lange strook blijft bestaan voor wie meer wil."""
+    if f["heeft_leerdoelen"]:
+        goed = [d["leerdoel"] for d in f["leerdoelen"] if d["status"] == "ja" and d["leerdoel"]]
+    else:
+        goed = []
+    if len(goed) < 2:
+        goed += [d["naam"] for d in sorted(f["domeinen"], key=lambda d: -d["pct"]) if d["pct"] >= 60]
+    goed = list(dict.fromkeys(goed))[:2]
+    stap = (f["actieplan"] or [{"stap": "", "hoe": ""}])[0]
+    return {"leerling_id": f["leerling_id"], "naam": f["naam"], "klas": f["klas"], "vak": f["vak"],
+            "titel": f["titel"], "datum": f["datum"], "goed": goed, "stap": stap,
+            "totaal_pct": f.get("totaal_pct", 0)}
