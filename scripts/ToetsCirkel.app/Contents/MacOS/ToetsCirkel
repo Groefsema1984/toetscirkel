@@ -1,12 +1,35 @@
 #!/bin/bash
-# Dock-icoon voor ToetsCirkel.
-# Draait ToetsCirkel al? Dan alleen de pagina openen.
-# Anders: 'Start ToetsCirkel.command' in Terminal starten. Dat script opent de pagina zelf zodra alles klaar is.
-# Sleep dit icoon (ToetsCirkel.app in de map scripts) naar je Dock.
+# ToetsCirkel-app (Dock-icoon). Er gaat geen Terminal-venster open: de server draait onzichtbaar op de achtergrond.
+# - Klik op het icoon: draait ToetsCirkel al, dan opent alleen de pagina; anders eerst stil starten, dan de pagina.
+# - Met --achtergrond (bij het inloggen, zie scripts/autostart.sh): alleen stil starten, geen pagina openen.
+# Lukt het stil starten niet, dan opent Terminal met het gewone startscript, zodat je de foutmelding ziet.
 ADRES="http://127.0.0.1:5050"
-HIER="$(cd "$(dirname "$0")/../../.." && pwd)"
-if /usr/bin/curl -s -o /dev/null --max-time 2 "$ADRES/api/toetscirkel"; then
-  /usr/bin/open "$ADRES"
-else
-  /usr/bin/open -a Terminal "$HIER/Start ToetsCirkel.command"
+LOG="$HOME/Library/Logs/ToetsCirkel"
+mkdir -p "$LOG"
+
+START=""
+for MAP in "$(cd "$(dirname "$0")/../../.." 2>/dev/null && pwd)" "$HOME/Documents/ToetsCirkel/scripts"; do
+  if [ -f "$MAP/Start ToetsCirkel.command" ]; then START="$MAP/Start ToetsCirkel.command"; break; fi
+done
+
+draait() { /usr/bin/curl -s -o /dev/null --max-time 2 "$ADRES/api/toetscirkel"; }
+
+if ! draait; then
+  if [ -z "$START" ]; then
+    /usr/bin/osascript -e 'display alert "ToetsCirkel" message "Start ToetsCirkel.command is niet gevonden in Documenten/ToetsCirkel/scripts."'
+    exit 1
+  fi
+  echo "$(date '+%F %T') starten (${1:-klik})" >> "$LOG/server.log"
+  /usr/bin/nohup /bin/bash "$START" --stil >> "$LOG/server.log" 2>&1 < /dev/null &
+  for i in $(seq 1 120); do
+    sleep 1
+    draait && break
+  done
+  if ! draait; then
+    [ "$1" = "--achtergrond" ] && exit 1
+    /usr/bin/open -a Terminal "$START"
+    exit 1
+  fi
 fi
+[ "$1" = "--achtergrond" ] || /usr/bin/open "$ADRES"
+exit 0
