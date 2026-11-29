@@ -8,16 +8,17 @@ from urllib.parse import urlsplit
 
 from flask import Flask, jsonify, redirect, request
 
+from .huisstijl import ACCENT, voeg_in as huisstijl_in
 from .koppeling import ONDERDELEN, menubalk
 
 STIJL = """
-:root{--inkt:#1d2733;--zacht:#5b6b7d;--lijn:#d9e1ea;--vlak:#fff;--achter:#f4f7fa;--merk:#1f3a5f;--goed:#2f7d4f;--fout:#b3261e}
-@media (prefers-color-scheme:dark){:root{--inkt:#e6edf5;--zacht:#9fb0c3;--lijn:#2c3a4a;--vlak:#17212c;--achter:#0f171f;--merk:#8fb4e3;--goed:#6cc08f;--fout:#f08a80}}
+:root{--inkt:#1b1a3a;--zacht:#5d5c7a;--lijn:#e2e1ef;--vlak:#fff;--achter:#f6f6fb;--merk:#2c2a8a;--goed:#2f7d4f;--fout:#b3261e}
+@media (prefers-color-scheme:dark){:root{--inkt:#ecebff;--zacht:#b0aed0;--lijn:#34335c;--vlak:#1c1b3a;--achter:#12112a;--merk:#cdccff;--goed:#6cc08f;--fout:#f08a80}}
 *{box-sizing:border-box}body{margin:0;background:var(--achter);color:var(--inkt);font:16px/1.5 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif}
-main{max-width:980px;margin:0 auto;padding:28px 16px 48px}h1{margin:0 0 4px;font-size:28px}p.sub{margin:0 0 24px;color:var(--zacht)}
+body{min-height:100vh;display:flex;flex-direction:column}main{flex:1;width:100%;max-width:1000px;margin:0 auto;padding:36px 16px 48px}h1{margin:0 0 4px;font-size:30px;font-weight:700;letter-spacing:-.02em}h2{letter-spacing:-.01em}p.sub{margin:0 0 24px;color:var(--zacht)}
 .tegels{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
-.tegel{display:block;text-decoration:none;color:inherit;background:var(--vlak);border:1px solid var(--lijn);border-radius:12px;padding:18px 18px 16px;transition:border-color .15s}
-.tegel:hover{border-color:var(--merk)}.tegel h2{margin:0 0 6px;font-size:20px;color:var(--merk)}.tegel p{margin:0 0 10px;color:var(--zacht);font-size:14px}
+.tegel{display:block;text-decoration:none;color:inherit;background:var(--vlak);border:1px solid var(--lijn);border-top:3px solid var(--kleur,var(--merk));border-radius:12px;padding:18px 18px 16px;transition:border-color .15s,box-shadow .15s}
+.tegel:hover{border-color:var(--kleur,var(--merk));box-shadow:0 6px 20px rgba(30,25,91,.08)}.tegel h2{margin:0 0 6px;font-size:20px;color:var(--merk)}.tegel p{margin:0 0 10px;color:var(--zacht);font-size:14px}
 .stap{font-size:12px;font-weight:600;letter-spacing:.04em;text-transform:uppercase;color:var(--zacht)}
 .status{font-size:13px}.status.ok{color:var(--goed)}.status.fout{color:var(--fout)}
 .tegel.uit{opacity:.75;cursor:default}pre{white-space:pre-wrap;font-size:12px;color:var(--fout);margin:8px 0 0}
@@ -29,7 +30,7 @@ TABEL = """
 .filter{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 16px}.filter select,.filter input,.filter button{font:inherit;padding:6px 10px;border:1px solid var(--lijn);border-radius:8px;background:var(--vlak);color:var(--inkt)}
 .schuif{overflow-x:auto;background:var(--vlak);border:1px solid var(--lijn);border-radius:12px}
 table{border-collapse:collapse;width:100%;font-size:14px}th,td{text-align:left;padding:7px 10px;border-bottom:1px solid var(--lijn);vertical-align:top}th{color:var(--zacht);font-weight:600}td.c{text-align:center;color:var(--goed)}
-.kern{margin:20px 0 0;padding:14px 16px;background:var(--vlak);border:1px solid var(--lijn);border-radius:12px;font-size:14px;color:var(--zacht)}.kern a{color:var(--merk)}
+.kern{margin:20px 0 16px;padding:14px 16px;background:var(--vlak);border:1px solid var(--lijn);border-radius:12px;font-size:14px;color:var(--zacht)}.kern a{color:var(--merk)}
 """
 
 
@@ -146,7 +147,7 @@ def maak_portaal(status: dict, kern: dict | None = None) -> Flask:
         for nr, (pad, naam, uitleg) in enumerate(ONDERDELEN, 1):
             s = status.get(pad, {"ok": False, "fout": "niet geladen"})
             if s["ok"]:
-                tegels.append(f'<a class="tegel" href="{pad}/"><div class="stap">Stap {nr}</div><h2>{naam}</h2>'
+                tegels.append(f'<a class="tegel" style="--kleur:{ACCENT[pad.strip("/")]}" href="{pad}/"><div class="stap">Stap {nr}</div><h2>{naam}</h2>'
                               f'<p>{uitleg}</p><div class="status ok">● Klaar</div></a>')
             else:
                 tegels.append(f'<div class="tegel uit"><div class="stap">Stap {nr}</div><h2>{naam}</h2><p>{uitleg}</p>'
@@ -159,6 +160,15 @@ def maak_portaal(status: dict, kern: dict | None = None) -> Flask:
                 f'<p class="cirkel">De cirkel: toets maken → nakijken en analyseren → gericht oefenen → opnieuw toetsen of bijstellen.</p>'
                 f'{_tijdlijnblok(kern)}{_kernblok(kern)}'
                 f'</main></body></html>')
+
+    @app.after_request
+    def _huisstijl(antwoord):
+        # Pagina's met de menubalk krijgen ook de voetregel (het scanvoorblad om te printen niet).
+        if antwoord.mimetype == "text/html" and not antwoord.direct_passthrough:
+            tekst = antwoord.get_data(as_text=True)
+            if 'id="toetscirkel-menu"' in tekst:
+                antwoord.set_data(huisstijl_in(tekst, "start"))
+        return antwoord
 
     @app.get("/api/toetscirkel")
     def toetscirkel_status():

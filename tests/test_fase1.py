@@ -33,6 +33,7 @@ CONTROLE = textwrap.dedent(r'''
         r = c.get(u)
         tekst = r.get_data(as_text=True) if r.mimetype.startswith("text/") or r.mimetype == "application/json" else ""
         uit["paginas"][u] = {"code": r.status_code, "menu": 'id="toetscirkel-menu"' in tekst,
+                             "voet": 'id="toetscirkel-voet"' in tekst and "Alle rechten voorbehouden" in tekst,
                              "attrs": re.findall(r'(?:href|src|action)="([^"]*)"', tekst)[:80]}
     r = c.get("/review?toets=X", headers={"Referer": "http://127.0.0.1:5050/evalueren/voortgang"})
     uit["vangnet"] = [r.status_code, r.headers.get("Location")]
@@ -72,6 +73,7 @@ class Fase1(unittest.TestCase):
         for pad in ("/", "/construeren/", "/evalueren/", "/oefenen/"):
             self.assertEqual(p[pad]["code"], 200, pad)
             self.assertTrue(p[pad]["menu"], f"menubalk ontbreekt op {pad}")
+            self.assertTrue(p[pad]["voet"], f"voetregel met de rechten ontbreekt op {pad}")
         self.assertEqual(p["/construeren/api/status"]["code"], 200)
         self.assertEqual(p["/construeren/static/app.js"]["code"], 200)
         self.assertEqual(p["/bestaat/niet"]["code"], 404)

@@ -8,13 +8,15 @@ Onder één adres zouden die bij de verkeerde app uitkomen. Dit bestand lost dat
    links en afbeeldingen die JavaScript later toevoegt.
 3. Wat dan nog naar het hoofdadres gaat (bijv. location.href = '/review'), stuurt de startpagina door naar de
    app waar het verzoek vandaan kwam (zie portaal.py).
-Daarnaast komt bovenaan elke pagina de ToetsCirkel-menubalk.
+Daarnaast komt bovenaan elke pagina de ToetsCirkel-menubalk, en de huisstijl met voetregel (zie huisstijl.py).
 """
 from __future__ import annotations
 
 import re
 
 from flask import Flask, request
+
+from .huisstijl import ACCENT, MENU_STIJL, menu_link, merk_link, voeg_in as huisstijl_in
 
 ONDERDELEN = [  # (voorvoegsel, naam in het menu, korte omschrijving)
     ("/construeren", "Construeren", "Toetsen maken: matrijs, opgaven, correctiemodel"),
@@ -34,24 +36,13 @@ function boom(r){if(r.nodeType!==1)return;el(r);if(r.querySelectorAll){r.querySe
 new MutationObserver(function(ms){ms.forEach(function(m){if(m.type==="attributes"){el(m.target)}else{m.addedNodes.forEach(boom)}})})
 .observe(document.documentElement,{childList:true,subtree:true,attributes:true,attributeFilter:["href","src","action","data"]});})();</script>"""
 
-_MENU_STIJL = ("<style>#toetscirkel-menu{all:initial;display:flex;align-items:center;gap:4px;padding:6px 14px;"
-               "background:#1f3a5f;font:500 14px/1.4 -apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;"
-               "position:relative;z-index:2147483000}"
-               "#toetscirkel-menu a{all:unset;cursor:pointer;color:#dbe6f3;padding:4px 10px;border-radius:6px}"
-               "#toetscirkel-menu a:hover{background:#2d4f7c;color:#fff}"
-               "#toetscirkel-menu a.tc-hier{background:#fff;color:#1f3a5f}"
-               "#toetscirkel-menu .tc-merk{color:#fff;font-weight:700;margin-right:10px}"
-               "@media print{#toetscirkel-menu{display:none}}</style>")
-
-
 def menubalk(actief: str = "") -> str:
     """HTML van de menubalk; actief is het voorvoegsel van de app die nu open is ('' = startpagina)."""
-    links = [f'<a href="/" class="tc-merk{" tc-hier" if not actief else ""}" title="Startpagina">◯ ToetsCirkel</a>']
+    links = [merk_link(not actief)]
     for pad, naam, uitleg in ONDERDELEN:
-        klasse = ' class="tc-hier"' if pad == actief else ""
-        links.append(f'<a href="{pad}/"{klasse} title="{uitleg}">{naam}</a>')
-    links.append(f'<a href="/itembank"{' class="tc-hier"' if actief == "/itembank" else ""} title="Alle vragen op één plek">Itembank</a>')
-    return _MENU_STIJL + '<nav id="toetscirkel-menu" data-toetscirkel="1">' + "".join(links) + "</nav>"
+        links.append(menu_link(f"{pad}/", naam, uitleg, pad == actief, ACCENT[pad.strip("/")]))
+    links.append(menu_link("/itembank", "Itembank", "Alle vragen op één plek", actief == "/itembank", ACCENT["itembank"]))
+    return MENU_STIJL + '<nav id="toetscirkel-menu" data-toetscirkel="1" aria-label="ToetsCirkel">' + "".join(links) + "</nav>"
 
 
 def _herschrijf_attributen(html: str, basis: str) -> str:
@@ -74,7 +65,7 @@ def _voeg_in(html: str, basis: str) -> str:
     m = re.search(r"<body[^>]*>", html, re.I)
     if m:
         html = html[:m.end()] + menubalk(basis) + html[m.end():]
-    return html
+    return huisstijl_in(html, basis.strip("/"))
 
 
 def koppel(app: Flask, basis: str, cookienaam: str) -> None:
