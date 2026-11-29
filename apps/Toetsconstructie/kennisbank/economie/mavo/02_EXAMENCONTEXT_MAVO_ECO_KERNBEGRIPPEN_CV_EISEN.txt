@@ -1,0 +1,76 @@
+CV-EISEN PER KERNBEGRIP - ECONOMIE MAVO (GL/TL) (18 centrale examens, 2018-2026)
+Automatisch geteld uit de correctievoorschriften (tekstcache op de Mac): per begrip in hoeveel examens het in een CV-antwoord voorkomt,
+met letterlijke voorbeeldzinnen uit het CV en vraagverwijzingen. Telling met trefwoorden: controleer twijfelgevallen in het CV zelf.
+Examens: 2018-1, 2018-2, 2019-1, 2019-2, 2021-1, 2021-2, 2021-3, 2022-1, 2022-2, 2022-3, 2023-1, 2023-2, 2024-1, 2024-2, 2025-1, 2025-2, 2026-1, 2026-2
+
+ZEER VAAK (in meer dan de helft van de examens)
+- Omzet, kosten en winst: 17/18 examens, 57 vragen. Bijv. 2026-2 v37, 2026-2 v5, 2026-1 v30, 2026-1 v29
+    CV: "• kredietkosten in %: € 2.670,60 € 2.000€ 2.000− × 100% = 33,5% 1 (2018-1 v30)"
+    CV: "Als de brutowinst / omzet meer stijgt dan de bedrijfskosten, kan de nettowinst toenemen. (2018-2 v3)"
+- Belasting (loonheffing, btw, accijns): 16/18 examens, 36 vragen. Bijv. 2026-2 v41, 2026-2 v37, 2026-2 v34, 2026-2 v32
+    CV: "voorbeelden van een juist antwoord: − de onroerendezaakbelasting (OZB) − de rioolheffing − de af valstoffenheffing − de hondenbelasting (2018-2 v7)"
+    CV: "Duurdere auto’s worden vaak door bedrijven voor mensen met hogere inkomens geleased. Deze mensen kr ijgen nu een hogere bijtelling en moeten meer belasting betalen. (2019-1 v11)"
+- Import / export / handel: 15/18 examens, 23 vragen. Bijv. 2026-1 v10, 2025-2 v33, 2025-2 v29, 2025-2 v28
+    CV: "• De VS h eeft een groot aantal inwoners (waardoor de VS vee l importeert uit het buitenland , zoals uit Nederland waarvan de economie exportgericht is ) 1 (2018-2 v20)"
+    CV: "• import waarde zonder doorvoer: € 35.398.025.000 × 0,38 € 13.451.249.500 1 (2019-1 v17)"
+- Premies en sociale zekerheid / uitkering: 13/18 examens, 19 vragen. Bijv. 2026-1 v34, 2025-2 v38, 2025-1 v43, 2024-2 v15
+    CV: "• Het bedrag te betalen aan sociale uitkeringen kan dalen 1 voorbeeld van een juiste toelichting : (2018-1 v42)"
+    CV: "voorbeelden van een juist antwoord: − de provincie − de waterschappen − de rijksoverheid − instellingen die de sociale zekerheid verzorgen (2018-2 v6)"
+- Sparen en lenen / rente: 13/18 examens, 25 vragen. Bijv. 2026-2 v22, 2026-1 v36, 2026-1 v25, 2026-1 v5
+    CV: "voorbeelden van een juist verschil : persoonlijke lening rood s taan tevoren afgesproken vast bedrag geen tevoren afgesproken bedrag vast aflossingsplan geen vast aflossingsplan terugbetalen in vaste termijnen geen vaste -termijnterugbetaling (2018-1 v9)"
+    CV: "Rente, rente en nog eens rente! (2018-1 v28)"
+- Werkloosheid / beroepsbevolking: 12/18 examens, 17 vragen. Bijv. 2026-1 v17, 2025-2 v9, 2025-2 v6, 2025-1 v26
+    CV: "De vraag kan in combinatie met informatiebron 5 niet volledig beantwoord worden. Het is niet duidelijk hoe en of het werkloosheidspercentage gebruikt moet worden. (2019-2 v43)"
+    CV: "(In 2008 was dit andersom, toen was er weinig vraag en veel aanbod, met veel werkloosheid.) (2021-2 v27)"
+- Inflatie / koopkracht / indexcijfer: 11/18 examens, 19 vragen. Bijv. 2026-1 v4, 2025-1 v13, 2024-2 v3, 2024-1 v39
+    CV: "(RIC is ) 101102,5 × 100 = 98,537 koopkracht(daling) spaargeld: 9 1008,537 100− × 100% = −1,5% of 101% − 102,5% = −1,5% of 1% − 2,5% = −1,5% (2019-1 v40)"
+    CV: "voorbeelden van juiste oorzaken : − H et prijspeil in Nederland is hoger. − D e bijdrage aan het nationaal inkomen vanuit de informele sector in (2019-2 v40)"
+- Consumentengedrag / behoeften: 10/18 examens, 17 vragen. Bijv. 2026-1 v10, 2025-2 v28, 2025-2 v27, 2025-2 v22
+    CV: "• btw 21% € 1,89 consumentenprijs € 10,89 1 (2021-1 v3)"
+    CV: "voorbeeld van een juiste groep consumenten: (2021-1 v15)"
+
+REGELMATIG
+- Vraag en aanbod / evenwichtsprijs: 8/18 examens, 11 vragen. Bijv. 2026-1 v19, 2026-1 v10, 2026-1 v8, 2023-2 v21
+    CV: "Het aanbod van arbeid - werkenden en werklozen - neemt toe, doordat werkenden en werklozen die eerst niet meetelden nu wel meegeteld worden. (2019-1 v18)"
+    CV: "• omzet daarna: 170 × € 17 = € 2.890 (vraaglijn b) verandering: € 2.890 − € 2.250 = € 640 1 (2019-2 v30)"
+- Overheid: begroting, tekort, schuld: 8/18 examens, 11 vragen. Bijv. 2026-2 v22, 2026-2 v18, 2026-1 v37, 2025-1 v26
+    CV: "(3) zowel collectieve als individuele goederen (2019-1 v9)"
+    CV: "Het draagkrachtbeginsel houdt in dat over hogere vermogens in verhouding meer heffing moet worden betaald (aan de collectieve sector) dan over lagere vermogens. (2021-1 v37)"
+- Welvaart / milieu / duurzaamheid: 8/18 examens, 9 vragen. Bijv. 2026-1 v42, 2026-1 v25, 2025-1 v38, 2023-1 v2
+    CV: "Verklaring: door de welvaartsontwikkeling in Indonesië stijgen de bestedingen in Indonesië. (2019-1 v29)"
+    CV: "voorbeelden van een juiste reden:  Arbeidskrachten zijn goedkoper.  De landbouwgrond is goedkoper.  Het klimaat is geschikter voor de kweek van rozen.  In Kenia zijn minder milieumaatregelen. (2021-3 v29)"
+- Arbeidsmarkt / cao / minimumloon: 7/18 examens, 8 vragen. Bijv. 2026-2 v22, 2025-2 v5, 2023-1 v16, 2022-3 v16
+    CV: "voorbeelden van juiste factoren: − de mate van verantwoordelijkheid − de schaarste op de arbeidsmarkt − de ervaring − de leeftijd (2018-2 v24)"
+    CV: "Werknemers (met een minimumloon) die in deeltijd werken verdienen een deel van he t minimumloon (en kunnen zo onder de lage -inkomensgrens komen). (2019-1 v35)"
+- Marktvormen / concurrentie: 6/18 examens, 6 vragen. Bijv. 2026-1 v18, 2024-1 v23, 2023-1 v16, 2022-2 v7
+    CV: "Door mee te gaan met deze ontwikkeling in robots kan Nederland de concurrentiepositie vergeleken met andere landen handhaven of verbeteren. GT-0233-a- 18-1-c 9 lees verder ►►► (2018-1 v28)"
+    CV: "(2) monopolistische concurrentie (2022-2 v7)"
+- Vergrijzing / pensioen / AOW: 6/18 examens, 7 vragen. Bijv. 2026-1 v34, 2025-2 v37, 2025-1 v43, 2025-1 v41
+    CV: "• AOW-uitkering: 105 12 0210  100%  2,9% 1 (2021-1 v35)"
+    CV: "• 21.95239.200  1000  560 junior bouwers per 1.000 pensioenuitstromers 1 (2021-2 v29)"
+- Wisselkoers / euro: 5/18 examens, 5 vragen. Bijv. 2026-1 v40, 2025-2 v30, 2022-2 v22, 2021-2 v26
+    CV: "• Door het vrije wisselkoerssysteem, waarbij wisselkoersen zich aanpassen, zullen de koersen van de Ierse munt en het Britse pond min of meer gelijk blijven ten opzichte van elkaar. De export ondervindt dan niet de nadelen van de (vaste) euro 1 (2021-2 v26)"
+    CV: "voorbeelden van vormen van beloning:  dividend  (koers)winst bij verkoop (2022-2 v22)"
+- Ontwikkelingslanden / ontwikkelingshulp: 5/18 examens, 6 vragen. Bijv. 2025-2 v21, 2022-2 v30, 2021-3 v18, 2019-1 v25
+    CV: "Onderwijs als ontwikkelingshulp (2018-2 v25)"
+    CV: "structurele hulp voorbeeld van een juist argument : omdat de ontwikkelingshulp gericht is op het bestrijden van de oorzaken van armoede op de lange termijn (2018-2 v26)"
+
+SOMS
+- Inkomensverdeling / nivellering: 4/18 examens, 6 vragen. Bijv. 2025-2 v44, 2025-2 v10, 2024-2 v5, 2024-2 v3
+    CV: "Inkomensverschillen in Nederland (2019-1 v33)"
+    CV: "Bij de berekening van het nationaal inkomen wordt geen rekening gehouden met bijvoorbeeld: zelfvoorziening, het prijspeil van een land, de ongelijke inkomensverdeling in het land. (2024-2 v3)"
+- Budget / begroting: 3/18 examens, 4 vragen. Bijv. 2026-2 v22, 2026-2 v17, 2023-2 v13, 2018-1 v43
+    CV: "Op de begroting van € 259,6 miljard wordt € 1,2 miljard gereserveerd voor het Deltaprogramma. (2018-1 v43)"
+    CV: "Gemeente met budgetproblemen (2026-2 v17)"
+- Arbeidsproductiviteit: 2/18 examens, 2 vragen. Bijv. 2025-1 v39, 2021-1 v29
+    CV: "Als de arbeidsproductiviteit stijgt, kan er met minder arbeid hetzelfde (of meer) worden geproduceerd. (2021-1 v29)"
+- Economische groei / bbp: 2/18 examens, 2 vragen. Bijv. 2024-1 v25, 2021-1 v23
+    CV: "Ja, het armste deel van de bevolking heeft geprofiteerd van de economische groei, omdat het percentage dat onder de armoedegrens leeft, is gedaald. (2021-1 v23)"
+    CV: "• In perioden van economische groei stijgt het nationaal inkomen, 1 (2024-1 v25)"
+- Collectieve goederen / overheidstaken: 1/18 examens, 1 vragen. Bijv. 2026-1 v37
+
+TERUGKERENDE CV-REGELS (aantal vragen waarin dit in het CV staat)
+- Eenheid / afronding: 41 vragen
+- Rekenfout/doorwerkfout: 11 vragen
+- Conclusie vereist: 4 vragen
+- Uitleg/berekening ontbreekt: 0 punten: 3 vragen
