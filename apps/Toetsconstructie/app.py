@@ -137,6 +137,14 @@ def standaardpakket(vak, niveau, klas="", bronnen=None):
         uit.append(max(rl, key=lambda x: tuple(int(n) for n in re.findall(r"\d+", re.search(r"_v([\d_]+)\.txt$", x).group(1)))))
     return sorted(uit)
 
+def eindexamens(vak, niveau, bronnen=None):
+    """De centrale examens (opgaven en correctievoorschriften) van dit vak en niveau uit bronnen/.
+    Ze staan niet meer als losse vinkjes in de lijst: Claude krijgt ze als naslag voor de examenkoppeling
+    en leest alleen wat nodig is."""
+    vak, niveau = (vak or "").lower(), (niveau or "").lower()
+    return sorted(b["pad"] for b in (bronnen if bronnen is not None else lijst_bronnen())
+                  if b["map"] == "bronnen" and b["soort"] == "examen" and b["vak"] == vak and b["niveau"] == niveau)
+
 # ---------------------------------------------------------------- projecten
 def project_map(pid):
     if not re.fullmatch(r"[A-Za-z0-9_.-]+", pid or ""): abort(400)
@@ -305,8 +313,9 @@ def toets(pid):
     kern, kf, kw = kern_van(d); mat = lees_json(d / "matrijs.json")
     ia = {p.stem.split("_", 1)[1]: lees_json(p) for p in sorted(d.glob("itemanalyse_*.json"))}
     ev = (d / "evaluatie.md").read_text(encoding="utf-8") if (d / "evaluatie.md").exists() else None
-    std = standaardpakket(pr.get("vak", ""), pr.get("niveau", ""), pr.get("klas", ""))
-    return jsonify({"project": pr, "standaard": std, "opdracht": opdr, "opdracht_open": open_punten(opdr) if opdr else [], "kern": kern, "kern_fouten": kf, "kern_waarschuwingen": kw,
+    alle = lijst_bronnen()
+    std = standaardpakket(pr.get("vak", ""), pr.get("niveau", ""), pr.get("klas", ""), alle)
+    return jsonify({"project": pr, "standaard": std, "examens": eindexamens(pr.get("vak", ""), pr.get("niveau", ""), alle), "opdracht": opdr, "opdracht_open": open_punten(opdr) if opdr else [], "kern": kern, "kern_fouten": kf, "kern_waarschuwingen": kw,
                     "matrijs_afwijkingen": kwaliteit.vergelijk_matrijs(kern, mat) if kern and mat else [], "itemanalyses": ia, "evaluatie": ev, "matrijs": mat, "bestanden": bestanden_van(d), "verslagen": bouwverslagen(d), "gesprek": gesprek(d), "bezig": pid in LOPEND})
 
 @app.put("/api/toetsen/<pid>")
@@ -367,6 +376,14 @@ def project_blok(pr, d):
         echt = p if pad.split("/", 1)[0].startswith("extern") else p.relative_to(ROOT)
         c = tekst_cache(p)
         regels.append(f"- {echt}" + (f" | tekst: {c.relative_to(ROOT)}" if c and c != p else ""))
+    ex = [x for x in eindexamens(pr["vak"], pr["niveau"]) if x not in pr["selectie"]]
+    if ex:
+        regels.append(f"eindexamens {pr['vak']} {pr['niveau']} als naslag voor de examenkoppeling ({len(ex)}; lees alleen wat je nodig hebt):")
+        for pad in ex:
+            try: p = naar_pad(pad)
+            except Exception: continue
+            c = tekst_cache(p) if p.is_file() else None
+            regels.append(f"- {p.relative_to(ROOT)}" + (f" | tekst: {c.relative_to(ROOT)}" if c and c != p else ""))
     regels.append("[/PROJECT]"); return "\n".join(regels)
 
 def sse(obj): return "data: " + json.dumps(obj, ensure_ascii=False) + "\n\n"

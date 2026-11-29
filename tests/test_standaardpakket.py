@@ -52,5 +52,19 @@ class Standaardpakket(unittest.TestCase):
         self.assertNotIn("01_PTO_ECO_VMBO_BK_LEERJAAR_2.txt", self.namen("Economie", "Mavo", "2M"))
 
 
+class Eindexamens(unittest.TestCase):
+    def test_alleen_examens_van_vak_en_niveau_uit_bronnen(self):
+        def e(pad, vak, niveau, soort="examen"):
+            return {"pad": pad, "naam": pad.rsplit("/", 1)[-1], "map": pad.split("/")[0], "vak": vak, "niveau": niveau, "soort": soort}
+        lijst = [e("bronnen/eco/ECO_HAVO_2024_TV1_OPGAVEN.pdf", "economie", "havo"),
+                 e("bronnen/eco/ECO_HAVO_2024_TV1_CV.pdf", "economie", "havo"),
+                 e("bronnen/eco/ECO_VWO_2024_TV1_OPGAVEN.pdf", "economie", "vwo"),
+                 e("bronnen/beco/BECO_HAVO_2024_TV1_OPGAVEN.pdf", "bedrijfseconomie", "havo"),
+                 e("bronnen/eco/Werkbundel_havo.pdf", "economie", "havo", "methode"),
+                 e("kennisbank/economie/02_ECO_HAVO_2024_TIJDVAK_1_OPGAVEN.pdf", "economie", "havo")]
+        self.assertEqual(app.eindexamens("Economie", "Havo", lijst),
+                         ["bronnen/eco/ECO_HAVO_2024_TV1_CV.pdf", "bronnen/eco/ECO_HAVO_2024_TV1_OPGAVEN.pdf"])
+
+
 if __name__ == "__main__":
     unittest.main()
