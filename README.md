@@ -19,6 +19,12 @@ Het icoon opent de pagina als ToetsCirkel al draait, en start het anders eerst i
 
 De losse startbestanden van de drie apps werken nog, maar zijn niet meer nodig.
 
+### Onzichtbaar starten
+
+Voer één keer `scripts/autostart.sh` uit. Daarna start ToetsCirkel bij het inloggen op de achtergrond, zonder Terminal-venster of browser.
+Klik op het ToetsCirkel-icoon (in ~/Applications of het Dock) om de app te openen. De eerste keer vraagt macOS of ToetsCirkel bij Documenten mag: kies "Sta toe".
+Stoppen, bijvoorbeeld na een update: dubbelklik `scripts/Stop ToetsCirkel.command`. Het logboek staat in ~/Library/Logs/ToetsCirkel/server.log.
+
 ## Stand: fase 5 (hertoets)
 
 - De oefentoetsen die de Oefentool per groep maakt (code `OEF3A`, `OEF3B` …) worden net zo herkend als gebouwde toetsen:

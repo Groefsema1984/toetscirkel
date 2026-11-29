@@ -2,6 +2,8 @@
 # Dubbelklik om ToetsCirkel te starten: construeren, evalueren en oefenen in één app op http://127.0.0.1:5050
 # De losse apps hoeven niet meer apart te worden gestart. Hun gegevens blijven waar ze altijd stonden.
 cd "$(dirname "$0")/.." || exit 1
+# Met --stil (zo start de ToetsCirkel-app hem op de achtergrond): geen browser openen en niet wachten op een toets.
+STIL=0; [ "$1" = "--stil" ] && STIL=1
 ADRES="http://127.0.0.1:5050"
 SLEUTELNAAM="toetsevaluatie-anthropic"      # dezelfde sleutel als de Toetsevaluatie en de Oefentool
 DOCS="$HOME/Documents"
@@ -11,6 +13,7 @@ stop() {
   echo
   echo "$1"
   echo
+  [ "$STIL" = 1 ] && exit 1
   read -n 1 -s -r -p "Druk op een toets om dit venster te sluiten."
   exit 1
 }
@@ -19,6 +22,7 @@ echo "=== ToetsCirkel ==="
 
 # Draait ToetsCirkel al? Dan alleen de browser openen.
 if curl -s -o /dev/null --max-time 2 "$ADRES/api/toetscirkel"; then
+  [ "$STIL" = 1 ] && exit 0
   open "$ADRES"
   stop "ToetsCirkel draaide al; de browser is geopend."
 fi
@@ -71,8 +75,8 @@ if [ -z "$ANTHROPIC_API_KEY" ]; then
   [ -n "$ANTHROPIC_API_KEY" ] && export ANTHROPIC_API_KEY
 fi
 
-# 5. Starten en de browser openen zodra ToetsCirkel reageert
-(
+# 5. Starten en de browser openen zodra ToetsCirkel reageert (niet bij --stil)
+[ "$STIL" = 1 ] || (
   for i in $(seq 1 30); do
     sleep 1
     if curl -s -o /dev/null --max-time 1 "$ADRES/api/toetscirkel"; then open "$ADRES"; break; fi
@@ -80,6 +84,7 @@ fi
 ) &
 echo
 echo "Laat dit venster open zolang je ToetsCirkel gebruikt. Stoppen: Ctrl+C."
+if [ "$STIL" = 1 ]; then exec "$PY" -m cirkel.server; fi
 "$PY" -m cirkel.server
 echo
 read -n 1 -s -r -p "Gestopt. Druk op een toets om dit venster te sluiten."
