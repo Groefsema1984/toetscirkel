@@ -36,13 +36,15 @@ def bouw(toets_ids: list[str], leerling_ids: set[str] | None, klassen: set[str] 
                 "code": d["code"], "omschrijving": d["omschrijving"], "leerling_zin": d["leerling_zin"],
                 "thema": d["thema"], "eindtermen": set(), "bloom": set(), "nog_niet": 0, "bijna": 0,
                 "wisselend": 0, "beheerst": 0, "totaal": 0, "leergaten": Counter(), "fouten": [],
-                "pct": []})
+                "pct": [], "onzeker": 0})
             a["eindtermen"] |= set(d["eindtermen"])
             a["bloom"] |= set(d["bloom"])
             a["totaal"] += 1
             a["pct"].append(d["laatste_pct"])
             stand = _stand(d)
             a[stand or "beheerst"] += 1
+            if d.get("onzeker") and stand:
+                a["onzeker"] += 1          # te kleine meting: de docent ziet dit bij het plan
             laatste = d["metingen"][-1]["toets_id"]
             for g in d["leergaten"]:
                 if g["toets_id"] == laatste:

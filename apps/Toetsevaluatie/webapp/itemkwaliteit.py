@@ -6,11 +6,28 @@ Gangbare grenzen uit de toetsanalyse (Cito, CvTE):
 - Rir (samenhang van de vraag met de rest van de toets): onder 0,20 onderscheidt de vraag slecht,
   onder 0 is er iets mis (sterke leerlingen scoren lager dan zwakke: check het correctievoorschrift).
 - Bij minder dan 5 leerlingen zijn Rit en Rir niet te berekenen; dan alleen de P-waarde.
+- Cronbach's alfa per toets: vanaf 0,80 goed, 0,70 voldoende, 0,60 matig, daaronder laag (COTAN).
+- Een leerdoel dat met minder dan 3 vragen of 4 punten gemeten wordt, is onzeker: bouw daar geen
+  oefenplan op zonder het zelf te bekijken.
 Het oordeel is een signaal voor de docent, geen besluit: jij kijkt of de vraag moet blijven.
 """
 from __future__ import annotations
 
 TE_MOEILIJK, TE_MAKKELIJK, RIR_ZWAK = 0.30, 0.90, 0.20
+MIN_VRAGEN, MIN_PUNTEN = 3, 4
+
+
+def kleine_leerdoelen(vragen: list[dict]) -> list[dict]:
+    """Leerdoelen in deze toets die met te weinig vragen of punten gemeten worden."""
+    per = {}
+    for v in vragen:
+        naam = v.get("leerdoel") or ""
+        if not naam:
+            continue
+        a = per.setdefault(naam, {"leerdoel": naam, "vragen": [], "punten": 0.0})
+        a["vragen"].append(v["nr"])
+        a["punten"] += v.get("max") or 0
+    return [a for a in per.values() if len(a["vragen"]) < MIN_VRAGEN or a["punten"] < MIN_PUNTEN]
 
 
 def oordeel(v: dict) -> list[str]:
@@ -39,5 +56,7 @@ def overzicht(stats: list[tuple[dict, dict]]) -> dict:
                 met_signaal += 1
                 vragen.append({**v, "oordeel": o})
         toetsen.append({"toets_id": toets["toets_id"], "datum": toets.get("datum") or "",
-                        "n": stat.get("n"), "aantal": len(stat["vragen"]), "vragen": vragen})
+                        "n": stat.get("n"), "aantal": len(stat["vragen"]), "vragen": vragen,
+                        "alfa": stat.get("alfa"), "betrouwbaarheid": stat.get("betrouwbaarheid", ""),
+                        "klein": kleine_leerdoelen(stat["vragen"])})
     return {"toetsen": toetsen, "totaal": totaal, "met_signaal": met_signaal}

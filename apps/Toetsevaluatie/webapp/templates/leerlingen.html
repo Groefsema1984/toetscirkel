@@ -10,7 +10,8 @@
 </form>
 <h1>Leerdoelen per leerling{% if klas %}: {{ klas }}{% endif %}</h1>
 <p class="intro">Over alle definitieve toetsen heen. Per leerdoel telt de laatste meting:
-  beheerst vanaf 80% van de punten, bijna vanaf 50%.</p>
+  beheerst vanaf 80% van de punten, bijna vanaf 50%. "Onzeker" betekent dat de laatste meting
+  minder dan 3 vragen of 4 punten had: kijk dan zelf of de leerling echt moet oefenen.</p>
 
 {% if gekozen %}
 <h2>{{ gekozen.naam }} <span class="klein">({{ gekozen.leerling_id }}, {{ gekozen.klas }})</span></h2>
@@ -22,7 +23,7 @@
   <tr><th>Leerdoel</th><th>Status</th><th>Laatste</th><th>Metingen</th></tr>
   {% for d in gekozen.leerdoelen %}
   <tr><td>{% if d.gekoppeld %}<b>{{ d.code }}</b> {% endif %}{{ d.leerling_zin or d.omschrijving }}</td>
-    <td>{{ woord[d.status] }}{% if d.teruggevallen %} (teruggevallen){% elif d.wisselend %} (wisselend){% endif %}</td>
+    <td>{{ woord[d.status] }}{% if d.teruggevallen %} (teruggevallen){% elif d.wisselend %} (wisselend){% endif %}{% if d.onzeker %} <span class="klein" title="Laatste meting had minder dan 3 vragen of 4 punten">(onzeker)</span>{% endif %}</td>
     <td>{{ (d.laatste_pct * 100) | round | int }}%</td>
     <td>{% for m in d.metingen %}{{ m.toets_id.split('_')[0] }} {{ (m.pct * 100) | round | int }}%{% if not loop.last %}, {% endif %}{% endfor %}</td></tr>
   {% endfor %}

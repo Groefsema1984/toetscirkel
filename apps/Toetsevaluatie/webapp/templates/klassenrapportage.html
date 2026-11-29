@@ -23,6 +23,7 @@
 <div class="kerncijfers">
   <div class="kern"><b>{{ stat.gem_cijfer | getal(1) }}</b>Gemiddeld cijfer{% if stat.n_term != 1 %} (N = {{ stat.n_term | getal(1) }}){% endif %}</div>
   <div class="kern"><b>{{ stat.sd_cijfer | getal(1) }}</b>Standaarddeviatie</div>
+  <div class="kern"><b>{{ stat.alfa | getal(2) }}</b>Betrouwbaarheid (alfa): {{ stat.betrouwbaarheid }}</div>
   <div class="kern"><b>{{ stat.onvoldoende }}</b>Onvoldoendes (onder 5,5)</div>
   <div class="kern"><b>{{ stat.laagste | getal(1) }} tot {{ stat.hoogste | getal(1) }}</b>Laagste en hoogste</div>
   {% if stat.tweefasen and stat.tweefasen.gem_havo_cijfer is not none %}

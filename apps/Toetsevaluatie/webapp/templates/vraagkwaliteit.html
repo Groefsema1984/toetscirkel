@@ -4,10 +4,16 @@
 <h1>Vraagkwaliteit</h1>
 <p class="intro">{{ o.met_signaal }} van de {{ o.totaal }} vragen hebben een signaal.
   Te moeilijk: P onder {{ k.TE_MOEILIJK }}. Te makkelijk: P boven {{ k.TE_MAKKELIJK }}.
-  Onderscheidt slecht: Rir onder {{ k.RIR_ZWAK }}. Dit zijn signalen: jij beslist of een vraag blijft.</p>
+  Onderscheidt slecht: Rir onder {{ k.RIR_ZWAK }}. Betrouwbaarheid (Cronbach's alfa): vanaf 0,80 goed,
+  0,70 voldoende, 0,60 matig. Een leerdoel met minder dan {{ k.MIN_VRAGEN }} vragen of {{ k.MIN_PUNTEN }} punten
+  is onzeker gemeten. Dit zijn signalen: jij beslist of een vraag blijft.</p>
 {% for t in o.toetsen %}
 <h2><a href="{{ url_for('klassenrapportage', toets=t.toets_id) }}">{{ t.toets_id | replace('_', ' ') }}</a>
   <span class="klein">{{ t.datum }}, {{ t.n }} leerlingen, {{ t.vragen | length }} van {{ t.aantal }} vragen met signaal</span></h2>
+<p>Betrouwbaarheid: <b>{{ t.betrouwbaarheid }}</b>{% if t.alfa is not none %} (alfa {{ t.alfa | getal(2) }}){% endif %}.
+{% if t.klein %}Onzeker gemeten:
+  {% for a in t.klein %}{{ a.leerdoel }} ({{ a.vragen | length }} {{ 'vraag' if a.vragen | length == 1 else 'vragen' }}, {{ a.punten | getal }} punten){% if not loop.last %}; {% endif %}{% endfor %}.
+{% endif %}</p>
 {% if t.vragen %}
 <div class="tabelvak"><table>
   <tr><th>Vraag</th><th>Leerdoel / onderwerp</th><th>P</th><th>Rir</th><th>Signaal</th></tr>
