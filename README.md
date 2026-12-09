@@ -23,7 +23,10 @@ De losse startbestanden van de drie apps werken nog, maar zijn niet meer nodig.
 
 Voer één keer `scripts/autostart.sh` uit. Daarna start ToetsCirkel bij het inloggen op de achtergrond, zonder Terminal-venster of browser.
 Klik op het ToetsCirkel-icoon (in ~/Applications; sleep het gerust naar het Dock) om de app te openen. De eerste keer vraagt macOS of ToetsCirkel bij Documenten mag: kies "Sta toe". Het script bouwt daarvoor een echte Mac-app; een los script krijgt die vraag niet.
-Stoppen, bijvoorbeeld na een update: dubbelklik `scripts/Stop ToetsCirkel.command`. Het logboek staat in ~/Library/Logs/ToetsCirkel/server.log.
+Stoppen, bijvoorbeeld na een update: dubbelklik `scripts/Stop ToetsCirkel.command`.
+
+Staat er "Claude Code: niet ingelogd" terwijl je wel bent ingelogd? Een onzichtbaar gestarte ToetsCirkel kan de gewone Claude-inlog (in de sleutelhanger) vaak niet lezen. Dubbelklik dan één keer `scripts/Claude koppelen.command`: dat maakt met `claude setup-token` een abonnementssleutel die een jaar geldig is en bewaart hem in ~/Library/Application Support/ToetsCirkel/claude-token (alleen voor jou leesbaar).
+ Het logboek staat in ~/Library/Logs/ToetsCirkel/server.log.
 
 ## Stand: fase 5 (hertoets)
 

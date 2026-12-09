@@ -29,9 +29,9 @@ header { display: flex; justify-content: space-between; align-items: center; pad
 .toets:hover { background: var(--vlak); }
 .toets .n { font-weight: 600; overflow-wrap: anywhere; }
 .badge { font-size: 11px; padding: 1px 7px; border-radius: 99px; background: var(--vlak); border: 1px solid var(--lijn); color: var(--zacht); }
-.badge.matrijs { color: var(--let); border-color: #ecd3a8; background: #fdf6e9; }
-.badge.gebouwd { color: var(--goed); border-color: #bfe0cf; background: #eef8f2; }
-.badge.goedgekeurd { color: var(--accent); border-color: #b9d8db; background: var(--accent2); }
+.badge.st-matrijs { color: var(--let); border-color: #ecd3a8; background: #fdf6e9; }
+.badge.st-gebouwd { color: var(--goed); border-color: #bfe0cf; background: #eef8f2; }
+.badge.st-goedgekeurd { color: var(--accent); border-color: #b9d8db; background: var(--accent2); }
 
 main { overflow: auto; padding: 18px 22px; min-width: 0; }
 .drop { border: 2px dashed #b9c3ce; border-radius: 10px; padding: 18px; text-align: center; background: var(--wit); margin-bottom: 14px; }

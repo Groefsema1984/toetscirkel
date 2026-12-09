@@ -70,6 +70,13 @@ if command -v claude >/dev/null 2>&1 || [ -x "$HOME/.local/bin/claude" ]; then
 else
   echo "Claude Code niet gevonden. Start één keer Toetsconstructie om het te installeren."
 fi
+# Vaste abonnementssleutel (gemaakt met 'Claude koppelen.command'). Nodig omdat een onzichtbaar gestarte
+# ToetsCirkel de gewone Claude-inlog in de sleutelhanger vaak niet kan lezen.
+TOKENBESTAND="$HOME/Library/Application Support/ToetsCirkel/claude-token"
+if [ -z "$CLAUDE_CODE_OAUTH_TOKEN" ] && [ -r "$TOKENBESTAND" ]; then
+  CLAUDE_CODE_OAUTH_TOKEN="$(tr -d '[:space:]' < "$TOKENBESTAND")"
+  [ -n "$CLAUDE_CODE_OAUTH_TOKEN" ] && export CLAUDE_CODE_OAUTH_TOKEN && echo "Vaste Claude-koppeling gevonden."
+fi
 if [ -z "$ANTHROPIC_API_KEY" ]; then
   ANTHROPIC_API_KEY=$(security find-generic-password -a "$USER" -s "$SLEUTELNAAM" -w 2>/dev/null)
   [ -n "$ANTHROPIC_API_KEY" ] && export ANTHROPIC_API_KEY
