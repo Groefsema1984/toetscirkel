@@ -10,14 +10,14 @@ const STAPPEN = [["intake", "1 Intake"], ["opdracht", "2 Toetsopdracht"], ["matr
 async function start() {
   const st = await api("/api/status");
   const cOk = st.claude && st.ingelogd;
-  $("pilClaude").textContent = cOk ? "Claude Code ✓" : (st.claude ? "Claude Code: niet ingelogd" : "Claude Code ontbreekt"); $("pilClaude").className = "pil " + (cOk ? "goed" : "fout"); $("pilClaude").title = cOk ? st.claude_versie : "Sluit de app en dubbelklik opnieuw op 'Start Toetsconstructie.command'. Dat bestand installeert Claude Code en laat u inloggen met uw abonnement.";
+  $("pilClaude").textContent = cOk ? "Claude Code ✓" : (st.claude ? "Claude Code: niet ingelogd" : "Claude Code ontbreekt"); $("pilClaude").className = "pil " + (cOk ? "goed" : "fout"); $("pilClaude").title = cOk ? st.claude_versie : (st.claude ? "Dubbelklik één keer op 'Claude koppelen.command' in Documenten/ToetsCirkel/scripts. Daarna blijft ToetsCirkel een jaar ingelogd, ook als hij onzichtbaar start." : "Sluit de app en dubbelklik opnieuw op 'Start Toetsconstructie.command'. Dat bestand installeert Claude Code en laat u inloggen met uw abonnement.");
   const b = st.node && st.bouwmotor; $("pilBouw").textContent = b ? "Bouwmotor ✓" : (st.node ? "Bouwmotor niet geïnstalleerd" : "Node.js ontbreekt"); $("pilBouw").className = "pil " + (b ? "goed" : "fout");
   await Promise.all([laadBronnen(), laadToetsen()]); toonBieb();
 }
 async function laadBronnen() { S.bronnen = await api("/api/bronnen"); }
 async function laadToetsen() { S.toetsen = await api("/api/toetsen"); tekenToetsen(); }
 function tekenToetsen() {
-  $("toetslijst").innerHTML = S.toetsen.length ? S.toetsen.map((t) => `<div class="toets ${t.id === S.pid ? "actief" : ""}" onclick="openToets('${t.id}')"><div class="n">${esc(t.naam)}</div><span class="badge ${t.status}">${esc(statusNaam(t.status))}</span></div>`).join("") : `<div class="sub">Nog geen toetsen.</div>`;
+  $("toetslijst").innerHTML = S.toetsen.length ? S.toetsen.map((t) => `<div class="toets ${t.id === S.pid ? "actief" : ""}" onclick="openToets('${t.id}')"><div class="n">${esc(t.naam)}</div><span class="badge st-${t.status}">${esc(statusNaam(t.status))}</span></div>`).join("") : `<div class="sub">Nog geen toetsen.</div>`;
 }
 const statusNaam = (s) => ({ intake: "intake", matrijs: "matrijs ter goedkeuring", goedgekeurd: "wordt gebouwd", gebouwd: "klaar" }[s] || s);
 
